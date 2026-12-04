@@ -1,0 +1,221 @@
+{
+  "updated": "2026-12-04",
+  "howto": {
+    "en": "First clear story stage 1-6 (the school rooftop scene). Then tap Event (top-right of the main screen) → Treasure Redeem (last tab, bottom-left) → type the code exactly (case-sensitive) → Redeem. Rewards arrive in your Mailbox.",
+    "zh": "先通关主线1-6（学校天台剧情）解锁。然后点主界面右上角「Event（活动）」→ 左下角最后一个页签「Treasure Redeem（兑换码）」→ 输入兑换码（区分大小写）→ 点「Redeem」。奖励发送到邮箱。"
+  },
+  "codes": [
+    {
+      "code": "27JANRYUJINJAKKA",
+      "rewards": {
+        "en": "1 Monthly Pass (official 1st Anniversary giveaway)",
+        "zh": "月卡×1（官方一周年赠送）"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://x.com/BleachSRgame/status/2125575237421133830"
+    },
+    {
+      "code": "SAVEMEKUROSAKI",
+      "rewards": {
+        "en": "100 Spiritual Jade, 2 Spiritual Pressure Nourishers",
+        "zh": "灵玉×100、灵力滋养剂×2"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://www.pockettactics.com/bleach-soul-resonance/codes"
+    },
+    {
+      "code": "MYYQCCDPL2",
+      "rewards": {
+        "en": "200 Spiritual Jade (one guide already lists it as expired)",
+        "zh": "灵玉×200（有一家攻略站称已过期）"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://gachafeed.moe/bleachsr/codes/"
+    },
+    {
+      "code": "COUNTDOWN1",
+      "rewards": {
+        "en": "5 Stat Lock Certificates (one guide already lists it as expired)",
+        "zh": "属性锁定凭证×5（有一家攻略站称已过期）"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://x.com/BleachSRgame/status/2123310303442334132"
+    },
+    {
+      "code": "COUNTDOWN2",
+      "rewards": {
+        "en": "10 Gacha Tickets (one guide already lists it as expired)",
+        "zh": "抽取券×10（有一家攻略站称已过期）"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://gachafeed.moe/bleachsr/codes/"
+    },
+    {
+      "code": "COUNTDOWN3",
+      "rewards": {
+        "en": "10 Stamp Nexus (one guide already lists it as expired)",
+        "zh": "Stamp Nexus（刻印道具）×10（有一家攻略站称已过期）"
+      },
+      "expires": null,
+      "status": "active",
+      "source": "https://x.com/BleachSRgame/status/2122585535436963877"
+    },
+    {
+      "code": "BANKAIBENIHIME",
+      "rewards": {
+        "en": "100 Spiritual Jade, 2 Spiritual Pressure Nourishers",
+        "zh": "灵玉×100、灵力滋养剂×2"
+      },
+      "expires": null,
+      "status": "expired",
+      "source": "https://www.pocketgamer.com/bleach-soul-resonance/codes/"
+    },
+    {
+      "code": "TEKKENTACHIKAZE",
+      "rewards": {
+        "en": "100 Spiritual Jade, 2 Spiritual Pressure Nourishers",
+        "zh": "灵玉×100、灵力滋养剂×2"
+      },
+      "expires": null,
+      "status": "expired",
+      "source": "https://gachafeed.moe/bleachsr/codes/"
+    }
+  ],
+  "items": [
+    {
+      "date": "2026-12-09",
+      "tag": "banner",
+      "title": {
+        "en": "Coyote Stark (SR+) due on 9 Dec",
+        "zh": "柯雅泰·史塔克（SR+）预计12月9日登场"
+      },
+      "body": {
+        "en": "New SR+ Assault character Coyote Stark is scheduled for 9 Dec in the anniversary patch notes (CN server) and AniGacha's schedule. The global X account hasn't announced it yet; check in-game notices.",
+        "zh": "新SR+强攻角色「柯雅泰·史塔克」据周年版本公告（国服）及AniGacha资料将于12月9日登场。国际服官方X尚未公布，请以游戏内公告为准。"
+      },
+      "url": "https://anigacha.com/bleach-soul-resonance/"
+    },
+    {
+      "date": "2026-11-26",
+      "tag": "update",
+      "title": {
+        "en": "App Store update 1.0.5",
+        "zh": "App Store 1.0.5 版本更新"
+      },
+      "body": {
+        "en": "Version 1.0.5 on the App Store: build optimisation to improve gameplay and prepare for new characters, stages and missions.",
+        "zh": "App Store 1.0.5 版本：优化客户端以提升游戏体验，并为新角色、新关卡和新任务做准备。"
+      },
+      "url": "https://apps.apple.com/us/app/bleach-soul-resonance/id6751220183"
+    },
+    {
+      "date": "2026-11-25",
+      "tag": "banner",
+      "title": {
+        "en": "Full Hollowfication Ichigo banner is live",
+        "zh": "「黑崎一护·完全虚化」限定卡池开启"
+      },
+      "body": {
+        "en": "Limited SSR Ichigo Kurosaki (Full Hollowfication), a Slash DPS, is out with trial stages and an SSR Weapon Stamp banner. Guaranteed within 80 pulls. Ends 15 Dec per the App Store; check the in-game timer.",
+        "zh": "限定SSR「黑崎一护·完全虚化」（斩系输出）已上线，附角色试用关卡及SSR武器刻印卡池，80抽内必得。App Store显示12月15日结束，请以游戏内倒计时为准。"
+      },
+      "url": "https://www.hideoutgacha.com/news/bleach-soul-resonance/full-hollowfication-ichigo-released-monthly-pass-code"
+    },
+    {
+      "date": "2026-11-25",
+      "tag": "maintenance",
+      "title": {
+        "en": "Server maintenance on 25 Nov",
+        "zh": "11月25日停服维护"
+      },
+      "body": {
+        "en": "Servers were down on 25 Nov, 06:00–09:00 (UTC-2). Full Hollowfication Ichigo went live after the maintenance.",
+        "zh": "11月25日 06:00–09:00（UTC-2）停服维护，维护结束后上线「黑崎一护·完全虚化」。"
+      },
+      "url": "https://x.com/BleachSRgame/status/2125065529836929153"
+    },
+    {
+      "date": "2026-11-25",
+      "tag": "codes",
+      "title": {
+        "en": "Free Monthly Pass code",
+        "zh": "免费月卡兑换码"
+      },
+      "body": {
+        "en": "Official anniversary giveaway: code 27JANRYUJINJAKKA gives everyone a free Monthly Pass. SAVEMEKUROSAKI (100 Spiritual Jade + 2 Nourishers) appeared the same day. No expiry announced.",
+        "zh": "官方周年庆福利：兑换码 27JANRYUJINJAKKA 可免费领取月卡。同日还有 SAVEMEKUROSAKI（灵玉×100＋灵力滋养剂×2）。官方未公布截止日期。"
+      },
+      "url": "https://x.com/BleachSRgame/status/2125575237421133830"
+    },
+    {
+      "date": "2026-11-20",
+      "tag": "event",
+      "title": {
+        "en": "1st Anniversary celebration begins",
+        "zh": "一周年庆典开启"
+      },
+      "body": {
+        "en": "Every past limited SSR character and Stamp banner returns. Log in for Spiritual Jade, an avatar frame, free limited character and stamp selectors and up to 140 free pulls over 14 days. Ends 16 Dec.",
+        "zh": "所有往期限定SSR角色及刻印卡池复刻。登录可领灵玉、周年头像框、限定角色与刻印自选，14天累计最多140抽。活动持续至12月16日。"
+      },
+      "url": "https://www.animenewsnetwork.com/press-release/2026-11-20/bleach-soul-resonance-celebrates-its-first-anniversary/.243898"
+    },
+    {
+      "date": "2026-11-20",
+      "tag": "event",
+      "title": {
+        "en": "December: new Unknown Adventure season",
+        "zh": "12月：「未知冒险」新赛季"
+      },
+      "body": {
+        "en": "Anniversary phase 2 in December adds a new Unknown Adventure season (new bosses, custom setups, points leaderboard) and a daily check-in gift box with a chance at a Mystery Gift Box. Dates TBA.",
+        "zh": "周年庆第二阶段（12月）：「未知冒险」新赛季（新Boss、自由搭配、积分排行榜），以及每日签到礼盒，有机会开出神秘礼盒。具体日期待公布。"
+      },
+      "url": "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns"
+    },
+    {
+      "date": "2026-11-17",
+      "tag": "codes",
+      "title": {
+        "en": "Anniversary countdown codes",
+        "zh": "周年倒计时兑换码"
+      },
+      "body": {
+        "en": "The official X account posted COUNTDOWN3 (from 17 Nov), COUNTDOWN2 (18 Nov) and COUNTDOWN1 (19 Nov), each from 05:00 UTC-2. Most guides still list them as working; one says expired.",
+        "zh": "官方X先后发布 COUNTDOWN3（11月17日起）、COUNTDOWN2（18日起）、COUNTDOWN1（19日起），均为 UTC-2 05:00 生效。多数攻略站仍列为可用，也有一家称已过期。"
+      },
+      "url": "https://x.com/BleachSRgame/status/2122585535436963877"
+    },
+    {
+      "date": "2026-11-04",
+      "tag": "banner",
+      "title": {
+        "en": "Kisuke Urahara (Bankai) released",
+        "zh": "「浦原喜助·卍解」上线"
+      },
+      "body": {
+        "en": "The official X account announced the new limited SSR Kisuke Urahara (Bankai) as available on 4 Nov, with his own limited banner.",
+        "zh": "官方X宣布全新限定SSR「浦原喜助·卍解」于11月4日上线，并开启专属限定卡池。"
+      },
+      "url": "https://x.com/BleachSRgame/status/2117999548580995348"
+    },
+    {
+      "date": "2026-10-16",
+      "tag": "banner",
+      "title": {
+        "en": "Kensei Muguruma (Bankai) arrives",
+        "zh": "「六车拳西」上线"
+      },
+      "body": {
+        "en": "SSR Kensei Muguruma (Bankai), a Strike-type Support, arrived on 16 Oct after two short maintenances. His limited banner ran until about 6 Nov.",
+        "zh": "SSR「六车拳西」（卍解，打系支援）于10月16日在两次短暂维护后上线，限定卡池持续至11月6日前后。"
+      },
+      "url": "https://www.gacha.gg/bleach-soul-resonance/banners"
+    }
+  ]
+}
