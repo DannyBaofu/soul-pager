@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#0b0b0e">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Personal companion for BLEACH: Soul Resonance.">
+<meta name="description" content="Pocket guide for BLEACH: Soul Resonance.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -19,17 +19,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday game companion, quick glances, few words
+/* VOICE pocket guide, quick glances, plain words, always says how sure it is
    IDEA the Soul Pager handset: a black device whose red LED blinks when something needs you
-   PICTURE live readouts drawn large: a 48-segment stamina dial, an 80-pull pity meter, character tiles glowing in their damage colour
    COLOUR fixed night palette: ink black ground, white ink, vermilion for action; five damage-type colours only on tiles and dots
    TYPE Zen Kaku Gothic New 900 for numbers and names + Inter for UI
-   LAYOUT phone: slim header, stamina card, pull card, dailies, swipeable banners, 3-tab bar; 760px+: cards pair up side by side */
-:root{color-scheme:dark;--bg:#0b0b0e;--p1:#15151a;--p2:#202028;--line:#2c2c35;--ink:#f4f4f6;--mut:#a3a3af;--red:#ff4433;--redbg:#3a1512;--redtx:#ffb3a9;--ok:#3ddc84;--g:max(16px,env(safe-area-inset-left,0px))}
+   LAYOUT phone first, 4-tab bar (Today, Characters, Guides, Tools); 760px+: cards pair up side by side */
+:root{color-scheme:dark;--bg:#0b0b0e;--p1:#15151a;--p2:#202028;--line:#2c2c35;--ink:#f4f4f6;--mut:#a3a3af;--red:#ff4433;--redbg:#3a1512;--redtx:#ffb3a9;--ok:#3ddc84;--okbg:#12301f;--oktx:#8ef0b8;--amb:#ffb84d;--blu:#6fb3ff;--g:max(16px,env(safe-area-inset-left,0px))}
 *{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:16px/1.45 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
 .app{max-width:980px;margin:0 auto;min-height:100svh;display:flex;flex-direction:column}
 .top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:calc(10px + env(safe-area-inset-top,0px)) var(--g) 6px}
 .logo{display:flex;align-items:center;gap:10px;font:900 22px/1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;white-space:nowrap}
@@ -38,15 +39,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .led.alert{background:var(--red);box-shadow:0 0 14px var(--red)}
 @media(prefers-reduced-motion:no-preference){.led.alert{animation:blink 1.4s ease-in-out infinite}}
 @keyframes blink{50%{opacity:.25}}
-.tr{display:flex;align-items:center;gap:6px}
-.sync{font-size:13px;color:var(--mut);white-space:nowrap}
+.tr{display:flex;align-items:center;gap:2px}
 .icon{width:44px;height:44px;border:0;background:transparent;border-radius:12px;display:grid;place-items:center;color:var(--mut);flex:none}
 .icon:hover{background:var(--p2);color:var(--ink)}
 main{flex:1;padding:6px var(--g) 28px}
-h2{font:900 30px/1.05 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
-h3{font:700 17px/1.2 Inter,sans-serif;margin:0}
-.sec{font:900 20px/1.1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.01em;margin:22px 0 10px}
-.tname{font:900 22px/1.1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;margin-top:2px}
+h2{font:900 28px/1.1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+h3{font:700 17px/1.25 Inter,sans-serif;margin:0}
+.sec{font:900 20px/1.1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.01em;margin:0}
+.sech{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:24px 0 10px}
+.sech:first-child{margin-top:4px}
+.tname{font:900 22px/1.15 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;margin-top:2px}
 .lbl{font-size:13px;color:var(--mut)}
 .mut{color:var(--mut)}
 .sm{font-size:13px}
@@ -57,150 +59,70 @@ h3{font:700 17px/1.2 Inter,sans-serif;margin:0}
 @media(min-width:760px){.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{background:var(--p1);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
 .grid2>.card{margin:0}
-.sample{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--redbg);color:var(--redtx);border-radius:14px;padding:4px 6px 4px 14px;margin-bottom:12px;font-size:14px}
+.card p{margin:6px 0 0}
 .lnk{background:none;border:0;color:var(--ink);font-weight:600;text-decoration:underline;min-height:44px;padding:0 8px}
-.stam{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;align-items:center}
-.ring{position:relative;width:136px;height:136px}
-.ring svg{width:100%;height:100%;display:block}
-#ring line{stroke:var(--p2);stroke-width:3.6;stroke-linecap:round}
-#ring line.on{stroke:var(--red)}
-.ringt{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
-.ringt b{font:900 40px/1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em}
-.ringt span{font-size:13px;color:var(--mut)}
-.bigt{font:900 clamp(34px,9vw,46px)/1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;white-space:nowrap;margin:4px 0}
-.warn{grid-column:1/-1;background:var(--redbg);color:var(--redtx);border-radius:12px;padding:9px 12px;font-size:14px}
-.warn[hidden]{display:none}
-.qb{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:6px}
-.qb button{min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--p2);font-weight:700}
-.qb button:last-child{background:transparent}
-.ph{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
 .pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--p2);white-space:nowrap;flex:none}
 .pill.hot{background:var(--redbg);color:var(--redtx)}
-.pbig{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:10px 0 12px}
-.pbig b{font:900 clamp(52px,14vw,68px)/.95 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.03em}
-.pbig span{font-weight:600}
-.meter{position:relative;display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--p2)}
-.meter::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 2px),var(--p1) calc(12.5% - 2px) 12.5%)}
-.meter i{display:block;height:100%}
-.meter .mp{background:#e6e6ec}
-.meter .mh{background:var(--red)}
-.mlab{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);margin:6px 0 2px}
-.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
-.btn{min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--p2);font-weight:600;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--t,var(--mut));display:inline-block;flex:none}
+.btn{min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--p2);font-weight:600;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}
 .btn.red{background:var(--red);border-color:var(--red);color:#fff}
 .btn.wide{width:100%}
 .btn.sm2{min-height:40px;font-size:14px;padding:0 12px}
 .btn.danger{color:#ff8a7a}
 .btn:disabled{opacity:.5;cursor:default}
-.pick{width:100%;margin-top:10px;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--p2);border:0;border-radius:14px;padding:10px 12px;text-align:left;min-height:54px}
-.pick .pk{display:grid;flex:1;font-size:13px;color:var(--mut)}
-.pick b{font-size:15px;color:var(--ink)}
-.pick .pill{background:var(--p1)}
-.dot{width:9px;height:9px;border-radius:50%;background:var(--t,var(--mut));display:inline-block;flex:none}
+.stack>*+*{margin-top:12px}
+/* verdicts and accuracy labels */
+.vd{display:inline-flex;align-items:center;font-size:13px;font-weight:800;letter-spacing:.01em;padding:5px 10px;border-radius:999px;white-space:nowrap;flex:none;background:var(--p2);color:var(--ink)}
+.vd.v-pull,.vd.v-must{background:var(--red);color:#fff}
+.vd.v-good{background:var(--okbg);color:var(--oktx)}
+.vd.v-skip{background:transparent;color:var(--mut);box-shadow:inset 0 0 0 1px var(--line)}
+.cf{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--mut);background:none;border:0;padding:0;min-height:28px;white-space:nowrap}
+.cf::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--mut));flex:none}
+.cf.c-official{--c:var(--ok)}.cf.c-guide{--c:#e8e8ee}.cf.c-community{--c:var(--amb)}.cf.c-cn-server{--c:var(--blu)}.cf.c-rumor{--c:var(--red)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;margin-top:10px;font-size:12px;color:var(--mut)}
+.meta a{color:var(--mut);text-decoration:underline;min-height:28px;display:inline-flex;align-items:center}
+/* banners strip */
+.hs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(232px,78%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--g));padding:0 var(--g) 4px;scroll-padding-inline:var(--g);scrollbar-width:none}
+@media(min-width:760px){.hs{grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;margin-inline:0;padding-inline:0}}
+.bn{background:var(--p1);border:1px solid var(--line);border-radius:18px;padding:14px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;text-align:left;width:100%}
+.bn .bh{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.bn .bt{display:block;font-weight:700;font-size:16px;line-height:1.25}
+.bn .lbl,.bn .tbar{display:block}
+.bn .bw{font-size:14px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+.bn .bf{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:auto;padding-top:10px}
+.bn .bc{display:block;font:900 24px/1 "Zen Kaku Gothic New",Inter,sans-serif;white-space:nowrap;margin-bottom:4px}
+.tbar{height:6px;border-radius:3px;background:var(--p2);overflow:hidden;margin-top:8px}
+.tbar i{display:block;height:100%;border-radius:3px;background:var(--red)}
+.avs{display:flex;align-items:center;padding-left:8px}
+.avs .av{width:34px;height:34px;margin-left:-8px;box-shadow:0 0 0 2px var(--p1)}
+.avs .more{margin-left:4px;font-size:12px;color:var(--mut);font-weight:600}
+/* checklist */
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}
+.seg button{border:0;background:transparent;border-radius:9px;min-height:40px;font-weight:600;color:var(--mut);font-size:14px;padding:0 6px}
+.seg button[aria-pressed=true]{background:var(--p2);color:var(--ink)}
+.seg.ck{margin:10px 0 2px}
+.seg .ckn{margin-left:6px;font-weight:500;opacity:.75;font-variant-numeric:tabular-nums}
+.seg button.late::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:5px;vertical-align:middle;box-shadow:0 0 6px var(--red)}
+.seg.wd button{padding:0 2px;font-size:13px}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .pills button{min-height:42px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);padding:0 14px 0 10px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;gap:8px}
 .pills button::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid currentColor;box-sizing:border-box}
 .pills button[aria-pressed=true]{color:var(--ink);border-color:var(--p2);background:var(--p2)}
 .pills button[aria-pressed=true]::before{border-color:var(--red);background:radial-gradient(circle,var(--red) 0 4px,transparent 4.5px)}
-.hs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,72%);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1 * var(--g));padding:0 var(--g) 4px;scroll-padding-inline:var(--g);scrollbar-width:none}
-@media(min-width:760px){.hs{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;margin-inline:0;padding-inline:0}}
-.bn{background:var(--p1);border:1px solid var(--line);border-radius:16px;padding:14px;scroll-snap-align:start;display:flex;flex-direction:column;gap:2px}
-.bn .bt{font-weight:700;font-size:15px;line-height:1.25}
-.bn .bc{font:900 26px/1 "Zen Kaku Gothic New",Inter,sans-serif;margin-top:auto;padding-top:10px;white-space:nowrap}
-.tbar{height:8px;border-radius:4px;background:var(--p2);overflow:hidden;margin-top:8px}
-.tbar i{display:block;height:100%;border-radius:4px;background:var(--t,var(--red))}
-.score{font:900 44px/1 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.02em;white-space:nowrap}
-.score small{font-size:16px;color:var(--mut);font-family:Inter,sans-serif;font-weight:600}
-.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 14px}
-.rlab{font-size:13px;color:var(--mut);margin:0 0 4px 2px}
-.trow{display:grid;grid-template-columns:86px minmax(0,1fr) 26px;align-items:center;gap:10px;font-size:14px;min-height:32px}
-.trow>span:first-child{display:flex;align-items:center;gap:8px;font-weight:600}
-.trow .tbar{margin:0}
-.trow b{text-align:right;font:900 17px "Zen Kaku Gothic New",Inter,sans-serif}
-.wrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border:0;border-top:1px solid var(--line);background:none;width:100%;text-align:left}
-.wrow:first-of-type{border-top:0}
-.wrow b{font-size:15px}
-.gain{display:flex;align-items:center;gap:8px;font:900 28px/1 "Zen Kaku Gothic New",Inter,sans-serif;white-space:nowrap}
-.gain.z{color:var(--mut);font-size:20px}
-.foot{margin:10px 0 0}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:0 0 10px;scrollbar-width:none}
-.chip{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);font-weight:600;font-size:14px}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.sep{flex:none;width:1px;background:var(--line);margin:6px 2px}
-.search{display:block;width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--p1);border:1px solid var(--line);border-radius:12px;min-height:46px;padding:0 14px;margin-bottom:12px}
-.ug{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
-.u{position:relative;border-radius:16px;overflow:hidden;background:var(--p1);border:1px solid var(--line)}
-.u.on{border-color:color-mix(in srgb,var(--t) 55%,var(--line))}
-.ub{display:block;width:100%;padding:0;border:0;background:none;text-align:left;color:inherit}
-.art{display:block;aspect-ratio:1/1;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--t) 16%,#1c1c22),#111115 75%)}
-.on .art,.ud .art{background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--t) 72%,#15151a),color-mix(in srgb,var(--t) 16%,#111115) 80%)}
-.art svg,.art img,.av svg,.av img{display:block;width:100%;height:100%;object-fit:cover}
-.u:not(.on) .art svg,.u:not(.on) .art img{filter:grayscale(1) brightness(.7);opacity:.75}
-.ub:hover .art{filter:brightness(1.1)}
-.cap{display:block;padding:6px 9px 9px}
-.cap b{display:block;font:900 15px/1.15 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cap span{display:block;font-size:13px;line-height:1.25;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.u:not(.on) .cap b{color:var(--mut)}
-.tierb{position:absolute;top:7px;left:7px;font-size:13px;font-weight:800;line-height:1;padding:4px 7px;border-radius:999px;background:rgba(0,0,0,.62);color:#fff;pointer-events:none}
-.tierb.t0{background:var(--red)}
-.ownb{position:absolute;top:0;right:0;width:44px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0}
-.ownb i{width:24px;height:24px;border-radius:50%;border:2px solid rgba(255,255,255,.75);background:rgba(0,0,0,.45);display:grid;place-items:center}
-.ownb svg{opacity:0}
-.ownb[aria-pressed=true] i{background:var(--red);border-color:var(--red)}
-.ownb[aria-pressed=true] svg{opacity:1}
-.u.empty{display:grid;place-items:center;aspect-ratio:1/1;border-style:dashed;color:var(--mut);font-size:13px;background:transparent}
-.av{width:48px;height:48px;border-radius:50%;overflow:hidden;flex:none;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--t) 72%,#15151a),#121217 80%)}
-.ud{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:center}
-.ud .art{border-radius:18px;overflow:hidden}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
-.tabs{position:sticky;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(11,11,14,.94);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
-.tabs button{border:0;background:transparent;color:var(--mut);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:63px;font-size:13px;font-weight:600}
-.tabs button[aria-current=page]{color:var(--ink)}
-.tabs button[aria-current=page] svg{color:var(--red)}
-.sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
-.sheet[hidden]{display:none}
-.scrim{position:absolute;inset:0;background:rgba(0,0,0,.62)}
-.sp{position:relative;width:100%;max-width:560px;max-height:88svh;overflow:auto;background:var(--p1);border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;padding:8px var(--g) calc(20px + env(safe-area-inset-bottom,0px))}
-.sp:focus{outline:none}
-@media(min-width:760px){.sheet{align-items:center}.sp{border-radius:22px;border-bottom:1px solid var(--line);padding:8px 22px 22px}}
-.grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 6px}
-.shh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.shh h3{font:900 22px/1.1 "Zen Kaku Gothic New",Inter,sans-serif}
-.stack>*+*{margin-top:12px}
-.f{display:grid;gap:6px;font-size:13px;color:var(--mut)}
-.f input,.f select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px;width:100%}
-.g2f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.g3b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:3px;gap:3px}
-.seg button{border:0;background:transparent;border-radius:9px;min-height:40px;font-weight:600;color:var(--mut);font-size:14px;padding:0 6px}
-.seg button[aria-pressed=true]{background:var(--p2);color:var(--ink)}
-.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px;cursor:pointer}
-.sw input,input.tg{appearance:none;-webkit-appearance:none;width:48px;height:28px;border-radius:14px;background:var(--line);position:relative;flex:none;margin:0;cursor:pointer}
-.sw input::after,input.tg::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff}
-.sw input:checked,input.tg:checked{background:var(--red)}
-.sw input:checked::after,input.tg:checked::after{left:23px}
-.f textarea{font:16px/1.4 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%;resize:vertical;min-height:120px}
-.res{background:var(--p2);border-radius:14px;padding:12px 14px;font-size:15px}
-.hist{border-top:1px solid var(--line);padding-top:8px}
-.hrow{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px;font-size:14px;padding:6px 0}
-button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-@media(max-width:400px){.logo .kj{display:none}.ring{width:120px;height:120px}}
-@media(prefers-reduced-motion:no-preference){#ring line{transition:stroke .3s}.meter i{transition:width .4s}}
-html{-webkit-text-size-adjust:100%}
-.art img.ga,.av img.ga{object-position:50% 16%}
-.tabs button{position:relative}
-.bd{position:absolute;top:11px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
-.bd[hidden]{display:none}
-.seg.ck{margin:4px 0 12px}
-.seg .ckn{margin-left:6px;font-weight:500;opacity:.75;font-variant-numeric:tabular-nums}
-.seg button.late::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);margin-left:5px;vertical-align:middle;box-shadow:0 0 6px var(--red)}
-.seg.wd button{padding:0 2px;font-size:13px}
 .ckf{display:flex;justify-content:flex-end;margin:2px -8px -12px 0}
-#tk-t{width:100%;resize:vertical;font:inherit;line-height:1.5}
-.tierb.cus{box-shadow:0 0 0 2px #fff}
-.tierp{display:grid;gap:8px}
-.tnote{display:flex;align-items:center;flex-wrap:wrap;gap:0 6px;min-height:36px}
-.tnote .lnk{min-height:36px;padding:0 4px;font-size:inherit}
+/* events */
+.ev h3{margin-top:6px}
+.shop{margin:10px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:6px}
+.shop li{counter-increment:s;display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;font-size:15px}
+.shop li::before{content:counter(s);width:22px;height:22px;border-radius:50%;background:var(--p2);display:grid;place-items:center;font-size:12px;font-weight:700;margin-top:1px}
+.shop li:first-child::before{background:var(--red);color:#fff}
+.tip{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--p2);font-size:14px}
+.up{display:grid;grid-template-columns:58px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.up:first-of-type{border-top:0;padding-top:0}
+.up .ud8{font:900 17px/1.1 "Zen Kaku Gothic New",Inter,sans-serif}
+.up .ud8 small{display:block;font:600 12px Inter,sans-serif;color:var(--mut);margin-top:3px}
+.teamrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+/* codes and news */
 .nbar{display:flex;align-items:center;gap:10px;width:100%;background:var(--p1);border:1px solid var(--line);border-radius:14px;padding:0 10px 0 14px;min-height:48px;margin-bottom:12px;font-weight:600;text-align:left}
 .nbar::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red);flex:none}
 .nbar span{flex:1}
@@ -210,13 +132,143 @@ html{-webkit-text-size-adjust:100%}
 .cd code{font:700 17px/1.25 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.02em;overflow-wrap:anywhere;color:var(--ink)}
 .cd.used code{text-decoration:line-through;color:var(--mut)}
 .cdu{display:grid;justify-items:center;gap:3px;font-size:12px;color:var(--mut);cursor:pointer;min-width:48px}
+input.tg{appearance:none;-webkit-appearance:none;width:48px;height:28px;border-radius:14px;background:var(--line);position:relative;flex:none;margin:0;cursor:pointer}
+input.tg::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff}
+input.tg:checked{background:var(--red)}
+input.tg:checked::after{left:23px}
 .old{margin-top:10px;font-size:14px;color:var(--mut)}
 .old summary{cursor:pointer;min-height:40px;display:flex;align-items:center}
 .ni h3{margin:8px 0 4px;font-size:17px;line-height:1.3}
 .ni p{margin:0;font-size:15px}
 .nih{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .src{padding:0;min-height:40px;display:inline-flex;align-items:center;font-size:14px}
-html[lang=zh-CN] h2,html[lang=zh-CN] .sec,html[lang=zh-CN] .tname,html[lang=zh-CN] .cap b,html[lang=zh-CN] .shh h3{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:0}
+/* characters */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:0 0 10px;scrollbar-width:none}
+.chip{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mut);font-weight:600;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sep{flex:none;width:1px;background:var(--line);margin:6px 2px}
+.search{display:block;width:100%;font:16px Inter,sans-serif;color:var(--ink);background:var(--p1);border:1px solid var(--line);border-radius:12px;min-height:46px;padding:0 14px;margin-bottom:12px}
+.seg.top2{margin-bottom:12px}
+.tg2{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;margin-bottom:14px}
+.tg2>b{display:grid;place-items:center;align-self:start;height:44px;border-radius:12px;background:var(--p2);font:900 19px/1 "Zen Kaku Gothic New",Inter,sans-serif}
+.tg2.t0>b{background:var(--red);color:#fff}
+.tg2.t1>b{background:#5a2620}
+.tg2.tn>b{font-size:13px;color:var(--mut)}
+.ug{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
+@media(min-width:760px){.ug{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}}
+.ev p.mut{font-size:15px}
+.u{position:relative;border-radius:16px;overflow:hidden;background:var(--p1);border:1px solid color-mix(in srgb,var(--t) 40%,var(--line))}
+.ub{display:block;width:100%;padding:0;border:0;background:none;text-align:left;color:inherit}
+.art{display:block;aspect-ratio:1/1;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--t) 72%,#15151a),color-mix(in srgb,var(--t) 16%,#111115) 80%)}
+.art img,.av img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.art .ini,.av .ini{display:grid;place-items:center;width:100%;height:100%;font:900 22px/1 "Zen Kaku Gothic New",Inter,sans-serif;color:#fff}
+.av .ini{font-size:14px}
+.ub:hover .art{filter:brightness(1.1)}
+.cap{display:block;padding:6px 8px 8px}
+.cap b{display:block;font:900 14px/1.15 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap span{display:block;font-size:12px;line-height:1.25;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tdot{position:absolute;top:7px;left:7px;width:10px;height:10px;border-radius:50%;background:var(--t);box-shadow:0 0 0 2px rgba(0,0,0,.5);pointer-events:none}
+.nb{position:absolute;top:6px;right:6px;font-size:11px;font-weight:800;line-height:1;padding:4px 6px;border-radius:999px;background:var(--red);color:#fff;pointer-events:none}
+.av{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:none;background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--t) 72%,#15151a),#121217 80%);display:block}
+.uc{display:inline-flex;align-items:center;gap:8px;min-height:48px;border-radius:999px;border:1px solid var(--line);background:var(--p2);padding:2px 12px 2px 2px;font-weight:600;font-size:14px;text-align:left}
+.uc .av{width:40px;height:40px}
+.uc small{display:block;font-weight:500;font-size:12px;color:var(--mut)}
+.ud{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center}
+.ud .art{border-radius:18px;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.t3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.t3>div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:8px 10px;display:grid;gap:2px}
+.t3 b{font:900 22px/1 "Zen Kaku Gothic New",Inter,sans-serif}
+.t3 b.t0{color:var(--red)}
+.t3 span{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.blk{border-top:1px solid var(--line);padding-top:12px}
+.blk h4{margin:0 0 6px;font-size:13px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+html[lang=zh-CN] .blk h4{text-transform:none;letter-spacing:.02em}
+.kv{display:grid;gap:10px}
+.kv div{display:grid;gap:2px}
+.kv span{font-size:13px;color:var(--mut)}
+.verd{display:flex;gap:10px;align-items:flex-start;background:var(--p2);border-radius:14px;padding:10px 12px}
+.verd p{margin:0;font-size:15px}
+.tm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.tm .uc{border-radius:16px;flex-direction:column;align-items:center;padding:10px 4px 8px;gap:6px;text-align:center;background:var(--bg)}
+.tm .uc .av{width:52px;height:52px}
+.tm .uc span{font-size:13px;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ul.bl{margin:6px 0 0;padding-left:20px}
+ul.bl li{margin:4px 0}
+.back{display:inline-flex;align-items:center;gap:4px;background:none;border:0;color:var(--mut);font-weight:600;min-height:44px;padding:0 6px 0 0;margin-bottom:4px}
+/* guides */
+.gl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;background:var(--p1);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:8px}
+.gl b{display:block;font-size:16px}
+.gl span{display:block;font-size:14px;color:var(--mut);margin-top:2px}
+.gl svg{color:var(--mut)}
+.gl.hi{background:linear-gradient(135deg,var(--redbg),var(--p1) 70%)}
+.rd h2{margin-top:4px}
+.rd .sum{font-size:17px;color:var(--mut);margin:6px 0 4px}
+.rd section{margin-top:18px}
+.rd h3{font-size:18px;margin-bottom:6px}
+.rd p{margin:6px 0 0}
+.rd ul{margin:6px 0 0;padding-left:20px}
+.rd li{margin:5px 0}
+.gt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.gt:first-child{border-top:0}
+.gt b{font-size:15px}
+.gt .zh{font-size:15px;font-weight:700;font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif}
+.gt p{grid-column:1/-1;margin:0;font-size:14px;color:var(--mut)}
+/* tools */
+.pbig{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:10px 0 12px}
+.pbig b{font:900 clamp(48px,13vw,64px)/.95 "Zen Kaku Gothic New",Inter,sans-serif;letter-spacing:-.03em}
+.pbig span{font-weight:600}
+.meter{position:relative;display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--p2)}
+.meter::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 2px),var(--p1) calc(12.5% - 2px) 12.5%)}
+.meter i{display:block;height:100%}
+.meter .mp{background:#e6e6ec}
+.meter .mh{background:var(--red)}
+.mlab{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mut);margin:6px 0 2px}
+.f{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+.f input,.f select{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;min-height:46px;width:100%}
+.f textarea{font:16px/1.5 Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 12px;width:100%;resize:vertical;min-height:120px}
+.g2f{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;font-size:15px;cursor:pointer}
+.sw input{appearance:none;-webkit-appearance:none;width:48px;height:28px;border-radius:14px;background:var(--line);position:relative;flex:none;margin:0;cursor:pointer}
+.sw input::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff}
+.sw input:checked{background:var(--red)}
+.sw input:checked::after{left:23px}
+.res{background:var(--p2);border-radius:14px;padding:12px 14px;font-size:15px}
+.cal{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:15px}
+.cal:first-of-type{border-top:0}
+.cal .cd8{font-size:13px;color:var(--mut);line-height:1.3}
+.cal.past{opacity:.5}
+.cal .pill{font-size:12px;padding:4px 8px}
+/* search */
+.sr h4{margin:16px 0 6px;font-size:13px;color:var(--mut);font-weight:700}
+.sr h4:first-child{margin-top:4px}
+.sri{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;min-height:52px}
+.sri b{display:block;font-size:15px}
+.sri span{display:block;font-size:13px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.sri .gi{width:40px;height:40px;border-radius:12px;background:var(--p2);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--mut)}
+mark{background:none;color:var(--red);font-weight:700}
+/* frame */
+.tabs{position:sticky;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:rgba(11,11,14,.94);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.tabs button{position:relative;border:0;background:transparent;color:var(--mut);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:63px;font-size:12px;font-weight:600}
+.tabs button[aria-current=page]{color:var(--ink)}
+.tabs button[aria-current=page] svg{color:var(--red)}
+.bd{position:absolute;top:11px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
+.bd[hidden]{display:none}
+.sheet{position:fixed;inset:0;z-index:20;display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.scrim{position:absolute;inset:0;background:rgba(0,0,0,.62)}
+.sp{position:relative;width:100%;max-width:600px;max-height:92svh;overflow:auto;overscroll-behavior:contain;background:var(--p1);border:1px solid var(--line);border-bottom:0;border-radius:22px 22px 0 0;padding:8px var(--g) calc(20px + env(safe-area-inset-bottom,0px))}
+.sp:focus{outline:none}
+@media(min-width:760px){.sheet{align-items:center}.sp{border-radius:22px;border-bottom:1px solid var(--line);padding:8px 22px 22px}}
+.grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 6px}
+.shh{position:sticky;top:-8px;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-8px calc(-1 * var(--g)) 10px;padding:8px var(--g) 4px;background:var(--p1)}
+@media(min-width:760px){.shh{margin-inline:-22px;padding-inline:22px}}
+.shh h3{font:900 22px/1.15 "Zen Kaku Gothic New",Inter,sans-serif}
+.empty{padding:18px 0;color:var(--mut)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media(max-width:400px){.logo .kj{display:none}.ud{grid-template-columns:96px minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.meter i{transition:width .4s}}
+html[lang=zh-CN] h2,html[lang=zh-CN] .sec,html[lang=zh-CN] .tname,html[lang=zh-CN] .cap b,html[lang=zh-CN] .shh h3,html[lang=zh-CN] .rd h3{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:0}
 </style>
 </head>
 <body>
@@ -224,14 +276,16 @@ html[lang=zh-CN] h2,html[lang=zh-CN] .sec,html[lang=zh-CN] .tname,html[lang=zh-C
   <header class="top">
     <div class="logo"><span class="led" id="led" aria-hidden="true"></span>Soul Pager<span class="kj">伝令神機</span></div>
     <div class="tr">
+      <button class="icon" data-act="sheet" data-v="search" aria-label="Search" data-ta="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg></button>
       <button class="icon" data-act="sheet" data-v="settings" aria-label="Settings" data-ta="Settings"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></button>
     </div>
   </header>
   <main id="view"><p class="mut">Opening your Soul Pager…</p></main>
   <nav class="tabs" aria-label="Screens" data-ta="Screens">
-    <button data-tab="home"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="6" width="8" height="6" rx="1"/><path d="M9.5 16.5h5" stroke-linecap="round"/></svg><span data-t="Home">Home</span></button>
-    <button data-tab="roster"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span data-t="Roster">Roster</span></button>
-    <button data-tab="news"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7.5 9h5M7.5 12.5h5M7.5 16h3"/></svg><span data-t="News">News</span><i class="bd" id="nbd" hidden></i></button>
+    <button data-tab="today"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="3"/><rect x="8" y="6" width="8" height="6" rx="1"/><path d="M9.5 16.5h5" stroke-linecap="round"/></svg><span data-t="Today">Today</span><i class="bd" id="tbd" hidden></i></button>
+    <button data-tab="chars"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg><span data-t="Characters">Characters</span></button>
+    <button data-tab="guides"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5V20"/></svg><span data-t="Guides">Guides</span></button>
+    <button data-tab="tools"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3"/><path d="M8 7h8"/><path d="M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg><span data-t="Tools">Tools</span></button>
   </nav>
 </div>
 <div class="sheet" id="sh" hidden>
@@ -244,163 +298,70 @@ html[lang=zh-CN] h2,html[lang=zh-CN] .sec,html[lang=zh-CN] .tname,html[lang=zh-C
 </div>
 <script>
 {
-const P=0.008,COST=160,LKEY='soulpager-v1';
-const R=[
-["ichigo-fh","Ichigo · Full Hollowfication","SSR","Assault","Slash","Karakura","T0","official","2026-11-25"],
-["ichigo-dz","Ichigo · Dual Zangetsu","SSR","Assault","Thrust","Karakura","T0","guide","2026-07-15"],
-["ichigo-ih","Ichigo · Inner Hollow","SSR","Tactic","Slash","Karakura","T0","guide","2026-06-05"],
-["ichigo-bk","Ichigo · Bankai","SSR","Assault","Slash","Karakura","T1","inferred","2025-11-21"],
-["ichigo-sk","Ichigo · Shikai","SR","Assault","Slash","Karakura","T3","inferred",""],
-["ichigo-in","Ichigo · Initial","SR","Assault","Slash","Karakura","T3","inferred",""],
-["kisuke-bk","Kisuke Urahara · Bankai","SSR","Support","Slash","Urahara Shop","T0","guide","2026-11-04"],
-["kisuke","Kisuke Urahara","SSR","Support","Slash","Urahara Shop","T1","inferred",""],
-["kensei","Kensei Muguruma · Bankai","SSR","Support","Strike","Visored","T0","guide","2026-10-16"],
-["candice","Candice Catnipp","SSR","Support","Finesse","Quincy","T0","guide","2026-09-23"],
-["uryu-v","Uryū Ishida · Vollständig","SSR","Tactic","Finesse","Quincy","T0","guide","2026-09-02"],
-["bambietta","Bambietta Basterbine","SSR","Assault","Finesse","Quincy","T0","guide","2026-08-11"],
-["ulq-r","Ulquiorra · Resurrección","SSR","Assault","Spirit","Espada","T0","guide","2026-06-26"],
-["grimm-r","Grimmjow · Resurrección","SSR","Assault","Strike","Espada","T0","guide","2026-05-15"],
-["szayel","Szayelaporro Granz","SSR","Support","Spirit","Espada","T0","guide","2026-04-24"],
-["mayuri","Mayuri Kurotsuchi","SSR","Support","Thrust","Gotei 13","T0","guide","2026-03-13"],
-["soifon","Soi Fon","SSR","Tactic","Strike","Gotei 13","T1","guide","2026-04-03"],
-["nelliel","Nelliel Tu Odelschwanck","SSR","Tactic","Thrust","Espada","T1","guide","2026-02-20"],
-["aizen","Sōsuke Aizen","SSR","Tactic","Spirit","Traitor captain","T1","guide","2025-12-19"],
-["kenpachi","Kenpachi Zaraki","SSR","Assault","Slash","Gotei 13","T1","guide","2026-01-30"],
-["toshiro","Tōshirō Hitsugaya","SSR","Assault","Spirit","Gotei 13","T2","guide","2025-12-05"],
-["gin","Gin Ichimaru","SSR","Assault","Thrust","Traitor captain","T1","inferred","2026-01-09"],
-["yoruichi","Yoruichi Shihōin","SSR","Assault","Strike","Urahara Shop","T1","inferred",""],
-["byakuya","Byakuya Kuchiki","SSR","Tactic","Slash","Gotei 13","T3","inferred",""],
-["tosen","Kaname Tōsen","SSR","Tactic","Thrust","Traitor captain","T2","snippet",""],
-["komamura","Sajin Komamura","SSR","Tactic","Strike","Gotei 13","T3","inferred",""],
-["ikkaku","Ikkaku Madarame","SSR","Assault","Thrust","Gotei 13","T3","inferred",""],
-["stark","Coyote Stark","SR+","Assault","Finesse","Espada","new","upcoming","2026-12-09"],
-["ulq","Ulquiorra Cifer","SR+","Assault","Spirit","Espada","T1","inferred",""],
-["grimm","Grimmjow Jaegerjaquez","SR+","Assault","Strike","Espada","T2","inferred",""],
-["rukia","Rukia Kuchiki","SR","Tactic","Spirit","Gotei 13","T3","guide",""],
-["orihime","Orihime Inoue","SR","Support","Spirit","Karakura","T3","guide",""],
-["uryu","Uryū Ishida","SR","Tactic","Thrust","Karakura","T3","guide",""],
-["chad","Yasutora Sado","SR","Assault","Strike","Karakura","T4","guide",""],
-["renji","Renji Abarai","SR","Assault","Thrust","Gotei 13","T4","guide",""],
-["rangiku","Rangiku Matsumoto","SR","Support","Thrust","Gotei 13","T2","guide",""],
-["yachiru","Yachiru Kusajishi","SR","Support","Slash","Gotei 13","T2","guide",""],
-["momo","Momo Hinamori","SR","Support","Spirit","Gotei 13","T2","inferred","2025-12-05"],
-["nemu","Nemu Kurotsuchi","SR","Support","Strike","Gotei 13","T4","inferred",""],
-["ururu","Ururu Tsumugiya","SR","Assault","Spirit","Urahara Shop","T4","guide",""]];
-const NICK={aizen:'Aizen',komamura:'Komamura',tosen:'Tōsen',stark:'Stark',chad:'Chad',szayel:'Szayel',soifon:'Soi Fon'};
-const mkU=a=>{const p=a[1].split(' · ');return {id:a[0],name:a[1],rar:a[2],role:a[3],type:a[4],fac:a[5],tier:a[6],conf:a[7],rel:a[8],nick:NICK[a[0]]||p[0].split(' ')[0],vr:p[1]||''}};
-/* U, byId, BANNERS, TARGETS = built-in data (R, B0) plus updates carried over from a claude.ai backup (S.upd); rebuilt by applyData() */
-const U=[],byId=Object.create(null),LOOK=Object.create(null),BANNERS=[],TARGETS=Object.create(null);
-const TP={T0:5,T1:4,T2:3,T3:2,T4:1,new:2},TIERS=Object.keys(TP),RARS=['SSR','SR+','SR','R'];
-const TYPES=['Slash','Thrust','Spirit','Strike','Finesse'],ROLES=['Tactic','Assault','Support'];
+/* Soul Pager: a pocket guide for BLEACH: Soul Resonance.
+   The guide content lives in data/*.json and news.json next to this page (see README.md); this script only shows it.
+   Everything a player types (checklist ticks, used codes, planner numbers, settings) stays on their phone. */
+const LKEY='soulpager-v1',P=0.008,COST=160;
+const TYPES=['Slash','Thrust','Spirit','Strike','Finesse'],ROLES=['Assault','Tactic','Support'],TIERS=['T0','T1','T2','T3','T4'],MODES=['story','boss','ua'],RARS=['SSR','SR+','SR','R'];
 const TC={Slash:'#ffcc4d',Thrust:'#5aa9ff',Spirit:'#b58cff',Strike:'#ff8c42',Finesse:'#34d6a8'};
 const tc=t=>TC[t]||'#8a8a96';
-const RERUN0=['ichigo-dz','ichigo-ih','kisuke-bk','kensei','candice','uryu-v','bambietta','ulq-r','grimm-r','szayel','mayuri','soifon','nelliel','aizen','kenpachi','toshiro'];
-const B0=[
-{id:'fh',n:'Full Hollowfication Ichigo',nz:'完全虚化 黑崎一护',tn:'Hollowfication Ichigo',tnz:'虚化一护',k:'Limited character',s:'2026-11-24T21:00:00Z',e:'2026-12-15T20:59:59Z',u:['ichigo-fh']},
-{id:'stamp',n:'"Who Are You" stamp',nz:'"Who Are You" 印章',k:'Limited stamp',s:'2026-11-24T21:00:00Z',e:'2026-12-15T20:59:59Z',u:[]},
-{id:'rerun',n:'Anniversary rerun',nz:'周年复刻',tn:'Rerun pick',tnz:'复刻自选',k:'Any of 16 limited SSRs',s:'2026-11-20T07:00:00Z',e:'2026-12-16T06:59:59Z',u:RERUN0,rr:true},
-{id:'stark',n:'Coyote Stark',nz:"柯雅泰·史塔克",k:'Limited SR+',s:'2026-12-09T00:00:00Z',e:null,u:['stark']}];
-const freshUpd=()=>({units:[],banners:[],tiers:{},at:0});
+/* how sure a fact is; the files use these words, the app shows the labels */
+const CONF=['official','guide','community','cn-server','rumor'];
+const CONFL={official:'Official',guide:'Guides agree',community:'One source','cn-server':'CN server',rumor:'Rumor'};
+const CONFD={official:'From the publisher: in-game text, the official X account or site.',guide:'Two or more community guides agree.',community:'One guide or player report, or guides disagree.','cn-server':'Seen on the Chinese server. Global usually gets it later, but dates and details can change.',rumor:'Not confirmed. Treat it as a maybe.'};
+const MODEL={story:'Story',boss:'Boss',ua:'Unknown Adv.'};
+const PULLV={must:'Must pull',good:'Worth it',optional:'Optional',skip:'Skip'};
+const BANV={pull:'Pull',maybe:'Only if…',skip:'Skip'};
+const KINDB={limited:'Limited',stamp:'Stamp',rerun:'Rerun',standard:'Standard'};
+const GTAGS={start:'Getting started',spend:'Spending',pulls:'Pulls & pity',stamps:'Stamps',materials:'Materials',modes:'Game modes',combat:'Combat'};
+const GKINDS={currency:'Currency',item:'Item',mode:'Mode',system:'System',stat:'Stat',status:'Status'};
+const NTAGS={update:'Update',event:'Event',banner:'Banner',codes:'Codes',maintenance:'Maintenance'};
+/* starting checklists; players can rename every list (S.lists) because guides disagree on mode names */
 const TASKS=['Daily missions','Training Room','Supply run','Guild boss','Spend stamina','Card Jade'];
-/* weekly and monthly starting lists: guides disagree on mode names, so players can edit every list (S.lists) */
 const WTASKS=['Weekly missions','Frenzy Feast','Battle Rewind','Unknown Adventure'],MTASKS=['Ticket Stub Exchange'];
 const CKDEF={d:TASKS,w:WTASKS,m:MTASKS};
 const EXPV={char:[500,3000,10000,20000],wpn:[500,2000,5000,10000]};
-const SAMPLE_OWNED=['ichigo-bk','ichigo-in','ichigo-sk','ichigo-ih','toshiro','aizen','kenpachi','mayuri','soifon','kisuke','yoruichi','byakuya','rukia','orihime','uryu','chad','renji','rangiku','yachiru','momo','nemu','ururu','grimm','ulq'];
-/* when the built-in game data (R, B0) was last brought up to date: change both when you update them */
-const DATA_AT='2026-12-04',DATA_TS=Date.parse(DATA_AT+'T00:00:00Z');
+/* game art in pics/: id -> file name (filled in when the page is built) */
+const ART=Object.assign(Object.create(null),{"aizen":"aizen.webp","bambietta":"bambietta.webp","byakuya":"byakuya.webp","candice":"candice.webp","chad":"chad.webp","gin":"gin.webp","grimm-r":"grimm-r.webp","grimm":"grimm.jpg","ichigo-bk":"ichigo-bk.png","ichigo-dz":"ichigo-dz.webp","ichigo-fh":"ichigo-fh.jpg","ichigo-ih":"ichigo-ih.webp","ichigo-in":"ichigo-in.webp","ichigo-sk":"ichigo-sk.webp","ikkaku":"ikkaku.jpg","kenpachi":"kenpachi.webp","kensei":"kensei.jpg","kisuke-bk":"kisuke-bk.jpg","kisuke":"kisuke.webp","komamura":"komamura.webp","mayuri":"mayuri.webp","momo":"momo.webp","nelliel":"nelliel.webp","nemu":"nemu.webp","orihime":"orihime.webp","rangiku":"rangiku.webp","renji":"renji.webp","rukia":"rukia.webp","soifon":"soifon.webp","stark":"stark.jpg","szayel":"szayel.webp","tosen":"tosen.webp","toshiro":"toshiro.webp","ulq-r":"ulq-r.webp","ulq":"ulq.webp","ururu":"ururu.webp","uryu-v":"uryu-v.webp","uryu":"uryu.webp","yachiru":"yachiru.webp","yoruichi":"yoruichi.webp"});
 const LANG0=/^zh/i.test(navigator.language||'')?'zh':'en';
-const fresh=()=>({v:1,sample:true,lang:LANG0,jade:5120,tickets:6,pity:23,spity:0,income:90,card:true,target:'fh',stamp:false,stam:{v:46,t:Date.now()},cap:120,regen:12,resetHour:5,wday:1,owned:SAMPLE_OWNED.slice(),done:[],doneDay:'',wdone:[],wkey:'',mdone:[],mkey:'',lists:{d:null,w:null,m:null},log:[],pics:[],used:[],tiers:{},exp:{mode:'char',need:25000,b:[10,6,3,1],w:[8,4,2,1]},upd:freshUpd()});
-const NUMK=new Set(Object.keys(fresh()).filter(k=>typeof fresh()[k]==='number'));
-const IDRE=/^[a-z0-9-]{1,40}$/,CODERE=/^[A-Za-z0-9_-]{1,40}$/;
-const MYT=['T0','T1','T2','T3','T4'];  /* tiers you can pick yourself; 'new' (not ranked) only comes from the built-in list */
+const IDRE=/^[a-z0-9-]{1,40}$/,CODERE=/^[A-Za-z0-9_-]{1,40}$/,DATE=/^\d{4}-\d{2}-\d{2}$/;
 const int=(v,lo,hi,d)=>{const n=Math.floor(+v);return isFinite(n)?Math.max(lo,Math.min(hi,n)):d};
-/* saved data and backups pass through here, so a bad or old file can never break the page */
+
+/* ---------- your data, on this phone only ---------- */
+const fresh=()=>({v:1,lang:LANG0,resetHour:5,wday:1,done:[],doneDay:'',wdone:[],wkey:'',mdone:[],mkey:'',lists:{d:null,w:null,m:null},used:[],
+  jade:0,tickets:0,pity:0,spity:0,income:0,card:false,stamp:false,target:'',until:'',exp:{mode:'char',need:0,b:[0,0,0,0],w:[0,0,0,0]},mode:'story'});
+const NUMK=new Set(['resetHour','wday','jade','tickets','pity','spity','income']);
+/* saved data passes through here, so a bad or old copy (including the earlier tracker version) can never break the page */
 function cleanState(j){
   const o=fresh();if(!j||typeof j!=='object')return o;
-  const ids=a=>Array.isArray(a)?[...new Set(a.filter(x=>typeof x==='string'&&IDRE.test(x)))]:[];
-  o.sample=!!j.sample;o.card=!!j.card;o.stamp=!!j.stamp;
   if(j.lang==='en'||j.lang==='zh')o.lang=j.lang;
-  o.jade=int(j.jade,0,1e8,o.jade);o.tickets=int(j.tickets,0,1e5,o.tickets);o.pity=int(j.pity,0,79,o.pity);o.spity=int(j.spity,0,39,o.spity);o.income=int(j.income,0,1e5,o.income);
-  o.cap=int(j.cap,1,999,o.cap);o.regen=[6,12].includes(+j.regen)?+j.regen:o.regen;o.resetHour=int(j.resetHour,0,23,o.resetHour);
-  if(typeof j.target==='string'&&/^[a-z0-9-]{1,40}$/i.test(j.target))o.target=j.target;
+  o.resetHour=int(j.resetHour,0,23,o.resetHour);o.wday=int(j.wday,0,6,1);
   o.doneDay=typeof j.doneDay==='string'?j.doneDay.slice(0,10):'';
-  o.wday=int(j.wday,0,6,1);
   const cl=a=>{if(!Array.isArray(a))return null;const r=[...new Set(a.filter(x=>typeof x==='string').map(x=>x.replace(/\s+/g,' ').trim().slice(0,40)).filter(Boolean))].slice(0,12);return r.length?r:null};
   if(j.lists&&typeof j.lists==='object')for(const k of ['d','w','m'])o.lists[k]=cl(j.lists[k]);
   const di=(a,k)=>Array.isArray(a)?[...new Set(a.filter(i=>Number.isInteger(i)&&i>=0&&i<(o.lists[k]||CKDEF[k]).length))]:[];
   o.done=di(j.done,'d');o.wdone=di(j.wdone,'w');o.mdone=di(j.mdone,'m');
   o.wkey=typeof j.wkey==='string'?j.wkey.slice(0,10):'';o.mkey=typeof j.mkey==='string'?j.mkey.slice(0,7):'';
-  if(Array.isArray(j.owned))o.owned=ids(j.owned);
-  o.pics=ids(j.pics);
   o.used=Array.isArray(j.used)?[...new Set(j.used.filter(x=>typeof x==='string'&&CODERE.test(x)))].slice(-200):[];
-  if(j.tiers&&typeof j.tiers==='object'&&!Array.isArray(j.tiers))for(const [id,t] of Object.entries(j.tiers).slice(0,300))if(IDRE.test(id)&&MYT.includes(t))o.tiers[id]=t;
-  if(j.stam&&isFinite(+j.stam.v)&&isFinite(+j.stam.t))o.stam={v:int(j.stam.v,0,9999,0),t:+j.stam.t};
-  if(j.exp&&typeof j.exp==='object'){const e=j.exp,a4=a=>[0,1,2,3].map(i=>Array.isArray(a)?int(a[i],0,1e6,0):0);o.exp={mode:e.mode==='wpn'?'wpn':'char',need:int(e.need,0,1e9,0),b:a4(e.b),w:a4(e.w)}}
-  if(Array.isArray(j.log))o.log=j.log.filter(x=>x&&typeof x==='object').slice(-300).map(x=>{const p=x.prev&&typeof x.prev==='object'?x.prev:null;
-    return {t:+x.t||0,b:['char','stamp','std'].includes(x.b)?x.b:'std',n:int(x.n,1,200,1),pay:['jade','tix','free'].includes(x.pay)?x.pay:'free',ssr:typeof x.ssr==='string'&&(x.ssr==='stamp'||IDRE.test(x.ssr))?x.ssr:null,
-      prev:p?{jade:int(p.jade,0,1e8,0),tickets:int(p.tickets,0,1e5,0),pity:int(p.pity,0,79,0),spity:int(p.spity,0,39,0),owned:ids(p.owned)}:null}});
-  if(j.upd&&typeof j.upd==='object'){const d=j.upd;o.upd={units:Array.isArray(d.units)?d.units.slice(0,200):[],banners:Array.isArray(d.banners)?d.banners.slice(0,200):[],tiers:d.tiers&&typeof d.tiers==='object'&&!Array.isArray(d.tiers)?d.tiers:{},at:+d.at||0}}
+  if(!j.sample){ /* the earlier version's sample numbers were never the player's own */
+    o.jade=int(j.jade,0,1e8,0);o.tickets=int(j.tickets,0,1e5,0);o.pity=int(j.pity,0,79,0);o.spity=int(j.spity,0,39,0);o.income=int(j.income,0,1e5,0);o.card=!!j.card;o.stamp=!!j.stamp;
+    if(j.exp&&typeof j.exp==='object'){const e=j.exp,a4=a=>[0,1,2,3].map(i=>Array.isArray(a)?int(a[i],0,1e6,0):0);o.exp={mode:e.mode==='wpn'?'wpn':'char',need:int(e.need,0,1e9,0),b:a4(e.b),w:a4(e.w)}}
+  }
+  if(typeof j.target==='string'&&/^[a-z0-9-]{1,40}$/i.test(j.target))o.target=j.target;
+  o.until=typeof j.until==='string'&&DATE.test(j.until)?j.until:'';
+  if(MODES.includes(j.mode))o.mode=j.mode;
   return o;
 }
 let S=fresh();
-const UI={tab:'home',sheet:null,q:'',own:'all',ft:'',recBanner:'char',recN:10,recPay:'jade',recSSR:'',recAfter:0,arm:false,bkMsg:'',bkErr:false,bkData:null,bkT:'',bkShow:false,copied:'',copyFail:''};
+const UI={tab:'today',sheet:null,cv:'tiers',ft:'',fr:'',q:'',tm:'all',guide:null,gloss:false,gq:'',gk:'',sq:'',unit:null,ustack:[],banner:null,allNews:false,copied:'',copyFail:'',arm:false,ck:'d',ckEdit:'d',gy:0};
 try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.v===1)S=cleanState(j)}catch(e){}
-try{const x=localStorage.getItem(LKEY+'-tab');if(x==='home'||x==='roster'||x==='news')UI.tab=x}catch(e){}
-UI.ck='d';UI.ckEdit='d';try{const x=localStorage.getItem(LKEY+'-ck');if(x==='d'||x==='w'||x==='m')UI.ck=x}catch(e){}
+try{const x=localStorage.getItem(LKEY+'-tab');UI.tab={home:'today',news:'today',roster:'chars'}[x]||(['today','chars','guides','tools'].includes(x)?x:'today')}catch(e){}
+try{const x=localStorage.getItem(LKEY+'-ck');if(x==='d'||x==='w'||x==='m')UI.ck=x}catch(e){}
+function persist(){try{localStorage.setItem(LKEY,JSON.stringify(S))}catch(e){}}
 
-/* language: English text is the key; ZH holds the Simplified Chinese */
+/* ---------- words and formats ---------- */
 const zh=()=>S.lang==='zh';
-const ZH=Object.assign(Object.create(null),{
-'Home':'主页','Roster':'角色','News':'资讯','Settings':'设置','Close':'关闭','Screens':'页面','now':'现在',
-'Showing sample data':'正在显示示例数据','Use my own':'改用我的','Stamina':'体力','of {n}':'上限 {n}','Stamina full at':'体力回满时间','Spent {n}':'消耗 {n}','Set':'设置',
-'Pull planner':'抽卡规划','Chance before it ends':'截止前抽到的几率','{d} left':'剩余 {d}','Ended':'已结束','Pity carries over':'保底会继承','{n} pulls short':'还差 {n} 抽','Guaranteed, {n} spare':'稳拿，多出 {n} 抽',
-'Pity {a} plus {b} pulls, out of 80 for the guarantee':'保底 {a}，再加 {b} 抽，80 抽必出','Pity {n}':'保底 {n}','+{n} by the end':'截止前 +{n}',' (stamp too)':'（含印章）','Free Jade gets you there around {d}.':'靠免费灵玉，大约 {d} 能攒够。',
-'Jade & pity':'灵玉与保底','Log pulls':'记录抽卡','Best pick for you':'最适合你的','Dailies':'每日','resets in {d}':'{d}后重置','resets {t}':'{t} 重置',
-'Banners':'卡池','in {d}':'{d}后','Open':'开放中','Starts {d}':'{d} 开始','Ends {d}, {t}':'{d} {t} 结束','No end date yet':'暂无结束日期',"No live banners in the app's game data yet.":'应用的游戏数据里暂时没有进行中的卡池。','Game data {d}':'游戏数据 {d}',
-'1 new redeem code':'1 个新兑换码','{n} new redeem codes':'{n} 个新兑换码',
-'Full':'已满',', tomorrow':'，明天','Regen is going to waste':'体力回复正在浪费','Full now. Spend some before it wastes more.':'体力已满，快去用掉，别再浪费。','Caps while you sleep. Spend {n} before bed.':'睡觉时会满，睡前先用掉 {n}。',
-'Daily missions':'日常任务','Training Room':'修炼室','Supply run':'补给','Guild boss':'公会首领','Spend stamina':'消耗体力','Card Jade':'领月卡灵玉',
-'Limited character':'限定角色','Limited stamp':'限定印章','Any of 16 limited SSRs':'16 位限定 SSR 任选','Limited SR+':'限定 SR+','Banner':'卡池','No live banner':'暂无进行中的卡池',
-'Best team':'最强队伍','None owned':'未拥有','Needs {r}':'缺 {r}','Worth pulling':'值得抽','For your teams':'为你的队伍','You own everything on the live banners.':'当前卡池的角色你都有了。',
-"Points a unit adds to its type's best team. T0 = 5 … T4 = 1, max 15.":'角色能为同属性最强队伍增加的分数。T0 = 5 … T4 = 1，满分 15。',
-'Characters':'角色','EXP calc':'经验计算','All':'全部','Owned':'已拥有','Missing':'未拥有','Search':'搜索','Search characters':'搜索角色','No characters match.':'没有符合的角色。','owned':'已拥有','New':'新','Own {n}':'拥有 {n}',
-'from {d}':'{d} 起','rerun':'复刻','limited banner':'限定卡池',
-'Slash':'斩击','Thrust':'突刺','Spirit':'灵力','Strike':'打击','Finesse':'技巧','Tactic':'战术','Assault':'突击','Support':'辅助',
-'Karakura':'空座町','Urahara Shop':'浦原商店','Visored':'假面军势','Quincy':'灭却师','Espada':'十刃','Gotei 13':'护廷十三队','Traitor captain':'叛变队长','Faction unknown':'阵营未知',
-'No live banner to plan for right now.':'目前没有可规划的卡池。','Spiritual Jade':'灵玉','Limited tickets':'限定抽卡券','Character pity':'角色保底','Free Jade a day':'每日免费灵玉','Monthly card (+100 a day)':'月卡（每日 +100）','Also get the stamp':'也要抽印章','Stamp pity':'印章保底',
-'160 Jade a pull. SSR guaranteed by 80, no 50/50, pity carries over.':'每抽 160 灵玉。80 抽必出 SSR，不会歪，保底会继承。',
-'Limited':'限定','Stamp':'印章','Standard':'常驻','Jade':'灵玉','Tickets':'抽卡券','Free':'免费','Pulls':'抽数','SSR result':'出的 SSR','None':'无','SSR stamp':'SSR 印章','Pulls after the SSR in this batch':'这批里出 SSR 之后的抽数',
-'{a} limited pulls, {b} SSR':'限定 {a} 抽，{b} 个 SSR','{a} limited pulls, {b} SSRs':'限定 {a} 抽，{b} 个 SSR',' · {n} per SSR (typical {m})':' · 平均 {n} 抽一个（一般 {m}）','No pulls logged yet':'还没有抽卡记录','Undo':'撤销',
-'limited':'限定','stamp':'印章','standard':'常驻','Log {n} pull':'记录 {n} 抽','Log {n} pulls':'记录 {n} 抽',' · {n} Jade':' · {n} 灵玉',' · {n} ticket':' · {n} 张券',' · {n} tickets':' · {n} 张券',
-'Set stamina':'设置体力','Stamina right now':'当前体力','Save':'保存',
-'Language':'语言','Stamina cap':'体力上限','Daily reset':'每日重置时间','Stamina regen':'体力回复','1 per 12 min':'每 12 分钟 1 点','1 per 6 min':'每 6 分钟 1 点','Your data':'你的数据','On this device · Backup':'存在本机 · 备份','Game data':'游戏数据',
-'Load sample':'载入示例','Clear everything':'清除全部','Tap again to clear':'再按一次清除',
-"A Soul Pager (伝令神機) is the phone Soul Reapers carry. Personal fan tool, not affiliated with the game's makers. Character art belongs to its owners.":'伝令神機是死神随身带的手机。这是个人粉丝工具，与游戏官方无关。角色图片版权归原作者所有。',
-'Level-up calculator':'升级计算器','Character EXP':'角色经验','Tamahagane':'玉钢','EXP needed':'所需经验','{v} items owned':'{v} 经验道具数量','Enter the EXP you need.':'输入所需经验。','Use {x}':'使用 {x}','nothing':'无',
-'Short by {n} EXP':'还差 {n} 经验','{n} EXP spills over, the least possible':'溢出 {n} 经验，已经是最少','Exact, nothing wasted':'刚好，没有浪费',
-'Not ranked':'未评级','Tier {t}':'{t} 级','Checklist':'清单','Daily':'每日','Weekly':'每周','Monthly':'每月','Edit list':'编辑清单','Edit daily list':'编辑每日清单','Edit weekly list':'编辑每周清单','Edit monthly list':'编辑每月清单','One item per line, up to 12.':'每行一项，最多 12 项。','Guides don’t agree on these mode names. Rename them to match your game.':'各攻略站对这些玩法的叫法不一，可改成与你游戏内一致的名称。','Resets every {d} at {t}. Change the day in Settings.':'每{d} {t} 重置，可在设置中更改。','Resets on the 1st of each month at {t}.':'每月 1 日 {t} 重置。','Use default list':'恢复默认清单','Weekly reset':'每周重置日','resets {t} · in {d}':'{t} 重置 · 还有 {d}','Weekly missions':'每周任务','Frenzy Feast':'Frenzy Feast 狂宴','Battle Rewind':'Battle Rewind 战斗回溯','Unknown Adventure':'未知冒险','Ticket Stub Exchange':'票根兑换','Your tier':'你的评级','From the tier list. Pick another to use your own.':'来自强度榜。点选其他等级即可改成你自己的评级。','The tier list doesn’t rank this one yet. Pick a tier to use your own.':'强度榜暂未评级。点选等级即可设定你自己的评级。','Set by you · tier list says {t}':'你的设定 · 强度榜为 {t}','Use tier list':'恢复榜单评级','Type ?':'属性 ?','Role ?':'定位 ?',' · arrives {d}':' · {d} 上线',' · released {d}':' · {d} 推出','I own this':'我已拥有','Use my picture':'用我的图片','Use default':'恢复默认','Your own picture stays on this device.':'你的图片只保存在本机。',
-'Backup':'备份','Your data is saved on this device only. Save a backup to keep it safe or to move it to another device.':'你的数据只保存在本机。备份一下，可以防丢失，也能搬到别的设备。',
-'Save backup':'保存备份','Copy code':'复制代码','Backup code':'备份代码','Restore':'恢复','Open backup file':'打开备份文件','Or paste a backup code':'或粘贴备份代码','Paste the code here':'在这里粘贴代码','Check code':'检查代码',
-'Backup from {d}':'{d} 的备份','{a} characters owned · {b} Jade. Restoring replaces everything on this device.':'拥有 {a} 个角色 · {b} 灵玉。恢复会覆盖本机的全部数据。','Cancel':'取消','Tap again to replace':'再按一次覆盖',
-'Restored.':'已恢复。','That is not a Soul Pager backup.':'这不是 Soul Pager 的备份。','Could not read that file.':'无法读取这个文件。','Backup ready.':'备份已准备好。','Backup saved to your downloads.':'备份已保存到下载文件夹。',
-'Could not save a file here. Use Copy code instead.':'这里无法保存文件，请改用复制代码。','Backup code copied. Paste it into Soul Pager on your other device.':'备份代码已复制。到另一台设备的 Soul Pager 里粘贴。','Copy the code below.':'请复制下面的代码。',
-'Redeem codes':'兑换码','{n} active':'{n} 个可用','Expires {d}':'{d} 过期','No expiry date known':'过期日未知','Copy':'复制','Copied':'已复制','Copy failed':'复制失败','Used':'已用','No active codes right now.':'目前没有可用的兑换码。',
-'Expired codes ({n})':'已过期的兑换码（{n}）','Latest news':'最新资讯','Updated {d}':'{d} 更新','Source':'来源','No news yet.':'暂无资讯。','Loading news…':'正在载入资讯…',
-'Could not load news. Check your connection.':'无法载入资讯，请检查网络。','Offline. Showing the last saved news.':'目前离线，显示上次保存的资讯。',
-'Update':'更新','Event':'活动','Codes':'兑换码','Maintenance':'维护'
-});
-/* Chinese character names: id -> {n: full name with version, s: short name} */
-const ZHN=Object.assign(Object.create(null),{"ichigo-fh":{"n":"黑崎一护 · 完全虚化","s":"一护"},"ichigo-dz":{"n":"黑崎一护 · 双刀斩月","s":"一护"},"ichigo-ih":{"n":"黑崎一护 · 内在的虚","s":"一护"},"ichigo-bk":{"n":"黑崎一护 · 卍解","s":"一护"},"ichigo-sk":{"n":"黑崎一护 · 始解","s":"一护"},"ichigo-in":{"n":"黑崎一护 · 初始","s":"一护"},"kisuke-bk":{"n":"浦原喜助 · 卍解","s":"浦原"},"kisuke":{"n":"浦原喜助","s":"浦原"},"kensei":{"n":"六车拳西 · 卍解","s":"拳西"},"candice":{"n":"嘉蒂丝","s":"嘉蒂丝"},"uryu-v":{"n":"石田雨龙 · 完圣体","s":"雨龙"},"bambietta":{"n":"邦比爱塔","s":"邦比爱塔"},"ulq-r":{"n":"乌尔奇奥拉 · 归刃","s":"乌尔"},"grimm-r":{"n":"葛力姆乔 · 归刃","s":"葛力姆乔"},"szayel":{"n":"萨尔阿波罗","s":"萨尔"},"mayuri":{"n":"涅茧利","s":"涅茧利"},"soifon":{"n":"碎蜂","s":"碎蜂"},"nelliel":{"n":"妮莉艾露","s":"妮莉艾露"},"aizen":{"n":"蓝染惣右介","s":"蓝染"},"kenpachi":{"n":"更木剑八","s":"剑八"},"toshiro":{"n":"日番谷冬狮郎","s":"冬狮郎"},"gin":{"n":"市丸银","s":"市丸银"},"yoruichi":{"n":"四枫院夜一","s":"夜一"},"byakuya":{"n":"朽木白哉","s":"白哉"},"tosen":{"n":"东仙要","s":"东仙要"},"komamura":{"n":"狛村左阵","s":"狛村"},"ikkaku":{"n":"斑目一角","s":"一角"},"stark":{"n":"柯雅泰·史塔克","s":"史塔克"},"ulq":{"n":"乌尔奇奥拉","s":"乌尔"},"grimm":{"n":"葛力姆乔","s":"葛力姆乔"},"rukia":{"n":"朽木露琪亚","s":"露琪亚"},"orihime":{"n":"井上织姬","s":"织姬"},"uryu":{"n":"石田雨龙","s":"雨龙"},"chad":{"n":"茶渡泰虎","s":"茶渡"},"renji":{"n":"阿散井恋次","s":"恋次"},"rangiku":{"n":"松本乱菊","s":"乱菊"},"yachiru":{"n":"草鹿八千流","s":"八千流"},"momo":{"n":"雏森桃","s":"雏森"},"nemu":{"n":"涅音梦","s":"音梦"},"ururu":{"n":"䌷屋雨","s":"小雨"}});
-Object.assign(ZH,{"Tactic":"战术","Assault":"强攻","Support":"支援","Slash":"斩","Thrust":"突","Spirit":"灵","Strike":"打","Finesse":"技","Karakura":"空座町","Urahara Shop":"浦原商店","Visored":"假面军势","Quincy":"灭却师","Espada":"十刃","Gotei 13":"护廷十三队","Traitor captain":"叛逃队长"});
 const tl=(s,o)=>{let r=(zh()&&ZH[s])||s;if(o)for(const k in o)r=r.split('{'+k+'}').join(o[k]);return r};
-const uName=u=>zh()&&ZHN[u.id]?ZHN[u.id].n:u.name;
-const uNick=u=>zh()&&ZHN[u.id]?ZHN[u.id].s:u.nick;
-const uVr=u=>zh()&&ZHN[u.id]?(ZHN[u.id].n.split(' · ')[1]||''):u.vr;
-const bName=b=>zh()&&b.nz?b.nz:b.n;
-const bKind=b=>zh()&&b.kz?b.kz:tl(b.k);
-const tName=x=>zh()&&x.nz?x.nz:tl(x.n);
-
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const n0=x=>Math.round(x).toLocaleString('en-US');
 const pad=x=>String(x).padStart(2,'0');
@@ -410,10 +371,17 @@ const dur=ms=>{if(ms<=0)return tl('now');const d=Math.floor(ms/864e5),h=Math.flo
 const ftime=d=>d.toLocaleTimeString(loc(),{hour:'2-digit',minute:'2-digit'});
 const fday=d=>d.toLocaleDateString(loc(),{day:'numeric',month:'short'});
 const fdate=d=>d.toLocaleDateString(loc(),{day:'numeric',month:'short',year:'numeric'});
-const isToday=d=>d.toDateString()===new Date().toDateString();
+const tdate=s=>new Date(DATE.test(s)?s+'T12:00:00':s);
 const $=id=>document.getElementById(id);
-const IC={chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>',check:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'};
-/* resets: daily at resetHour, weekly on S.wday (0 = Sunday … 6 = Saturday) at resetHour, monthly on the 1st at resetHour; all in phone time */
+const IC={chev:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>',
+  back:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>'};
+/* content texts are {en, zh}; show the player's language, falling back to the other one */
+const str=(v,n)=>typeof v==='string'?v.replace(/\s+/g,' ').trim().slice(0,n):'';
+const L2=(o,n=600)=>o&&typeof o==='object'&&!Array.isArray(o)?{en:str(o.en,n),zh:str(o.zh,n)}:{en:str(o,n),zh:''};
+const has=o=>!!(o&&(o.en||o.zh));
+const tx=o=>o?(zh()&&o.zh?o.zh:o.en||o.zh||''):'';
+
+/* ---------- resets: daily at resetHour, weekly on S.wday (0 = Sunday … 6 = Saturday), monthly on the 1st; all in phone time ---------- */
 const shifted=()=>new Date(Date.now()-(+S.resetHour||0)*36e5);
 const ymd=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const dayKey=()=>ymd(shifted());
@@ -429,392 +397,357 @@ function checkDay(){
 function nextReset(){const d=new Date();d.setHours(+S.resetHour||0,0,0,0);if(d<=new Date())d.setDate(d.getDate()+1);return d}
 function nextWeekReset(){const now=new Date(),d=new Date();d.setHours(+S.resetHour||0,0,0,0);d.setDate(d.getDate()+(((+S.wday||0)-d.getDay()+7)%7));if(d<=now)d.setDate(d.getDate()+7);return d}
 function nextMonthReset(){const n=new Date(),h=+S.resetHour||0;let d=new Date(n.getFullYear(),n.getMonth(),1,h);if(d<=n)d=new Date(n.getFullYear(),n.getMonth()+1,1,h);return d}
-if(checkDay())persist();
 
-/* saving: on this device (back up from Settings to move it) */
-function persist(){try{localStorage.setItem(LKEY,JSON.stringify(S))}catch(e){}}
-/* game maths */
-const EXPECT=(1-Math.pow(1-P,80))/P;
-const liveT=()=>Object.entries(TARGETS).filter(([,t])=>Date.parse(t.e)>Date.now()).sort((a,b)=>Date.parse(a[1].e)-Date.parse(b[1].e));
-function tgtId(){const l=liveT();if(l.some(([id])=>id===S.target))return S.target;if(l.length)return l[0][0];return TARGETS[S.target]?S.target:(Object.keys(TARGETS).pop()||'')}
-const tgt=()=>TARGETS[tgtId()]||{n:'No live banner',e:null};
-const bEnd=b=>b.e?Date.parse(b.e):Date.parse(b.s)+21*864e5; /* no end date given: assume a 3-week run */
-const liveB=()=>BANNERS.filter(b=>bEnd(b)>Date.now());
-function plan(){
-  const T=tgt(),end=new Date(T.e||0),ms=end-Date.now(),days=Math.max(0,Math.floor(ms/864e5));
-  const daily=(+S.income||0)+(S.card?100:0);
-  const have=Math.floor(((+S.jade||0)+days*daily)/COST)+(+S.tickets||0);
-  const needC=80-Math.min(79,+S.pity||0),needS=S.stamp?40-Math.min(39,+S.spity||0):0;
-  const need=needC+needS,short=Math.max(0,need-have),prob=have>=needC?1:1-Math.pow(1-P,have);
-  const jadeNeeded=Math.max(0,(need-(+S.tickets||0))*COST-(+S.jade||0));
-  return {end,ms,have,needC,needS,need,short,prob,daysTo:daily>0?Math.ceil(jadeNeeded/daily):Infinity,spare:Math.max(0,have-need)};
-}
-const regenMs=()=>(+S.regen||12)*6e4;
-function stamNow(){
-  const st=S.stam||{v:0,t:Date.now()},cap=+S.cap||120;
-  if(st.v>=cap)return {cur:st.v,t:Date.now()};
-  const g=Math.floor(Math.max(0,Date.now()-st.t)/regenMs()),cur=Math.min(cap,st.v+g);
-  return {cur,t:cur>=cap?Date.now():st.t+g*regenMs()};
-}
-function stamInfo(){const n=stamNow(),cap=+S.cap||120;if(n.cur>=cap)return {cur:n.cur,left:0,at:new Date()};return {cur:n.cur,left:cap-n.cur,at:new Date(n.t+(cap-n.cur)*regenMs())}}
-function sleepSpend(st){if(!st.left)return 0;const h=st.at.getHours();if(!(h>=23||h<7))return 0;const w=new Date(st.at);w.setHours(7,0,0,0);if(w<st.at)w.setDate(w.getDate()+1);return Math.min(st.cur,Math.ceil((w-st.at)/regenMs()))}
-function setStam(v){const n=stamNow();S.stam={v:Math.max(0,Math.round(v)),t:n.t};persist();uStam()}
-function teams(own){
-  return TYPES.map(t=>{
-    const slots=ROLES.map(r=>({r,u:U.filter(u=>own.has(u.id)&&u.type===t&&u.role===r).sort((a,b)=>TP[b.tier]-TP[a.tier])[0]||null}));
-    const full=slots.every(x=>x.u);
-    return {t,slots,full,score:full?slots.reduce((s,x)=>s+TP[x.u.tier],0):0};
-  }).sort((a,b)=>b.score-a.score||b.slots.filter(x=>x.u).length-a.slots.filter(x=>x.u).length);
-}
-function pool(){
-  const now=Date.now(),m=new Map();
-  for(const b of liveB()){const s=Date.parse(b.s);for(const id of b.u){const u=byId[id];if(u&&!m.has(id)&&TYPES.includes(u.type)&&ROLES.includes(u.role))m.set(id,{k:now<s?'from':b.rr?'rerun':'limited',d:s})}}
-  return m;
-}
-function values(){
-  const own=new Set(S.owned),base=Object.fromEntries(teams(own).map(x=>[x.t,x.score]));
-  return [...pool()].filter(([id])=>!own.has(id)).map(([id,where])=>{
-    const u=byId[id],o2=new Set(own);o2.add(id);const after=teams(o2).find(x=>x.t===u.type).score;
-    return {u,before:base[u.type],after,gain:after-base[u.type],where};
-  }).sort((a,b)=>b.gain-a.gain||b.after-a.after||TP[b.u.tier]-TP[a.u.tier]);
-}
-function books(need,vals,have){
-  let rem=need;const use=vals.map(()=>0);
-  for(let i=vals.length-1;i>=0;i--){const k=Math.min(have[i]-use[i],Math.floor(rem/vals[i]));use[i]+=k;rem-=k*vals[i]}
-  if(rem>0)for(let i=0;i<vals.length;i++){if(use[i]<have[i]&&vals[i]>=rem){use[i]++;rem-=vals[i];break}}
-  for(let i=0;i<vals.length&&rem>0;i++){while(use[i]<have[i]&&rem>0){use[i]++;rem-=vals[i]}}
-  return {use,short:Math.max(0,rem),waste:Math.max(0,-rem)};
-}
-
-/* portraits: original drawings built from each character's look (hair, eyes, outfit, marks) */
-const SKC={l:'#f6d4bb',t:'#d9a27c',d:'#8d5b3d',w:'#f2f2f0',p:'#f1ece4'};
-const dk=(h,f)=>{const n=parseInt(h.slice(1),16),c=v=>Math.max(0,Math.min(255,Math.round(v*f)));return '#'+((1<<24)|(c(n>>16)<<16)|(c(n>>8&255)<<8)|c(n&255)).toString(16).slice(1)};
-const MR=s=>`<g transform="matrix(-1,0,0,1,100,0)">${s}</g>`;
-const pth=(d,f,x='')=>`<path d="${d}" fill="${f}"${x}/>`;
-const stk=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"${x}/>`;
-const DOME='M27,52 C24,21 76,21 73,52 Z',FACE='M31,46 C31,31 69,31 69,46 L69,55 C69,64 59,72 50,75 C41,72 31,64 31,55 Z',BODY='M8,100 C10,86 24,80 38,78 L62,78 C76,80 90,86 92,100 Z';
-const LOCK='M31,42 C24,56 23,78 19,99 L34,99 C33,84 33,66 33,52 Z',CURT='M27,48 C24,58 26,65 31,69 L35,67 L33,46 Z',SLOCK='M31,42 C27,56 27,70 25,84 L35,84 C34,72 34,60 33,50 Z';
-const HAIR={
- spiky:{b:h=>pth(DOME,h),f:(h,d)=>pth('M24,56 L21,44 L26,40 L18,30 L30,30 L27,17 L39,24 L43,10 L52,21 L60,9 L63,23 L75,15 L72,28 L83,28 L76,39 L80,44 L76,56 L72,46 L69,40 L66,47 L62,38 L58,46 L53,37 L49,46 L45,37 L41,46 L37,39 L34,47 L31,41 L28,48 Z',h)+stk('M38,30 L42,38 M50,26 L51,36 M62,28 L60,37',d,1.1)},
- spiky2:{b:h=>pth(DOME,h),f:(h,d)=>pth('M26,54 L24,42 L28,33 L23,25 L35,25 L37,15 L47,21 L55,12 L61,22 L73,19 L71,29 L78,35 L76,54 L72,45 L67,40 L62,45 L57,38 L51,45 L46,38 L41,45 L36,40 L31,45 Z',h)+stk('M44,28 L46,36 M58,26 L57,34',d,1.1)},
- swept:{b:h=>pth(DOME,h),f:(h,d)=>pth('M26,54 C22,28 38,15 56,15 C68,15 78,21 83,31 L74,30 L81,39 L72,38 L76,47 L67,42 L63,47 L58,40 L53,45 L48,39 L43,45 L38,40 L33,46 L29,49 Z',h)+stk('M40,24 C50,20 62,22 72,28 M38,32 C50,28 62,30 70,36',d,1.1)},
- longspiky:{b:h=>pth('M25,50 C20,18 80,18 75,50 L86,98 L66,94 L62,72 L38,72 L34,94 L14,98 Z',h),f:(h,d)=>HAIR.swept.f(h,d)},
- long:{b:h=>pth('M25,50 C20,18 80,18 75,50 L80,98 L62,98 L62,72 L38,72 L38,98 L20,98 Z',h),f:(h,d)=>pth('M27,54 C23,20 77,20 73,54 L70,46 C66,38 60,33 54,32 C52,40 44,44 36,42 C33,46 30,50 27,54 Z',h)+pth(LOCK,h)+MR(pth(LOCK,h))+stk('M40,36 C46,34 52,32 56,33 M62,36 C66,40 69,46 70,52',d,1)},
- longS:{b:h=>HAIR.long.b(h),f:(h,d)=>pth('M27,54 C23,20 77,20 73,54 L70,44 C66,36 58,33 52,33 L50,41 L48,33 C42,33 34,36 30,44 Z',h)+pth(SLOCK,h)+MR(pth(SLOCK,h))+stk('M42,28 L44,34 M58,28 L56,34',d,1)},
- bob:{b:h=>pth('M26,62 C18,18 82,18 74,62 L68,68 L32,68 Z',h),f:(h,d)=>pth('M27,54 C23,20 77,20 73,54 L70,46 L66,40 L60,44 L55,38 L50,44 L45,38 L40,44 L34,40 L30,46 Z',h)+pth(CURT,h)+MR(pth(CURT,h))+stk('M44,28 L45,34 M56,28 L55,34',d,1)},
- short:{b:h=>pth(DOME,h),f:(h,d,c)=>{const t=45+(c.drop||0);return pth(`M27,54 C23,20 77,20 73,54 L71,${t+1} L68,40 L64,${t} L60,38 L56,${t} L51,38 L47,${t} L42,39 L38,${t} L34,40 L31,${t+2} Z`,h)+stk('M42,28 L44,36 M56,27 L55,35',d,1)}},
- slick:{b:h=>pth('M27,54 C24,21 76,21 73,54 L70,62 L30,62 Z',h),f:(h,d)=>pth('M27,52 C24,20 76,20 73,52 L71,46 C69,38 62,33 50,32 C38,33 31,38 29,46 Z',h)+stk('M40,28 C46,26 54,26 60,28 M36,34 C44,30 56,30 64,34',d,1)+stk('M50,32 C46.5,38 51,44 47,52',h,2.2)},
- pony:{b:h=>pth(DOME,h)+pth('M58,26 C70,12 90,16 90,38 C86,30 78,28 70,32 Z',h),f:(h,d)=>pth('M27,52 C24,20 76,20 73,52 L71,45 C66,36 58,33 50,33 C42,33 34,36 29,45 Z',h)+stk('M31,44 C29,54 30,62 31,70 M69,44 C71,54 70,62 69,70',h,2.6)+stk('M40,28 C46,26 54,26 60,28',d,1)},
- ponyR:{b:h=>pth(DOME,h)+pth('M54,26 L58,6 L64,18 L70,2 L72,18 L82,8 L78,26 L86,26 L74,34 Z',h),f:h=>pth('M27,52 C24,20 76,20 73,52 L71,45 C66,36 58,33 50,33 C42,33 34,36 29,45 Z',h)},
- wavy:{b:h=>pth('M26,60 C20,20 80,20 74,60 L70,70 L30,70 Z',h),f:(h,d)=>pth('M25,58 C20,16 80,16 75,58 C74,52 72,48 70,46 C68,40 64,44 60,40 C56,46 52,40 48,44 C44,40 40,46 36,42 C34,46 31,48 30,52 C28,52 26,56 25,58 Z',h)+stk('M38,30 C42,34 46,32 50,28 M54,30 C58,34 62,32 66,30',d,1)},
- mop:{b:h=>HAIR.wavy.b(h),f:(h,d)=>pth('M25,61 C20,16 80,16 75,61 C72,57 70,57 68,59 C66,55 62,59 58,56 C55,60 51,56 48,59 C45,56 41,60 38,56 C35,59 32,57 30,61 Z',h)+stk('M36,34 C40,40 44,38 46,32 M54,32 C56,38 60,40 64,34',d,1)},
- hat:{b:()=>'',f:h=>pth('M31,40 L33,53 L37,42 L41,54 L45,42 L49,53 L53,42 L57,54 L61,42 L65,53 L69,40 Z',h)+pth('M31,40 L69,40 L69,49 C60,46 40,46 31,49 Z','rgba(0,0,0,.28)')+pth('M29,40 C28,18 72,18 71,40 Z','#3f5c45')+stk('M37,22 L43,39 M49,19 L54,39 M61,21 L65,38','#e9ece6',2.6)+pth('M16,41 C30,34 70,34 84,41 C70,45 30,45 16,41 Z','#35503b')},
- bald:{b:(h,d,c)=>pth('M28,52 C25,21 75,21 72,52 Z',SKC[c.sk])+'<ellipse cx="42" cy="30" rx="6" ry="3" fill="#fff" opacity=".35"/>',f:()=>''},
- none:{b:()=>'',f:()=>''}
-};
-function outfit(o,sk){
- const V='M38.5,78 L50,97 L61.5,78 L57,78 L50,89 L43,78 Z',IV='M43,78 L50,89 L57,78 Z',HL='M8,100 C10,86 21,81 32,79 L37,100 Z';
- const shini=(b,c)=>pth(BODY,b)+pth(IV,dk(sk,.85))+pth(V,c)+stk('M24,86 C26,92 27,96 28,100',dk(b,1.6),1);
- const haori=c=>pth(HL,c)+MR(pth(HL,c));
- const espada=pth(BODY,'#ececee')+pth('M44,79 L50,88 L56,79 Z','#222')+pth('M36,78 L42,70 L50,86 L58,70 L64,78 L56,95 L50,87 L44,95 Z','#f7f7f8')+stk('M36,78 L42,70 L50,86 L58,70 L64,78 M50,87 L50,100','#c3c3ca',.9);
- const coat=e=>pth(BODY,'#141418')+pth('M43,78 L50,90 L57,78 Z','#0d0d10')+pth('M34,80 L41,67 L50,88 L59,67 L66,80 L58,97 L50,90 L42,97 Z','#1f1f26')+stk('M34,80 L41,67 L50,88 L59,67 L66,80',e,1.4);
- const dia=[14,21,28].map(x=>pth(`M${x},97 l3,-3 l3,3 l-3,3 Z`,'#e9ece6')).join('');
- switch(o){
-  case 'shiniW':return shini('#e9e9ec','#1b1b20');
-  case 'captain':return shini('#1b1b20','#ececec')+haori('#f2f2f2');
-  case 'kisuke':return shini('#1b1b20','#ececec')+haori('#2f4a37')+dia+MR(dia);
-  case 'kisukeB':return shini('#1b1b20','#ececec')+haori('#26392c')+stk('M32,79 L37,100 M68,79 L63,100','#b8323a',1.4)+dia+MR(dia);
-  case 'espada':return espada;
-  case 'quincy':return pth(BODY,'#eef0f4')+pth('M40,69 L60,69 L62,82 L50,88 L38,82 Z','#f8f9fb')+stk('M40,69 L38,82 L50,88 L62,82 L60,69 M50,88 L50,100','#c4c8d2',.9)+stk('M73,86 h8 M77,82 v8','#4a78c8',2);
-  case 'school':return pth(BODY,'#7d7a87')+pth('M40,78 L50,95 L60,78 Z','#f4f4f4')+pth('M45,85 L50,88 L55,85 L55,91 L50,89 L45,91 Z','#d0343a');
-  case 'casual':return pth(BODY,'#a8322a')+pth('M42,78 L50,93 L58,78 Z',dk(sk,.85))+pth('M38,78 L50,93 L44,78 Z','#f2e6d0')+MR(pth('M38,78 L50,93 L44,78 Z','#f2e6d0'));
-  case 'coat':return coat('#c42a2a');
-  case 'coatD':return coat('#8a8a95')+stk('M28,86 L72,100','#3a3a44',3);
-  case 'hollow':return pth(BODY,'#ededeb')+stk('M26,88 L36,84 M74,88 L64,84','#c8262a',2.4)+'<circle cx="50" cy="93" r="5.5" fill="#0b0b0e" stroke="#bdb8ad" stroke-width="1"/>';
-  case 'yoru':return pth(BODY,sk)+pth('M28,88 C40,83 60,83 72,88 L78,100 L22,100 Z','#1b1b20')+stk('M34,80 C40,82 60,82 66,80',dk(sk,.8),.8);
-  case 'kid':return pth(BODY,'#e7a0b8')+pth('M40,78 C44,85 56,85 60,78 L57,78 C54,82 46,82 43,78 Z','#fafafa');
-  default:return shini('#1b1b20','#ececec');
- }
-}
-function eyes(c){
- const t=c.eye||'n',lc='#1d1414';if(t==='hidden')return '';
- if(t==='closed'){const e=stk('M35,54 C38,50.6 44,50.6 47,54',lc,1.8);return e+MR(e)}
- const kid=t==='kid'||t==='kidA',ang=t==='angry'||t==='hollow';
- const al=kid?'M34,54 C36,48.6 46,48.6 48,54 C46,58.4 36,58.4 34,54 Z':ang?'M35,54.6 C38,51.6 45,51.1 47,53.5 C45,56.4 37,57 35,54.6 Z':'M35,54 C37,50.5 45,50.5 47,54 C45,57.1 37,57.1 35,54 Z';
- const ln=kid?'M33.6,53.8 C36,48 46,48 48.4,53.4':ang?'M34.5,54.4 C38,51.1 45,50.6 47.6,53.2':'M34.6,53.8 C37,49.9 45,49.9 47.6,53.4';
- const r=kid?3.6:ang?2.7:3,sc=t==='hollow'?'#111':'#fff',ic=t==='hollow'?'#f2c23a':(c.ec||'#5a3a22');
- const e=pth(al,sc)+`<circle cx="42.4" cy="54.2" r="${r}" fill="${ic}"/><circle cx="42.4" cy="54.2" r="${(r*.45).toFixed(2)}" fill="#0c0c0c"/><circle cx="41.3" cy="53" r="${(r*.3).toFixed(2)}" fill="#fff"/>`+stk(ln,lc,1.7);
- return e+MR(e);
-}
-function brows(c,bc){
- const t=c.eye||'n';if(t==='hidden'||c.nb)return '';
- const d=(t==='angry'||t==='hollow'||t==='kidA')?'M35,45.4 C39,46 43,47.2 46.6,48.8':(t==='calm'||t==='closed')?'M35,46.4 C38.5,44.4 42.5,44.3 46,45.4':'M35,46.8 C38.5,45 42.5,44.8 46,46';
- const s=stk(d,bc,1.9);return s+MR(s);
-}
-function mouth(c,sk){
- const m=c.m||'n',lc=dk(sk,.5);
- if(m==='none')return '';
- if(m==='grin')return pth('M41.5,63.5 C46,70 54,70 58.5,63.5 C54,65.6 46,65.6 41.5,63.5 Z','#fff',' stroke="#2a1a14" stroke-width="1.1" stroke-linejoin="round"')+stk('M45,65.4 L45,67.6 M50,65.9 L50,68.6 M55,65.4 L55,67.6','#9a8a84',.6);
- if(m==='grinM')return pth('M41,63 L59,63 L56.5,67.5 L43.5,67.5 Z','#f6f6f2')+stk('M44,63 L44,67.5 M47.5,63 L47.5,67.5 M51,63 L51,67.5 M54.5,63 L54.5,67.5','#555',.6);
- if(m==='smile')return stk('M41.5,63 C45,69.5 55,69.5 58.5,63',lc,1.5);
- if(m==='smirk')return stk('M46.5,66.6 C49,67.2 52,66.8 54.6,64.8',lc,1.3);
- if(m==='stern')return stk('M46.5,66.6 L53.5,66.6',lc,1.3);
- if(m==='kid')return stk('M47.6,66 C49,67.6 51,67.6 52.4,66',lc,1.3);
- return stk('M46.5,66.2 C48.5,67.2 51.5,67.2 53.5,66.2',lc,1.3);
-}
-const XB={
- wingsB:()=>{const w=pth('M42,84 C30,62 12,54 0,58 C8,64 10,70 7,77 C14,75 18,79 17,86 C24,84 28,88 28,95 Z','#0f0f13',' stroke="#3a3a46" stroke-width=".8"');return w+MR(w)},
- wingsW:()=>{const w=pth('M42,84 C30,60 14,50 2,52 C10,58 8,64 4,70 C12,70 14,76 10,82 C18,82 22,88 24,94 Z','#e9f2ff',' stroke="#b6c6de" stroke-width=".8"');return w+MR(w)},
- sword:()=>pth('M66,70 L94,30 L99,34 L72,74 Z','#2b2b30')+pth('M64,68 L74,76 L72,79 L62,71 Z','#8a8a95')+stk('M80,52 L86,44','#c9c9d2',1),
- bun:c=>`<circle cx="66" cy="27" r="9" fill="${c.hc}"/><circle cx="67" cy="26" r="7" fill="#f2f2f2"/>`+stk('M61,22 L73,31','#cfcfcf',.8),
- pigtails:c=>{const p=pth('M30,58 C18,62 16,80 21,90 C24,80 28,70 34,64 Z',c.hc);return p+MR(p)}
-};
-const XN={
- scarfP:()=>pth('M36,76 C44,81 56,81 64,76 L66,83 C56,88 44,88 34,83 Z','#f2a7c3'),
- scarfW:()=>pth('M34,77 C42,83 58,83 66,77 L70,85 C58,91 42,91 30,85 Z','#e2e6ee')+pth('M63,84 L69,100 L77,100 L69,82 Z','#e2e6ee'),
- necklace:()=>stk('M38,79 C44,87 56,87 62,79','#f2f2f0',2.6)+stk('M44,84 L44,87 M48,85.6 L48,88.6 M52,85.6 L52,88.6 M56,84 L56,87','#f2f2f0',1.6),
- sashT:()=>stk('M64,79 L40,100','#3e9a62',5),
- braidsSF:()=>{const b=stk('M33,60 C31,72 32,86 30,99','#f0f0f0',5)+'<circle cx="32.2" cy="72" r="2.6" fill="none" stroke="#e2bd52" stroke-width="1.4"/><circle cx="31" cy="90" r="2.6" fill="none" stroke="#e2bd52" stroke-width="1.4"/>';return b+MR(b)},
- braidN:c=>[0,1,2,3,4].map(i=>`<ellipse cx="${32-i*.8}" cy="${66+i*7}" rx="3.6" ry="4.4" fill="${c.hc}" stroke="${dk(c.hc,2.2)}" stroke-width=".5"/>`).join('')
-};
-const XM={
- maskK:()=>{const h=pth('M36,51 L46,50.5 L46,56 L37,56 Z','#111');return pth('M32,46 C32,35 68,35 68,46 L68,58 C68,67 58,73 50,75 C42,73 32,67 32,58 Z','#f3f3f1')+h+MR(h)+stk('M45,62 L45,70 M50,62 L50,72 M55,62 L55,70','#9a9a9a',1)},
- markFH:()=>stk('M40.5,33 L40.5,48 M59.5,33 L59.5,48','#c8262a',3)+stk('M38,60 L35,70 M62,60 L65,70','#c8262a',2.2),
- tears:()=>stk('M40.6,57.8 L40.6,70 M59.4,57.8 L59.4,70','#279868',1.7),
- marksTeal:()=>stk('M34,52 L32.5,58 M66,52 L67.5,58','#1fb3a6',2),
- jaw:()=>pth('M56,62 C60,58 66,56 70,56 L70,62 C68,68 62,72 56,70 Z','#f3f3f1',' stroke="#bdbdbd" stroke-width=".8"')+stk('M58.5,63.5 L58.5,68 M61.5,62.5 L61.5,69 M64.5,61 L64.5,67.5 M67.5,59.5 L67.5,64.5','#b5b5b5',.8),
- stripeNel:()=>stk('M33,59 L67,59','#d6453a',1.6),
- redMarks:()=>stk('M34.2,55.5 L32.8,59.5 M65.8,55.5 L67.2,59.5','#d23a2a',1.8),
- eyepatch:()=>stk('M29,46 L54,50.5 M66,50.5 L71,49','#111',1.2)+pth('M53.4,49 L66.6,49 L66,58.8 L54,58.8 Z','#111'),
- scarK:()=>stk('M38.5,42 L44,65','#8d2b2b',1.2,' opacity=".85"'),
- stubble:(c,sk)=>pth('M43,69 C46,73.5 54,73.5 57,69 C54,71.5 46,71.5 43,69 Z',dk(sk,.7)),
- mole:()=>'<circle cx="55.6" cy="69" r=".9" fill="#6b3a2a"/>',
- glasses:c=>`<g fill="none" stroke="${c.id==='szayel'?'#f4f4f4':'#c9cdd8'}" stroke-width="1.3"><rect x="33.6" y="49.6" width="13.4" height="8.6" rx="2.2"/><rect x="53" y="49.6" width="13.4" height="8.6" rx="2.2"/><path d="M47,53.6 L53,53.6"/></g>`,
- visor:()=>pth('M30,49 L70,49 L69,57.5 L31,57.5 Z','#e3a13a')+stk('M31,53 L69,53','#f6c66a',1)
-};
-const XT={
- pins:()=>{const p=pth('M30,38 l3,-3 h4 l3,3 l-3,3 h-4 Z','#6cb4ff',' stroke="#2a64b8" stroke-width=".8"');return p+MR(p)},
- bandana:()=>pth('M28,39 C38,33 62,33 72,39 L72,45 C62,39 38,39 28,45 Z','#f2f2f2')+pth('M71,41 L82,44 L78,50 Z','#f2f2f2'),
- tattoo:()=>stk('M35,46 L38,44.4 L41,46 L44,44.4 M56,44.4 L59,46 L62,44.4 L65,46','#141414',1.4),
- kenseikan:()=>'<g fill="#f6f6f6" stroke="#b9b9b9" stroke-width=".6"><rect x="29" y="27" width="10" height="3.6" rx="1.8"/><rect x="27" y="32" width="10" height="3.6" rx="1.8"/><rect x="25" y="37" width="10" height="3.6" rx="1.8"/></g>',
- bells:()=>[[18,30],[27,17],[43,10],[60,9],[75,15],[83,28]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="2.6" fill="#e5c158" stroke="#9c7a22" stroke-width=".6"/>`).join(''),
- helmetL:()=>pth('M27,46 C24,27 38,18 51,20 L48,26 L44,24 L42,30 L37,28 L33,36 L30,46 Z','#f0f0ee',' stroke="#c4c4c4" stroke-width=".8"')+pth('M31,28 C27,20 25,14 27,7 C31,14 33,20 37,24 Z','#f0f0ee'),
- helmetH:()=>{const h=pth('M35,29 C27,17 23,9 23,1 C29,9 35,16 41,25 Z','#f0f0ee');return pth('M29,40 C29,22 71,22 71,40 L67,34 C59,29 41,29 33,34 Z','#f0f0ee',' stroke="#c4c4c4" stroke-width=".8"')+h+MR(h)},
- skullNel:()=>{const h=pth('M35,24 C25,16 18,28 25,35 C24,28 29,25 35,28 Z','#f0f0ee');return pth('M34,30 C34,16 66,16 66,30 L62,27 L58,31 L54,27 L50,31 L46,27 L42,31 L38,27 Z','#f0f0ee',' stroke="#c4c4c4" stroke-width=".8"')+h+MR(h)},
- hornsFH:()=>{const h=pth('M41,33 C35,24 34,14 38,4 C41,14 43,22 47,32 Z','#f5f1e8',' stroke="#cbc4b6" stroke-width=".8"');return h+MR(h)},
- earsCat:c=>{const e=pth('M29,36 L28,15 L42,28 Z',c.hc)+pth('M31,31 L30.5,21 L38,28 Z',dk(c.hc,1.5));return e+MR(e)},
- halo:()=>'<ellipse cx="50" cy="13" rx="18" ry="4.4" fill="none" stroke="#ffe39a" stroke-width="2.2"/>',
- strandR:c=>stk('M50.5,34 C47.5,42 51,50 48.5,60',c.hc,2.6),
- strandU:c=>stk('M64,40 C68,52 68,62 65,72',c.hc,3),
- mayuri:()=>{const e=pth('M20,40 h11 v18 h-11 Z','#d5a64a',' stroke="#8d6a22" stroke-width=".8"')+pth('M20,46 L9,49 L20,52 Z','#d5a64a');return pth('M33,36 C33,14 67,14 67,36 C60,30 40,30 33,36 Z','#d5a64a',' stroke="#8d6a22" stroke-width=".8"')+e+MR(e)+pth('M46,16 C47,6 53,6 54,16 Z','#3557d6')}
-};
-function wolf(){
- const fur='#9a6a3e',ear=pth('M33,40 L28,15 L45,30 Z',fur)+pth('M34,34 L31,21 L41,30 Z','#5e3d22'),ey=pth('M37,48 C39,45.5 44,45.5 46,48 C44,50 39,50 37,48 Z','#e0a030')+'<circle cx="41.6" cy="48" r="1.1" fill="#111"/>';
- return pth('M27,62 L23,76 L32,72 L35,80 L42,74 L50,80 L58,74 L65,80 L68,72 L77,76 L73,62 Z',dk(fur,.8))+ear+MR(ear)+pth('M30,50 C28,30 72,30 70,50 L70,58 C70,67 60,74 50,76 C40,74 30,67 30,58 Z',fur)+pth('M39,60 C39,51 61,51 61,60 C61,70 55,75 50,75 C45,75 39,70 39,60 Z','#d9b98e')+'<ellipse cx="50" cy="59.5" rx="4.4" ry="2.8" fill="#151515"/>'+stk('M50,62 L50,66 M46,68 C48,69.5 52,69.5 54,68','#3a2616',1.1)+ey+MR(ey)+stk('M36,44 L46,46.5 M64,44 L54,46.5','#3a2616',1.6);
-}
-const CH={
- 'ichigo-fh':{sk:'w',h:'long',hc:'#f08a2a',eye:'hollow',m:'stern',o:'hollow',x:['markFH','hornsFH']},
- 'ichigo-dz':{sk:'l',h:'spiky2',hc:'#f08a2a',ec:'#6b3a1e',eye:'angry',m:'stern',o:'coatD'},
- 'ichigo-ih':{sk:'w',h:'spiky',hc:'#eef0f4',eye:'hollow',m:'grin',o:'shiniW'},
- 'ichigo-bk':{sk:'l',h:'spiky',hc:'#f08a2a',ec:'#6b3a1e',eye:'angry',m:'stern',o:'coat'},
- 'ichigo-sk':{sk:'l',h:'spiky',hc:'#f08a2a',ec:'#6b3a1e',eye:'angry',m:'stern',o:'shini',x:['sword']},
- 'ichigo-in':{sk:'l',h:'spiky',hc:'#f08a2a',ec:'#6b3a1e',eye:'angry',m:'n',o:'school'},
- 'kisuke-bk':{sk:'l',h:'hat',hc:'#e5cb76',ec:'#6b6b55',eye:'calm',m:'smirk',o:'kisukeB'},
- 'kisuke':{sk:'l',h:'hat',hc:'#e5cb76',ec:'#6b6b55',eye:'calm',m:'smirk',o:'kisuke'},
- 'kensei':{sk:'l',h:'spiky2',hc:'#c4c6d4',ec:'#7a6a5a',eye:'angry',m:'stern',o:'shini',x:['maskK']},
- 'candice':{sk:'l',h:'long',hc:'#4cc35c',ec:'#3fbf6a',eye:'angry',m:'smirk',o:'quincy'},
- 'uryu-v':{sk:'l',h:'short',hc:'#1d1f2e',ec:'#2e3550',eye:'calm',m:'stern',o:'quincy',x:['wingsW','glasses','strandU','halo']},
- 'bambietta':{sk:'l',h:'long',hc:'#1b1b22',ec:'#b0475a',eye:'n',m:'smirk',o:'quincy'},
- 'ulq-r':{sk:'p',h:'long',hc:'#15151c',ec:'#2fcf88',eye:'calm',m:'stern',o:'espada',x:['wingsB','tears','helmetH']},
- 'grimm-r':{sk:'l',h:'longspiky',hc:'#2f8cff',ec:'#2aa8ff',eye:'angry',m:'grin',o:'espada',x:['marksTeal','earsCat']},
- 'szayel':{sk:'l',h:'short',hc:'#f39ac4',ec:'#f0a030',eye:'calm',m:'smirk',o:'espada',x:['glasses']},
- 'mayuri':{sk:'w',h:'none',ec:'#f0c030',eye:'n',m:'grinM',o:'captain',nb:1,x:['mayuri']},
- 'soifon':{sk:'l',h:'bob',hc:'#1c1c26',ec:'#4a4a60',eye:'angry',m:'stern',o:'captain',x:['braidsSF']},
- 'nelliel':{sk:'l',h:'long',hc:'#59c7a3',ec:'#9a6b3c',eye:'n',m:'n',o:'espada',x:['stripeNel','skullNel']},
- 'aizen':{sk:'l',h:'slick',hc:'#6b4a2e',ec:'#5a3a22',eye:'calm',m:'smirk',o:'espada'},
- 'kenpachi':{sk:'l',h:'spiky',hc:'#1c1c22',ec:'#4a4a3a',eye:'angry',m:'grin',o:'captain',x:['eyepatch','scarK','bells']},
- 'toshiro':{sk:'l',h:'spiky',hc:'#eef0f4',ec:'#23b5b5',eye:'kidA',m:'stern',o:'captain',x:['sashT']},
- 'gin':{sk:'l',h:'short',hc:'#c4c6d4',drop:5,eye:'closed',m:'smile',o:'espada'},
- 'yoruichi':{sk:'d',h:'pony',hc:'#6a4fb0',ec:'#f0b72f',eye:'n',m:'smirk',o:'yoru'},
- 'byakuya':{sk:'l',h:'longS',hc:'#15151c',ec:'#59607a',eye:'calm',m:'stern',o:'captain',x:['scarfW','kenseikan']},
- 'tosen':{sk:'d',h:'short',hc:'#2a1e18',eye:'hidden',m:'stern',o:'espada',x:['visor']},
- 'komamura':{sk:'l',h:'none',m:'none',o:'captain',x:['wolf']},
- 'ikkaku':{sk:'l',h:'bald',ec:'#3a3a3a',eye:'angry',m:'grin',o:'shini',x:['redMarks']},
- 'stark':{sk:'l',h:'wavy',hc:'#7a5236',ec:'#6a5a7a',eye:'calm',m:'n',o:'espada',x:['necklace','stubble']},
- 'ulq':{sk:'p',h:'short',hc:'#15151c',drop:4,ec:'#2fcf88',eye:'calm',m:'stern',o:'espada',x:['tears','helmetL']},
- 'grimm':{sk:'l',h:'swept',hc:'#2f8cff',ec:'#2aa8ff',eye:'angry',m:'grin',o:'espada',x:['jaw','marksTeal']},
- 'rukia':{sk:'l',h:'bob',hc:'#1b1b24',ec:'#5a3d93',eye:'n',m:'n',o:'shini',x:['strandR']},
- 'orihime':{sk:'l',h:'long',hc:'#f08a2a',ec:'#7a6b78',eye:'kid',m:'kid',o:'school',x:['pins']},
- 'uryu':{sk:'l',h:'short',hc:'#1d1f2e',ec:'#2e3550',eye:'calm',m:'stern',o:'quincy',x:['glasses','strandU']},
- 'chad':{sk:'t',h:'mop',hc:'#5b3a26',eye:'hidden',m:'stern',o:'casual'},
- 'renji':{sk:'l',h:'ponyR',hc:'#d8342a',ec:'#8a4a2a',eye:'angry',m:'grin',o:'shini',x:['bandana','tattoo']},
- 'rangiku':{sk:'l',h:'long',hc:'#f0a24a',ec:'#6a9bd8',eye:'n',m:'kid',o:'shini',x:['scarfP','mole']},
- 'yachiru':{sk:'l',h:'bob',hc:'#f2a0c0',ec:'#c86a9a',eye:'kid',m:'kid',o:'shini'},
- 'momo':{sk:'l',h:'bob',hc:'#2a1f1f',ec:'#6b3a2a',eye:'kid',m:'kid',o:'shini',x:['bun']},
- 'nemu':{sk:'l',h:'bob',hc:'#1a1a22',ec:'#4a6a8a',eye:'calm',m:'n',o:'shini',x:['braidN']},
- 'ururu':{sk:'l',h:'bob',hc:'#1c1c26',ec:'#3a3a5a',eye:'kid',m:'kid',o:'kid',x:['pigtails']}
-};
-const PT=Object.create(null),DEFL={sk:'l',h:'short',hc:'#2a2a30',eye:'n',m:'n',o:'shini'};
-function ptSvg(id){return PT[id]||(PT[id]=drawPt(Object.assign({id},Object.hasOwn(CH,id)?CH[id]:LOOK[id]||DEFL)))}
-function drawPt(c){
- const x=new Set(c.x||[]),sk=SKC[c.sk]||SKC.l,hc=c.hc||'#2a2a30',H=HAIR[c.h]||HAIR.none;
- const pick=(list,tbl,...a)=>list.filter(k=>x.has(k)).map(k=>tbl[k](c,...a)).join('');
- let s=pick(['wingsB','wingsW','sword','bun','pigtails'],XB)+H.b(hc,dk(hc,.72),c);
- s+=pth('M43,64 L57,64 L57,84 L43,84 Z',dk(sk,.92))+pth('M43,66 C47,72 53,72 57,66 L57,73 C53,76 47,76 43,73 Z',dk(sk,.75))+outfit(c.o,sk);
- s+=pick(['scarfP','scarfW','necklace','sashT','braidsSF','braidN'],XN);
- if(x.has('wolf'))s+=wolf();
- else{
-  const ear=pth('M32,50 C26,47 25,58 32,60 Z',sk);
-  s+=ear+MR(ear)+pth(FACE,sk)+pth('M69,46 L69,55 C69,64 59,72 50,75 C57,69 64,61 66,50 Z',dk(sk,.88));
-  if(x.has('mayuri'))s+=pth('M31,57.5 L69,57.5 L69,58 C69,65 59,72 50,75 C41,72 31,65 31,58 Z','#1a1a1c');
-  s+=brows(c,c.hc?dk(c.hc,.62):'#2a2020')+eyes(c)+stk('M50.6,58.6 L49.3,61.6 L51.2,61.9',dk(sk,.72),1)+mouth(c,sk);
-  s+=pick(['maskK','markFH','tears','marksTeal','jaw','stripeNel','redMarks','eyepatch','scarK','stubble','mole','glasses','visor'],XM,sk);
- }
- s+=H.f(hc,dk(hc,.72),c)+pick(['pins','bandana','tattoo','kenseikan','bells','helmetL','helmetH','skullNel','hornsFH','earsCat','halo','strandR','strandU','mayuri'],XT);
- return `<svg viewBox="6 3 88 88" aria-hidden="true">${s}</svg>`;
-}
-
-/* pictures: your own picture first, then the game art in pics/, then the drawing */
-const PICRE=/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/;
-const ART=Object.assign(Object.create(null),{"aizen":"aizen.webp","bambietta":"bambietta.webp","byakuya":"byakuya.webp","candice":"candice.webp","chad":"chad.webp","gin":"gin.webp","grimm-r":"grimm-r.webp","grimm":"grimm.jpg","ichigo-bk":"ichigo-bk.png","ichigo-dz":"ichigo-dz.webp","ichigo-fh":"ichigo-fh.jpg","ichigo-ih":"ichigo-ih.webp","ichigo-in":"ichigo-in.webp","ichigo-sk":"ichigo-sk.webp","ikkaku":"ikkaku.jpg","kenpachi":"kenpachi.webp","kensei":"kensei.jpg","kisuke-bk":"kisuke-bk.jpg","kisuke":"kisuke.webp","komamura":"komamura.webp","mayuri":"mayuri.webp","momo":"momo.webp","nelliel":"nelliel.webp","nemu":"nemu.webp","orihime":"orihime.webp","rangiku":"rangiku.webp","renji":"renji.webp","rukia":"rukia.webp","soifon":"soifon.webp","stark":"stark.jpg","szayel":"szayel.webp","tosen":"tosen.webp","toshiro":"toshiro.webp","ulq-r":"ulq-r.webp","ulq":"ulq.webp","ururu":"ururu.webp","uryu-v":"uryu-v.webp","uryu":"uryu.webp","yachiru":"yachiru.webp","yoruichi":"yoruichi.webp"});
-let PICS=Object.create(null);
-try{const p=JSON.parse(localStorage.getItem(LKEY+'-pics')||'{}');if(p&&typeof p==='object')for(const [k,v] of Object.entries(p))if(IDRE.test(k)&&typeof v==='string'&&PICRE.test(v))PICS[k]=v}catch(e){}
-const pic=id=>PICS[id]?`<img src="${PICS[id]}" alt="">`:ART[id]?`<img class="ga" src="pics/${ART[id]}" alt="" decoding="async">`:ptSvg(id);
-function savePics(){try{localStorage.setItem(LKEY+'-pics',JSON.stringify(PICS))}catch(e){}}
-async function setPic(id,file){
- try{
-  let src;try{src=await createImageBitmap(file)}catch(e){src=await new Promise((res,rej)=>{const i=new Image();i.onload=()=>res(i);i.onerror=rej;i.src=URL.createObjectURL(file)})}
-  const w=src.width,h=src.height,s=Math.min(w,h),cv=document.createElement('canvas');cv.width=cv.height=200;
-  cv.getContext('2d').drawImage(src,(w-s)/2,h>w?(h-s)*.15:0,s,s,0,0,200,200);
-  const url=cv.toDataURL('image/jpeg',.8);if(!PICRE.test(url))return;
-  PICS[id]=url;savePics();if(!S.pics.includes(id))S.pics.push(id);save();
- }catch(e){}
-}
-function removePic(id){delete PICS[id];savePics();S.pics=(S.pics||[]).filter(x=>x!==id);save()}
-
-/* game data: the built-in lists, plus any updates carried over in a backup from the claude.ai version */
-const LK={h:['spiky','spiky2','swept','longspiky','long','longS','bob','short','slick','pony','ponyR','wavy','mop','hat','bald','none'],
- o:['shini','shiniW','captain','kisuke','espada','quincy','school','casual','coat','hollow','yoru','kid'],
- eye:['n','kid','kidA','angry','hollow','calm','closed','hidden'],m:['n','grin','grinM','smile','smirk','stern','kid'],sk:['l','t','d','p','w'],
- x:['glasses','sword','wingsB','wingsW','halo','scarfW','scarfP','necklace','eyepatch','stubble','mole','tears','bun','pigtails','earsCat','bandana','visor','hornsFH','jaw','markFH']};
-const DATE=/^\d{4}-\d{2}-\d{2}$/;
-const str=(v,n)=>typeof v==='string'?v.replace(/\s+/g,' ').trim().slice(0,n):'';
-const hex=v=>{v=str(v,7).toLowerCase();if(/^#[0-9a-f]{3}$/.test(v))v='#'+[...v.slice(1)].map(c=>c+c).join('');return /^#[0-9a-f]{6}$/.test(v)?v:''};
-function cleanLook(l){
- if(!l||typeof l!=='object')return null;
- const c={h:LK.h.includes(l.h)?l.h:'short',hc:hex(l.hc)||'#2a2a30',sk:LK.sk.includes(l.sk)?l.sk:'l',o:LK.o.includes(l.o)?l.o:'shini',eye:LK.eye.includes(l.eye)?l.eye:'n',m:LK.m.includes(l.m)?l.m:'n',
-  x:Array.isArray(l.x)?[...new Set(l.x.filter(k=>LK.x.includes(k)))].slice(0,4):[]};
- const ec=hex(l.ec);if(ec)c.ec=ec;return c;
-}
-function cleanUnit(x){
- if(!x||typeof x!=='object')return null;
- const id=str(x.id,40),name=str(x.name,60);if(!IDRE.test(id)||!name)return null;
- const p=name.split(' · ');
- return {id,name,rar:RARS.includes(x.rar)?x.rar:'SSR',role:ROLES.includes(x.role)?x.role:'',type:TYPES.includes(x.type)?x.type:'',fac:str(x.fac,30)||'Faction unknown',tier:TIERS.includes(x.tier)?x.tier:'new',conf:'news',rel:DATE.test(x.rel)?x.rel:'',nick:str(x.nick,16)||p[0].split(' ')[0],vr:p[1]||''};
-}
-function cleanBanner(b){
- if(!b||typeof b!=='object')return null;
- const n=str(b.n,60),s=Date.parse(b.s),e=b.e?Date.parse(b.e):null;
- if(!n||!isFinite(s)||(e!==null&&!isFinite(e)))return null;
- const id=str(b.id,40);
- return {id:/^[a-z0-9-]+$/i.test(id)?id:'b'+s.toString(36),n,nz:str(b.nz,60),tn:str(b.tn,40),tnz:str(b.tnz,40),k:str(b.k,40)||'Banner',kz:str(b.kz,40),s:new Date(s).toISOString(),e:e===null?null:new Date(e).toISOString(),u:Array.isArray(b.u)?[...new Set(b.u.filter(id=>typeof id==='string'&&byId[id]))].slice(0,40):[],rr:!!b.rr};
-}
-function applyData(){
- if(!S.upd||typeof S.upd!=='object')S.upd=freshUpd();const d=S.upd;
- U.length=0;BANNERS.length=0;[byId,LOOK,TARGETS,PT].forEach(o=>{for(const k in o)delete o[k]});
- for(const a of R){const u=mkU(a);U.push(u);byId[u.id]=u}
- const names=new Set(U.map(u=>u.name.toLowerCase()));
- for(const x of Array.isArray(d.units)?d.units:[]){const u=cleanUnit(x);if(!u||byId[u.id]||names.has(u.name.toLowerCase()))continue;U.push(u);byId[u.id]=u;names.add(u.name.toLowerCase());const l=cleanLook(x.look);if(l)LOOK[u.id]=l}
- if((+d.at||0)>DATA_TS&&d.tiers&&typeof d.tiers==='object')for(const [id,tr] of Object.entries(d.tiers))if(byId[id]&&TIERS.includes(tr))byId[id].tier=tr;
- for(const u of U)u.tier0=u.tier;  /* the tier list's tier; your own pick (S.tiers) goes on top */
- for(const [id,t] of Object.entries(S.tiers||{}))if(byId[id]&&MYT.includes(t))byId[id].tier=t;
- const m=new Map();for(const b of B0){const c=cleanBanner(b);if(c)m.set(c.id,c)}
- const same=(a,b)=>a.n.toLowerCase()===b.n.toLowerCase()&&Math.abs(Date.parse(a.s)-Date.parse(b.s))<2*864e5;
- for(const b of Array.isArray(d.banners)?d.banners:[]){const c=cleanBanner(b);if(c&&![...m.values()].some(x=>same(x,c)))m.set(c.id,c)}
- BANNERS.push(...m.values());
- for(const b of BANNERS)if(b.e&&b.u.length&&!/stamp/i.test(b.k))TARGETS[b.id]={n:b.tn||b.n,nz:b.tnz||b.nz,e:b.e};
-}
-/* your own tier for a character; picking the tier list's tier (or '') goes back to the list */
-function setTier(id,t){
- const u=byId[id];if(!u)return;if(!S.tiers||typeof S.tiers!=='object')S.tiers={};
- if(MYT.includes(t)&&t!==u.tier0){S.tiers[id]=t;u.tier=t}else{delete S.tiers[id];u.tier=u.tier0}
- save();
-}
-const wh=x=>x&&x.k==='from'?tl('from {d}',{d:fday(new Date(x.d))}):tl(x&&x.k==='rerun'?'rerun':'limited banner');
-
-/* news and redeem codes: news.json next to this page, kept up to date by Claude */
-const TAGS={update:'Update',event:'Event',banner:'Banner',codes:'Codes',maintenance:'Maintenance'};
-const L2=o=>o&&typeof o==='object'?{en:str(o.en,600),zh:str(o.zh,600)}:{en:str(o,600),zh:''};
-const tx=o=>o?(zh()&&o.zh?o.zh:o.en||o.zh||''):'';
+/* ---------- guide content: every file is checked here, so a bad file shows less, never breaks the page ---------- */
 const safeUrl=u=>{try{const x=new URL(u);return x.protocol==='https:'?x.href:''}catch(e){return ''}};
+const urls=a=>[...new Set((Array.isArray(a)?a:[a]).map(x=>typeof x==='string'?safeUrl(x):'').filter(Boolean))].slice(0,6);
+const cf=v=>CONF.includes(v)?v:'community';
+const tierv=v=>TIERS.includes(v)?v:null;
+const iso=v=>typeof v==='string'&&v.length<40&&isFinite(Date.parse(v))?v:null;
+const chk=v=>typeof v==='string'&&DATE.test(v)?v:'';
+const ids=(a,n=12)=>Array.isArray(a)?[...new Set(a.filter(x=>typeof x==='string'&&IDRE.test(x)))].slice(0,n):[];
+const L2s=(a,n=8,m=400)=>Array.isArray(a)?a.map(x=>L2(x,m)).filter(has).slice(0,n):[];
+const lines=o=>{const f=a=>Array.isArray(a)?a.filter(x=>typeof x==='string').map(x=>x.replace(/\s+/g,' ').trim().slice(0,600)).filter(Boolean).slice(0,40):typeof a==='string'&&a.trim()?[str(a,600)]:[];
+  return o&&typeof o==='object'&&!Array.isArray(o)?{en:f(o.en),zh:f(o.zh)}:{en:f(o),zh:[]}};
+const obj=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{};
+
+function cleanChars(j){
+  if(!j||!Array.isArray(j.chars))return null;
+  const seen=new Set(),chars=[];
+  for(const c of j.chars.slice(0,300)){
+    if(!c||typeof c!=='object'||!IDRE.test(c.id)||seen.has(c.id))continue;seen.add(c.id);
+    const t=obj(c.tiers),p=obj(c.pull),st=obj(c.stamps);
+    chars.push({id:c.id,name:L2(c.name,80),short:L2(c.short,40),vr:L2(c.vr,60),fac:L2(c.fac,40),
+      rar:RARS.includes(c.rar)?c.rar:'',role:ROLES.includes(c.role)?c.role:'',type:TYPES.includes(c.type)?c.type:'',rel:chk(c.rel),
+      tiers:{story:tierv(t.story),boss:tierv(t.boss),ua:tierv(t.ua)},summary:L2(c.summary),
+      pull:Object.hasOwn(PULLV,p.verdict)?{verdict:p.verdict,why:L2(p.why)}:null,
+      dupes:L2(c.dupes),stamps:{signature:L2(st.signature),sets:L2(st.sets),stats:L2(st.stats)},skills:L2(c.skills),
+      partners:ids(c.partners,6),subs:ids(c.subs,6),tips:L2s(c.tips,5),conf:cf(c.conf),sources:urls(c.sources),checked:chk(c.checked)});
+  }
+  const teams=(Array.isArray(j.teams)?j.teams:[]).filter(x=>x&&typeof x==='object'&&IDRE.test(x.id)).slice(0,40).map(x=>({id:x.id,name:L2(x.name,80),
+    type:TYPES.includes(x.type)?x.type:'',mode:MODES.includes(x.mode)?x.mode:'story',units:ids(x.units,3),
+    subs:Object.fromEntries(Object.entries(obj(x.subs)).filter(([k])=>IDRE.test(k)).slice(0,3).map(([k,v])=>[k,ids(v,4)])),
+    why:L2(x.why),conf:cf(x.conf),sources:urls(x.sources)})).filter(x=>x.units.length&&has(x.name));
+  return chars.length?{updated:chk(j.updated),chars,teams}:null;
+}
+function cleanToday(j){
+  if(!j||typeof j!=='object')return null;
+  const arr=(a,n)=>(Array.isArray(a)?a:[]).filter(x=>x&&typeof x==='object').slice(0,n);
+  const src=x=>urls(x.source||x.sources)[0]||'';
+  const banners=arr(j.banners,24).map((b,i)=>({id:IDRE.test(b.id)?b.id:'b'+i,name:L2(b.name,100),kind:Object.hasOwn(KINDB,b.kind)?b.kind:'limited',start:iso(b.start),end:iso(b.end),
+    units:ids(b.units,24),verdict:Object.hasOwn(BANV,b.verdict)?b.verdict:null,why:L2(b.why),conf:cf(b.conf),source:src(b)})).filter(b=>has(b.name));
+  const events=arr(j.events,20).map((e,i)=>({id:IDRE.test(e.id)?e.id:'e'+i,name:L2(e.name,100),start:iso(e.start),end:iso(e.end),what:L2(e.what),shop:L2s(e.shop,10,240),
+    tips:L2(e.tips),conf:cf(e.conf),source:src(e)})).filter(e=>has(e.name));
+  const b=obj(j.boss);
+  const boss=has(L2(b.name))?{name:L2(b.name,100),end:iso(b.end),types:(Array.isArray(b.types)?b.types:[]).filter(t=>TYPES.includes(t)),
+    teams:(Array.isArray(b.teams)?b.teams:[]).map(t=>ids(t,3)).filter(t=>t.length).slice(0,4),tips:L2(b.tips),conf:cf(b.conf),source:src(b)}:null;
+  const upcoming=arr(j.upcoming,16).map(x=>({date:iso(x.date),name:L2(x.name,100),units:ids(x.units,8),note:L2(x.note),conf:cf(x.conf),source:src(x)})).filter(x=>has(x.name));
+  return {updated:chk(j.updated),banners,events,boss,upcoming};
+}
+function cleanGuides(j){
+  if(!j||!Array.isArray(j.guides))return null;
+  const seen=new Set();
+  const guides=j.guides.filter(g=>g&&typeof g==='object'&&IDRE.test(g.id)&&!seen.has(g.id)&&seen.add(g.id)).slice(0,60).map(g=>({id:g.id,tag:Object.hasOwn(GTAGS,g.tag)?g.tag:'start',
+    title:L2(g.title,120),summary:L2(g.summary,300),
+    sections:(Array.isArray(g.sections)?g.sections:[]).filter(s=>s&&typeof s==='object').slice(0,12).map(s=>({h:L2(s.h,120),body:lines(s.body)})).filter(s=>has(s.h)||s.body.en.length||s.body.zh.length),
+    conf:cf(g.conf),sources:urls(g.sources),checked:chk(g.checked)})).filter(g=>has(g.title));
+  return guides.length?{updated:chk(j.updated),guides}:null;
+}
+function cleanGloss(j){
+  if(!j||!Array.isArray(j.terms))return null;
+  const terms=j.terms.filter(t=>t&&typeof t==='object').slice(0,400).map(t=>({en:str(t.en,80),zh:str(t.zh,80),kind:Object.hasOwn(GKINDS,t.kind)?t.kind:'system',note:L2(t.note,300),conf:cf(t.conf)})).filter(t=>t.en||t.zh);
+  return terms.length?{updated:chk(j.updated),terms}:null;
+}
 function cleanNews(n){
- if(!n||typeof n!=='object')return null;
- return {updated:DATE.test(n.updated)?n.updated:'',howto:L2(n.howto),
-  codes:(Array.isArray(n.codes)?n.codes:[]).filter(c=>c&&typeof c.code==='string'&&CODERE.test(c.code.trim())).slice(0,40).map(c=>({code:c.code.trim(),rewards:L2(c.rewards),expires:DATE.test(c.expires)?c.expires:'',status:c.status==='expired'?'expired':'active'})),
-  items:(Array.isArray(n.items)?n.items:[]).filter(i=>i&&typeof i==='object').slice(0,30).map(i=>({date:DATE.test(i.date)?i.date:'',tag:Object.hasOwn(TAGS,i.tag)?i.tag:'update',title:L2(i.title),body:L2(i.body),url:safeUrl(i.url)})).filter(i=>i.title.en||i.title.zh)};
+  if(!n||typeof n!=='object')return null;
+  return {updated:chk(n.updated),howto:L2(n.howto),
+    codes:(Array.isArray(n.codes)?n.codes:[]).filter(c=>c&&typeof c.code==='string'&&CODERE.test(c.code.trim())).slice(0,40).map(c=>({code:c.code.trim(),rewards:L2(c.rewards),expires:chk(c.expires),status:c.status==='expired'?'expired':'active'})),
+    items:(Array.isArray(n.items)?n.items:[]).filter(i=>i&&typeof i==='object').slice(0,30).map(i=>({date:chk(i.date),tag:Object.hasOwn(NTAGS,i.tag)?i.tag:'update',title:L2(i.title),body:L2(i.body),url:safeUrl(i.url)})).filter(i=>has(i.title))};
 }
-let NEWS=null,newsErr=false,newsAt=0;
-try{NEWS=cleanNews(JSON.parse(localStorage.getItem(LKEY+'-news')||'null'))}catch(e){}
-async function loadNews(force){
- if(!force&&Date.now()-newsAt<6e5)return;newsAt=Date.now();
- try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)throw 0;const n=cleanNews(await r.json());if(!n)throw 0;NEWS=n;newsErr=false;try{localStorage.setItem(LKEY+'-news',JSON.stringify(n))}catch(e){}}
- catch(e){newsErr=true}
- if(UI.tab==='home'||UI.tab==='news')renderView();else uTabs();
+
+/* ---------- loading: show this phone's last copy at once, then fetch fresh copies ---------- */
+const DSRC={chars:'data/chars.json',today:'data/today.json',guides:'data/guides.json',glossary:'data/glossary.json',news:'news.json'};
+const CLEAN={chars:cleanChars,today:cleanToday,guides:cleanGuides,glossary:cleanGloss,news:cleanNews};
+const D={chars:null,today:null,guides:null,glossary:null,news:null},DERR={};
+let U=[],byId=Object.create(null),loadedAt=0;
+function setData(k,raw){
+  let c=null;try{c=CLEAN[k](raw)}catch(e){}
+  if(!c)return false;D[k]=c;
+  if(k==='chars'){U=c.chars;byId=Object.create(null);for(const u of U)byId[u.id]=u}
+  return true;
 }
+async function loadAll(force){
+  if(!force&&Date.now()-loadedAt<6e5)return;loadedAt=Date.now();
+  const ks=Object.keys(DSRC);
+  const rs=await Promise.all(ks.map(k=>fetch(DSRC[k],{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>[k,j],()=>[k,null])));
+  let cache={};try{cache=JSON.parse(localStorage.getItem(LKEY+'-data')||'{}')||{}}catch(e){}
+  for(const [k,j] of rs){if(j&&setData(k,j)){DERR[k]=false;cache[k]=j}else DERR[k]=true}
+  try{localStorage.setItem(LKEY+'-data',JSON.stringify(cache))}catch(e){}
+  refresh();
+}
+try{const c=JSON.parse(localStorage.getItem(LKEY+'-data')||'null');if(c&&typeof c==='object')for(const k of Object.keys(DSRC))if(c[k])setData(k,c[k])}catch(e){}
+if(!D.news){try{setData('news',JSON.parse(localStorage.getItem(LKEY+'-news')||'null'))}catch(e){}}
+const loadingMsg=k=>DERR[k]?tl('Could not load this. Check your connection.'):tl('Loading…');
+
+
+/* ---------- Chinese: English text is the key; guide content carries its own Chinese ---------- */
+const ZH=Object.assign(Object.create(null),{
+'Today':'今日','Characters':'角色','Guides':'攻略','Tools':'工具','Search':'搜索','Settings':'设置','Close':'关闭','Screens':'页面','now':'现在',
+'Loading…':'载入中…','Could not load this. Check your connection.':'载入失败，请检查网络。','Loaded':'已载入','Could not load':'载入失败',
+'Official':'官方','Guides agree':'多方攻略一致','One source':'单一来源','CN server':'国服','Rumor':'传闻',
+'From the publisher: in-game text, the official X account or site.':'来自官方：游戏内文字、官方 X 账号或官网。',
+'Two or more community guides agree.':'两个或以上的攻略站说法一致。',
+'One guide or player report, or guides disagree.':'只有一个攻略或玩家说法，或各攻略说法不一。',
+'Seen on the Chinese server. Global usually gets it later, but dates and details can change.':'国服已有的内容。国际服通常稍后跟进，但日期和细节可能有变。',
+'Not confirmed. Treat it as a maybe.':'未经证实，仅供参考。',
+'How sure is each fact?':'信息可信度说明','Every tip shows where it comes from. Tap a source to check it yourself.':'每条内容都注明出处，点来源即可自行查证。',
+'Story':'主线','Boss':'首领','Unknown Adv.':'未知冒险','Game mode':'玩法',
+'Must pull':'必抽','Worth it':'值得抽','Optional':'可选','Skip':'可跳过','Pull':'建议抽','Only if…':'看情况',
+'Limited':'限定','Stamp':'刻印','Rerun':'复刻','Standard':'常驻',
+'Getting started':'新手入门','Spending':'资源花费','Pulls & pity':'抽卡与保底','Stamps':'刻印','Materials':'养成材料','Game modes':'玩法','Combat':'战斗',
+'Currency':'货币','Item':'道具','Mode':'玩法','System':'系统','Stat':'属性','Status':'状态',
+'Update':'更新','Event':'活动','Banner':'卡池','Codes':'兑换码','Maintenance':'维护',
+'Slash':'斩','Thrust':'突','Spirit':'灵','Strike':'打','Finesse':'技','Tactic':'战术','Assault':'强攻','Support':'支援',
+'Daily missions':'日常任务','Training Room':'个人修行','Supply run':'特训物资','Guild boss':'公会BOSS','Spend stamina':'消耗体力','Card Jade':'领月卡灵玉',
+'Weekly missions':'每周任务','Frenzy Feast':'激斗盛宴','Battle Rewind':'历战回溯','Unknown Adventure':'未知冒险','Ticket Stub Exchange':'票根兑换',
+'Checklist':'清单','Daily':'每日','Weekly':'每周','Monthly':'每月','Edit list':'编辑清单','resets in {d}':'{d}后重置','resets {t}':'{t} 重置','resets {t} · in {d}':'{t} 重置 · 还有 {d}',
+'Edit daily list':'编辑每日清单','Edit weekly list':'编辑每周清单','Edit monthly list':'编辑每月清单','One item per line, up to 12.':'每行一项，最多 12 项。',
+'Guides don’t agree on these mode names. Rename them to match your game.':'各攻略站对这些玩法的叫法不一，可改成与你游戏内一致的名称。',
+'Resets every {d} at {t}. Change the day in Settings.':'每{d} {t} 重置，可在设置中更改。','Resets on the 1st of each month at {t}.':'每月 1 日 {t} 重置。','Use default list':'恢复默认清单','Save':'保存',
+'Checked {d}':'{d} 核对','Not ranked':'未评级','in {d}':'{d}后','Ended':'已结束','Open':'开放中','Starts {d}':'{d} 开始','Ends {d}, {t}':'{d} {t} 结束','No end date yet':'暂无结束日期','Date not announced':'日期未公布',
+'Ends {d} · {x} left':'{d} 结束 · 剩余 {x}','Shop: buy in this order':'商店：按此顺序兑换','{d} left':'剩余 {d}','Now':'进行中',
+'Banners':'卡池','No banners in the guide right now.':'攻略里暂时没有卡池信息。','Weekly boss':'本周首领','Events':'活动','Coming up':'即将推出',
+'1 new redeem code':'1 个新兑换码','{n} new redeem codes':'{n} 个新兑换码',
+'Redeem codes':'兑换码','{n} active':'{n} 个可用','Expires {d}':'{d} 过期','No expiry date known':'过期日未知','Copy':'复制','Copied':'已复制','Copy failed':'复制失败','Used':'已用','No active codes right now.':'目前没有可用的兑换码。',
+'Expired codes ({n})':'已过期的兑换码（{n}）','News':'资讯','Updated {d}':'{d} 更新','Source':'来源','Show less':'收起','Show all news ({n})':'显示全部资讯（{n}）',
+'Soon':'即将','Tier list':'强度榜','Teams':'配队','Search characters':'搜索角色','No characters match.':'没有符合的角色。',
+'Tiers come from community tier lists and move as the game changes. Tap a character for the build.':'评级综合自社区强度榜，会随版本变化。点角色查看培养建议。',
+' or ':' 或 ',' and ':'和','One list for {a}: guides rank them the same.':'{a}共用一份榜单：各攻略的评级相同。','No tier list ranks {a} yet.':'目前还没有强度榜单独为{a}评级。','Cheaper swaps':'平替','All':'全部','No teams for this mode yet.':'这个玩法暂时没有推荐配队。',
+'Signature stamp':'专武刻印','Set stamps':'套组刻印','Main stats':'主属性','Skill order':'技能升级顺序','Dupes (Boundary Ascension)':'界限突破（重复角色）',
+'Type ?':'属性 ?','Role ?':'定位 ?',' · arrives {d}':' · {d} 上线',' · released {d}':' · {d} 推出',
+'Build':'培养','Best partners':'最佳搭档','Cheaper options':'平替角色','Tips':'技巧','Full build notes for this character are coming in a later update.':'这个角色的完整培养建议会在之后的更新中补上。',
+'Search guides, characters, terms…':'搜索攻略、角色、术语…','Glossary · EN ↔ 中文':'术语表 · 英 ↔ 中','Game words in English and Chinese, for guides from either server.':'游戏术语中英对照，看国服或国际服攻略都方便。',
+'All guides':'全部攻略','Glossary':'术语表','Chinese names follow the Chinese server where we could find them.':'中文名称尽量采用国服的叫法。','Search terms':'搜索术语','CN name not confirmed':'国服名称未确认','No terms match.':'没有符合的术语。',
+'Pull planner':'抽卡规划','Type in what you have. Nothing here is linked to your game account.':'输入你现有的资源。这里不会连接你的游戏账号。','Pull for':'目标卡池','My own date':'自定日期','Pull by':'截止日期',
+'Spiritual Jade':'灵玉','Limited tickets':'限定抽取券','Character pity':'角色保底','Free Jade a day':'每日免费灵玉','Monthly card (+100 a day)':'月卡（每日 +100）','Also get the stamp':'也要抽刻印','Stamp pity':'刻印保底',
+'That date has passed.':'这个日期已经过了。','Pick a date to plan for.':'请选择要规划的日期。','{n} pulls short':'还差 {n} 抽','Guaranteed, {n} spare':'稳拿，多出 {n} 抽',
+'Pity {a} plus {b} pulls, out of 80 for the guarantee':'保底 {a}，再加 {b} 抽，80 抽必出','Pity {n}':'保底 {n}','+{n} by then':'到时 +{n}',' (stamp too)':'（含刻印）',
+'Chance to get the character by {d}, {t}.':'在 {d} {t} 前抽到角色的几率。','Free Jade gets you there around {d}.':'靠免费灵玉，大约 {d} 能攒够。',
+'160 Jade a pull. The character is guaranteed by pull 80 and pity carries over to the next limited banner. Check the Pulls & pity guide for details.':'每抽 160 灵玉。80 抽内必出该角色，保底会继承到下一个限定卡池。详情见「抽卡与保底」攻略。',
+'Level-up calculator':'升级计算器','Character EXP':'角色经验','Tamahagane':'玉钢','EXP needed':'所需经验','{v} items owned':'{v} 经验道具数量','Enter the EXP you need.':'输入所需经验。','Use {x}':'使用 {x}','nothing':'无',
+'Short by {n} EXP':'还差 {n} 经验','{n} EXP spills over, the least possible':'溢出 {n} 经验，已经是最少','Exact, nothing wasted':'刚好，没有浪费',
+'Banner calendar':'卡池日历','TBA':'待定',
+'Try a name like Aizen, a word like pity, or Chinese like 灵玉.':'试试输入角色名（如 蓝染）、术语（如 保底），或英文（如 pity）。','Guide':'攻略','Nothing found for “{q}”.':'没有找到“{q}”的相关内容。',
+'On this banner':'卡池角色','Language':'语言','Daily reset':'每日重置时间','Weekly reset':'每周重置日','Reset times use your phone’s clock. Set them to when your game resets.':'重置时间按手机时钟计算，请设成与游戏重置一致。',
+'Guide content':'攻略内容','News and codes':'资讯与兑换码','Clear my data on this phone':'清除本机上的我的数据','Tap again to clear':'再按一次清除',
+"A Soul Pager (伝令神機) is the phone Soul Reapers carry. Personal fan guide, not affiliated with the game's makers. Character art belongs to its owners.":'伝令神機是死神随身带的手机。这是个人粉丝攻略，与游戏官方无关。角色图片版权归原作者所有。'
+});
+
+
+/* ---------- shared pieces ---------- */
+const uName=u=>tx(u.name)||u.id;
+const uNick=u=>tx(u.short)||uName(u);
+const uVr=u=>tx(u.vr);
+const uFull=u=>uNick(u)+(uVr(u)?' · '+uVr(u):'');
+const soon=u=>!!u.rel&&Date.parse(u.rel+'T23:59:59')>Date.now();
+const units=a=>(a||[]).map(i=>byId[i]).filter(Boolean);
+const pic=id=>{const u=byId[id];return ART[id]?`<img src="pics/${ART[id]}" alt="" decoding="async" loading="lazy">`:`<span class="ini">${u?esc(uNick(u).slice(0,zh()?1:2)):'?'}</span>`};
+const av=u=>`<span class="av" style="--t:${tc(u.type)}">${pic(u.id)}</span>`;
+const avs=(us,max)=>us.length?`<span class="avs">${us.slice(0,max).map(av).join('')}${us.length>max?`<span class="more">+${us.length-max}</span>`:''}</span>`:'';
+const uchip=(u,sub)=>`<button class="uc" data-act="unit" data-v="${u.id}">${av(u)}<span>${esc(uNick(u))}<small>${esc(sub!=null?sub:uVr(u)||u.rar)}</small></span></button>`;
+const tmU=u=>`<button class="uc" data-act="unit" data-v="${u.id}">${av(u)}<span>${esc(uNick(u))}</span><small>${u.role?tl(u.role):''}</small></button>`;
+const cfl=c=>`<button class="cf c-${c}" data-act="sheet" data-v="conf">${tl(CONFL[c])}</button>`;
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return ''}};
+const meta=(c,src,checked)=>`<div class="meta">${cfl(c)}${checked?`<span>${tl('Checked {d}',{d:fday(tdate(checked))})}</span>`:''}${(src||[]).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(host(u))}</a>`).join('')}</div>`;
+const vdB=v=>v?`<span class="vd v-${v}">${tl(BANV[v])}</span>`:'';
+const vdC=v=>v?`<span class="vd v-${v}">${tl(PULLV[v])}</span>`:'';
+const sech=(t,r)=>`<div class="sech"><h3 class="sec">${t}</h3>${r||''}</div>`;
+/* modes whose tier list really differs; a mode no source ranks, or one identical to another, gets no tab of its own */
+function modesShown(){
+  const sig=m=>U.map(u=>u.tiers[m]||'').join(),av=MODES.filter(m=>U.some(u=>u.tiers[m]));
+  return av.filter((m,i)=>av.findIndex(x=>sig(x)===sig(m))===i);
+}
+const curMode=()=>{const a=modesShown();return a.includes(S.mode)?S.mode:a[0]||'story'};
+const ttxt=u=>(uVr(u)?uVr(u)+' · ':'')+(u.tiers[curMode()]||tl('Not ranked'));
+/* guide text: lines starting with "- " are bullets */
+function bodyHTML(b){
+  const a=zh()&&b.zh.length?b.zh:b.en.length?b.en:b.zh;let h='',ul=false;
+  for(const l of a){const bu=/^[-•]\s+/.test(l);if(bu&&!ul){h+='<ul>';ul=true}if(!bu&&ul){h+='</ul>';ul=false}h+=bu?`<li>${esc(l.replace(/^[-•]\s+/,''))}</li>`:`<p>${esc(l)}</p>`}
+  return h+(ul?'</ul>':'');
+}
+
+/* ---------- Today ---------- */
 const codeLive=c=>c.status==='active'&&(!c.expires||Date.parse(c.expires+'T23:59:59Z')>Date.now());
-const newCodes=()=>NEWS?NEWS.codes.filter(c=>codeLive(c)&&!S.used.includes(c.code)).length:0;
-async function copyText(s){
- try{await navigator.clipboard.writeText(s);return true}catch(e){}
- try{const ta=document.createElement('textarea');ta.value=s;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,s.length);const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+const newCodes=()=>D.news?D.news.codes.filter(c=>codeLive(c)&&!S.used.includes(c.code)).length:0;
+const bEnd=b=>b.end?Date.parse(b.end):Infinity;
+function bannerCard(b){
+  const now=Date.now(),s=b.start?Date.parse(b.start):null,e=b.end?Date.parse(b.end):null,on=!s||now>=s,fr=on&&s&&e?Math.min(1,(now-s)/(e-s)):0;
+  const big=!on?tl('in {d}',{d:dur(s-now)}):e?(e<now?tl('Ended'):dur(e-now)):tl('Open');
+  const small=!on?tl('Starts {d}',{d:fday(new Date(s))}):e?tl('Ends {d}, {t}',{d:fday(new Date(e)),t:ftime(new Date(e))}):s?tl('No end date yet'):tl('Date not announced');
+  return `<button class="bn" data-act="banner" data-v="${esc(b.id)}"><span class="bh"><span><span class="lbl">${tl(KINDB[b.kind])}</span><span class="bt">${esc(tx(b.name))}</span></span>${vdB(b.verdict)}</span>
+    ${has(b.why)?`<span class="bw">${esc(tx(b.why))}</span>`:''}
+    <span class="bf"><span><span class="bc">${big}</span><span class="lbl">${small}</span></span>${avs(units(b.units),3)}</span>${on&&s&&e?`<span class="tbar"><i style="width:${(fr*100).toFixed(0)}%"></i></span>`:''}</button>`;
 }
-async function copyCode(c){
- const ok=await copyText(c);UI.copied=ok?c:'';UI.copyFail=ok?'':c;renderView();
- setTimeout(()=>{if(UI.copied===c||UI.copyFail===c){UI.copied='';UI.copyFail='';if(UI.tab==='news')renderView()}},2000);
+function checklistCard(){
+  const ck=UI.ck;
+  return `<section class="card">
+    <div class="row"><h3>${tl('Checklist')}</h3><span class="sm ${ckLate(ck)?'bad':'mut'}">${ckWhen(ck)}</span></div>
+    <div class="seg ck">${['d','w','m'].map(k=>`<button data-act="ck" data-v="${k}" aria-pressed="${ck===k}"${k!==ck&&ckLate(k)?' class="late"':''}>${tl(CKL[k])}<span class="ckn">${ckDone(k).length}/${ckNames(k).length}</span></button>`).join('')}</div>
+    <div class="pills">${ckNames(ck).map((x,i)=>`<button data-act="chk" data-v="${ck}:${i}" aria-pressed="${ckDone(ck).includes(i)}">${esc(x)}</button>`).join('')}</div>
+    <div class="ckf"><button class="lnk" data-act="sheet" data-v="tasks">${tl('Edit list')}</button></div>
+  </section>`;
 }
-function vNews(){
- if(!NEWS)return `<section class="card"><h2>${tl('News')}</h2><p class="mut" style="margin:0">${newsErr?tl('Could not load news. Check your connection.'):tl('Loading news…')}</p></section>`;
- const live=NEWS.codes.filter(codeLive),old=NEWS.codes.filter(c=>!codeLive(c));
- return `${newsErr?`<p class="sm mut" style="margin:0 0 10px">${tl('Offline. Showing the last saved news.')}</p>`:''}
- <section class="card">
+function eventCard(e){
+  const now=Date.now(),s=e.start?Date.parse(e.start):null,en=e.end?Date.parse(e.end):null;
+  const when=s&&s>now?tl('Starts {d}',{d:fday(new Date(s))}):en?tl('Ends {d} · {x} left',{d:fday(new Date(en)),x:dur(en-now)}):s?tl('No end date yet'):tl('Date not announced');
+  return `<section class="card ev"><span class="lbl">${when}</span><h3>${esc(tx(e.name))}</h3>${has(e.what)?`<p class="mut">${esc(tx(e.what))}</p>`:''}
+    ${e.shop.length?`<div class="lbl" style="margin-top:12px">${tl('Shop: buy in this order')}</div><ol class="shop">${e.shop.map(x=>`<li><span>${esc(tx(x))}</span></li>`).join('')}</ol>`:''}
+    ${has(e.tips)?`<div class="tip">${esc(tx(e.tips))}</div>`:''}${meta(e.conf,e.source?[e.source]:[],'')}</section>`;
+}
+function bossCard(b){
+  return `<section class="card"><div class="row"><h3>${esc(tx(b.name))}</h3>${b.end&&Date.parse(b.end)>Date.now()?`<span class="pill">${tl('{d} left',{d:dur(Date.parse(b.end)-Date.now())})}</span>`:''}</div>
+    ${b.types.length?`<div class="tags" style="margin-top:10px">${b.types.map(t=>`<span class="pill" style="--t:${tc(t)}"><i class="dot"></i>${tl(t)}</span>`).join('')}</div>`:''}
+    ${b.teams.map(t=>`<div class="tm">${units(t).map(tmU).join('')}</div>`).join('')}
+    ${has(b.tips)?`<div class="tip">${esc(tx(b.tips))}</div>`:''}${meta(b.conf,b.source?[b.source]:[],'')}</section>`;
+}
+function upRow(x){
+  const d=x.date?tdate(x.date):null,ms=d?d-Date.now():0,us=units(x.units);
+  return `<div class="up"><div class="ud8">${d?fday(d):'?'}<small>${!d?tl('Date not announced'):ms>0?tl('in {d}',{d:dur(ms)}):tl('Now')}</small></div>
+    <div><b>${esc(tx(x.name))}</b>${has(x.note)?`<p class="mut sm" style="margin:2px 0 0">${esc(tx(x.note))}</p>`:''}${us.length?`<div class="teamrow">${us.map(u=>uchip(u)).join('')}</div>`:''}${meta(x.conf,x.source?[x.source]:[],'')}</div></div>`;
+}
+function codesCard(){
+  const N=D.news;
+  if(!N)return `<section class="card" id="codes"><h3>${tl('Redeem codes')}</h3><p class="mut">${loadingMsg('news')}</p></section>`;
+  const live=N.codes.filter(codeLive),old=N.codes.filter(c=>!codeLive(c));
+  return `<section class="card" id="codes">
   <div class="row"><h3>${tl('Redeem codes')}</h3><span class="sm mut">${live.length?tl('{n} active',{n:live.length}):''}</span></div>
-  ${tx(NEWS.howto)?`<p class="mut sm" style="margin:6px 0 0">${esc(tx(NEWS.howto))}</p>`:''}
-  ${live.length?live.map(c=>{const u=S.used.includes(c.code),soon=c.expires&&Date.parse(c.expires+'T23:59:59Z')-Date.now()<3*864e5;
-    return `<div class="cd${u?' used':''}"><div class="cdm"><code>${esc(c.code)}</code>${tx(c.rewards)?`<span class="mut sm">${esc(tx(c.rewards))}</span>`:''}<span class="sm ${soon?'bad':'mut'}">${c.expires?tl('Expires {d}',{d:fdate(new Date(c.expires+'T12:00:00'))}):tl('No expiry date known')}</span></div>
+  ${tx(N.howto)?`<p class="mut sm">${esc(tx(N.howto))}</p>`:''}
+  ${live.length?live.map(c=>{const u=S.used.includes(c.code),near=c.expires&&Date.parse(c.expires+'T23:59:59Z')-Date.now()<3*864e5;
+    return `<div class="cd${u?' used':''}"><div class="cdm"><code>${esc(c.code)}</code>${tx(c.rewards)?`<span class="mut sm">${esc(tx(c.rewards))}</span>`:''}<span class="sm ${near?'bad':'mut'}">${c.expires?tl('Expires {d}',{d:fdate(tdate(c.expires))}):tl('No expiry date known')}</span></div>
     <button class="btn sm2" data-act="ccopy" data-v="${esc(c.code)}">${UI.copied===c.code?tl('Copied'):UI.copyFail===c.code?tl('Copy failed'):tl('Copy')}</button>
-    <label class="cdu"><input type="checkbox" class="tg" data-used="${esc(c.code)}"${u?' checked':''}><span>${tl('Used')}</span></label></div>`}).join(''):`<p class="mut" style="margin:10px 0 0">${tl('No active codes right now.')}</p>`}
+    <label class="cdu"><input type="checkbox" class="tg" data-used="${esc(c.code)}"${u?' checked':''}><span>${tl('Used')}</span></label></div>`}).join(''):`<p class="mut">${tl('No active codes right now.')}</p>`}
   ${old.length?`<details class="old"><summary>${tl('Expired codes ({n})',{n:old.length})}</summary><p class="sm" style="margin:0 0 6px">${old.map(c=>esc(c.code)).join(' · ')}</p></details>`:''}
- </section>
- <div class="row" style="margin:22px 0 10px"><h3 class="sec" style="margin:0">${tl('Latest news')}</h3><span class="sm mut">${NEWS.updated?tl('Updated {d}',{d:fday(new Date(NEWS.updated+'T12:00:00'))}):''}</span></div>
- ${NEWS.items.length?NEWS.items.map(i=>`<article class="card ni"><div class="nih"><span class="pill">${tl(TAGS[i.tag])}</span><span class="sm mut">${i.date?fdate(new Date(i.date+'T12:00:00')):''}</span></div><h3>${esc(tx(i.title))}</h3>${tx(i.body)?`<p class="mut">${esc(tx(i.body))}</p>`:''}${i.url?`<a class="lnk src" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${tl('Source')}</a>`:''}</article>`).join(''):`<p class="mut">${tl('No news yet.')}</p>`}`;
+  </section>`;
+}
+function newsList(){
+  const N=D.news;if(!N||!N.items.length)return '';
+  const list=UI.allNews?N.items:N.items.slice(0,3);
+  return sech(tl('News'),N.updated?`<span class="sm mut">${tl('Updated {d}',{d:fday(tdate(N.updated))})}</span>`:'')+
+    list.map(i=>`<article class="card ni"><div class="nih"><span class="pill">${tl(NTAGS[i.tag])}</span><span class="sm mut">${i.date?fdate(tdate(i.date)):''}</span></div><h3>${esc(tx(i.title))}</h3>${tx(i.body)?`<p class="mut">${esc(tx(i.body))}</p>`:''}${i.url?`<a class="lnk src" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${tl('Source')}</a>`:''}</article>`).join('')+
+    (N.items.length>3?`<button class="btn wide" data-act="allnews">${UI.allNews?tl('Show less'):tl('Show all news ({n})',{n:N.items.length})}</button>`:'');
+}
+function vToday(){
+  const T=D.today,now=Date.now(),nc=newCodes();
+  const bl=T?T.banners.filter(b=>bEnd(b)>now-864e5).sort((a,b)=>{const la=!a.start||Date.parse(a.start)<=now,lb=!b.start||Date.parse(b.start)<=now;return la!==lb?(la?-1:1):la?bEnd(a)-bEnd(b):Date.parse(a.start)-Date.parse(b.start)}):[];
+  const ev=T?T.events.filter(e=>!e.end||Date.parse(e.end)>now):[];
+  const up=T?T.upcoming.filter(x=>!x.date||tdate(x.date)>now-864e5):[];
+  return `${nc?`<button class="nbar" data-act="jump" data-v="codes"><span>${nc>1?tl('{n} new redeem codes',{n:nc}):tl('1 new redeem code')}</span>${IC.chev}</button>`:''}
+  ${sech(tl('Banners'),T&&T.updated?`<span class="sm mut">${tl('Checked {d}',{d:fday(tdate(T.updated))})}</span>`:'')}
+  ${bl.length?`<div class="hs">${bl.map(bannerCard).join('')}</div>`:`<p class="mut">${T?tl('No banners in the guide right now.'):loadingMsg('today')}</p>`}
+  <div style="height:12px"></div>${checklistCard()}
+  ${T&&T.boss?sech(tl('Weekly boss'))+bossCard(T.boss):''}
+  ${ev.length?sech(tl('Events'))+`<div class="grid2">${ev.map(eventCard).join('')}</div>`:''}
+  ${up.length?sech(tl('Coming up'))+`<section class="card">${up.map(upRow).join('')}</section>`:''}
+  <div style="height:12px"></div>${codesCard()}
+  ${newsList()}`;
 }
 
-/* backup: move your data between devices, or keep a copy */
-const bkName=()=>'soul-pager-backup-'+new Date().toISOString().slice(0,10)+'.json';
-const bkText=()=>JSON.stringify({app:'soulpager',v:1,at:Date.now(),state:S,pics:PICS});
-function bkSay(m,err){UI.bkMsg=m;UI.bkErr=!!err;fillSheet()}
-async function bkSave(){
- const txt=bkText();
- try{
-  const f=new File([txt],bkName(),{type:'application/json'});
-  if(matchMedia('(pointer:coarse)').matches&&navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});bkSay(tl('Backup ready.'));return}
- }catch(e){if(e&&e.name==='AbortError')return}
- try{const a=document.createElement('a'),u=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.href=u;a.download=bkName();document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);bkSay(tl('Backup saved to your downloads.'))}
- catch(e){bkSay(tl('Could not save a file here. Use Copy code instead.'),true)}
+/* ---------- Characters ---------- */
+const segS=(key,opts,cur)=>opts.map(([v,l])=>`<button data-act="seg" data-k="${key}" data-v="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('');
+const segU=(key,opts,cur)=>opts.map(([v,l])=>`<button data-act="seg" data-u="${key}" data-v="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('');
+const hay=u=>[u.id,u.name.en,u.name.zh,u.short.en,u.short.zh,u.vr.en,u.vr.zh].join(' ').toLowerCase();
+const tile=u=>`<div class="u" style="--t:${tc(u.type)}"><button class="ub" data-act="unit" data-v="${u.id}"><span class="art">${pic(u.id)}</span><span class="cap"><b>${esc(uNick(u))}</b><span>${esc(uVr(u)||u.rar)}</span></span></button><i class="tdot"></i>${soon(u)?`<span class="nb">${tl('Soon')}</span>`:''}</div>`;
+function vChars(){
+  if(!D.chars)return `<p class="mut">${loadingMsg('chars')}</p>`;
+  const top=`<div class="seg top2">${segU('cv',[['tiers',tl('Tier list')],['teams',tl('Teams')]],UI.cv)}</div>`;
+  if(UI.cv==='teams')return top+vTeams();
+  const ms=modesShown(),cm=curMode(),same=MODES.filter(m=>m!==cm&&!ms.includes(m)&&U.some(u=>u.tiers[m])),none=MODES.filter(m=>!U.some(u=>u.tiers[m]));
+  const note=(same.length?tl('One list for {a}: guides rank them the same.',{a:[cm,...same].map(m=>tl(MODEL[m])).join(tl(' and '))})+(zh()?'':' '):'')+(none.length?tl('No tier list ranks {a} yet.',{a:none.map(m=>tl(MODEL[m])).join(tl(' and '))}):'');
+  return top+(ms.length>1?`<div class="seg top2" role="group" aria-label="${tl('Game mode')}">${segS('mode',ms.map(m=>[m,tl(MODEL[m])]),cm)}</div>`:'')+
+  (note?`<p class="sm mut" style="margin:-2px 0 12px">${note}</p>`:'')+`
+  <input class="search" type="search" placeholder="${tl('Search characters')}" aria-label="${tl('Search characters')}" data-u="q" value="${esc(UI.q)}" autocomplete="off">
+  <div class="chips">${TYPES.map(t=>`<button class="chip" data-act="ft" data-v="${t}" aria-pressed="${UI.ft===t}"><i class="dot" style="--t:${tc(t)}"></i>${tl(t)}</button>`).join('')}<span class="sep"></span>${ROLES.map(r=>`<button class="chip" data-act="fr" data-v="${r}" aria-pressed="${UI.fr===r}">${tl(r)}</button>`).join('')}</div>
+  <div id="grid"></div>
+  <p class="sm mut">${tl('Tiers come from community tier lists and move as the game changes. Tap a character for the build.')}${D.chars.updated?' '+tl('Checked {d}',{d:fday(tdate(D.chars.updated))})+'.':''}</p>`;
 }
-async function bkCopy(){
- if(await copyText(bkText())){UI.bkShow=false;bkSay(tl('Backup code copied. Paste it into Soul Pager on your other device.'));return}
- UI.bkShow=true;bkSay(tl('Copy the code below.'),true);const o=$('bk-out');if(o){o.focus();o.select()}
+function uChars(){
+  const el=$('grid');if(!el)return;
+  const q=UI.q.trim().toLowerCase(),m=curMode();
+  const list=U.filter(u=>(!UI.ft||u.type===UI.ft)&&(!UI.fr||u.role===UI.fr)&&(!q||hay(u).includes(q)));
+  if(!list.length){el.innerHTML=`<p class="mut">${tl('No characters match.')}</p>`;return}
+  el.innerHTML=[...TIERS,null].map(t=>[t,list.filter(u=>u.tiers[m]===t)]).filter(([,a])=>a.length)
+    .map(([t,a])=>`<div class="tg2 ${t?t.toLowerCase():'tn'}"><b${t?'':` title="${tl('Not ranked')}"`}>${t||'–'}</b><div class="ug">${a.map(tile).join('')}</div></div>`).join('');
 }
-function bkParse(txt){let j;try{j=JSON.parse(String(txt||'').trim())}catch(e){return null}return j&&j.app==='soulpager'&&j.state&&typeof j.state==='object'&&j.state.v===1?j:null}
-function bkLoad(txt){const j=bkParse(txt);if(!j){UI.bkData=null;bkSay(tl('That is not a Soul Pager backup.'),true);return}UI.bkData=j;UI.arm=false;UI.bkMsg='';fillSheet()}
-function bkRestore(){
- const j=UI.bkData;if(!j)return;const lang=S.lang;
- S=cleanState(j.state);if(!(j.state.lang==='en'||j.state.lang==='zh'))S.lang=lang;
- PICS=Object.create(null);if(j.pics&&typeof j.pics==='object')for(const [k,v] of Object.entries(j.pics))if(IDRE.test(k)&&typeof v==='string'&&PICRE.test(v))PICS[k]=v;
- savePics();checkDay();applyData();persist();UI.bkData=null;UI.bkT='';UI.arm=false;renderView();bkSay(tl('Restored.'));
+function teamCard(t){
+  const subs=Object.entries(t.subs).map(([k,v])=>{const a=byId[k],b=units(v);return a&&b.length?`<li>${esc(uNick(a))} → ${b.map(x=>esc(uFull(x))).join(tl(' or '))}</li>`:''}).join('');
+  return `<section class="card"><div class="row"><h3>${esc(tx(t.name))}</h3><span class="pill"${t.type?` style="--t:${tc(t.type)}"`:''}>${t.type?`<i class="dot"></i>${tl(t.type)} · `:''}${tl(MODEL[t.mode])}</span></div>
+    <div class="tm">${units(t.units).map(tmU).join('')}</div>
+    ${has(t.why)?`<p class="mut">${esc(tx(t.why))}</p>`:''}
+    ${subs?`<div class="lbl" style="margin-top:10px">${tl('Cheaper swaps')}</div><ul class="bl sm">${subs}</ul>`:''}
+    ${meta(t.conf,t.sources,'')}</section>`;
+}
+function vTeams(){
+  const T=D.chars.teams,ms=MODES.filter(m=>T.some(t=>t.mode===m)),f=ms.includes(UI.tm)?UI.tm:'all',list=T.filter(t=>f==='all'||t.mode===f);
+  return `<div class="chips">${[['all',tl('All')],...ms.map(m=>[m,tl(MODEL[m])])].map(([v,l])=>`<button class="chip" data-act="tm" data-v="${v}" aria-pressed="${f===v}">${l}</button>`).join('')}</div>
+  ${list.length?list.map(teamCard).join(''):`<p class="mut">${tl('No teams for this mode yet.')}</p>`}`;
+}
+function unitSheet(){
+  const u=byId[UI.unit];if(!u)return ['',''];
+  const rel=u.rel?tdate(u.rel):null,prev=UI.ustack.length?byId[UI.ustack[UI.ustack.length-1]]:null;
+  const st=u.stamps,build=[['Signature stamp',st.signature],['Set stamps',st.sets],['Main stats',st.stats],['Skill order',u.skills],['Dupes (Boundary Ascension)',u.dupes]].filter(([,v])=>has(v));
+  const ps=units(u.partners),ss=units(u.subs),tw=D.chars?D.chars.teams.filter(t=>t.units.includes(u.id)):[];
+  const guided=has(u.summary)||u.pull||build.length;
+  return [uName(u),`<div class="stack">
+    ${prev?`<button class="back" data-act="uback">${IC.back}${esc(uNick(prev))}</button>`:''}
+    <div class="ud" style="--t:${tc(u.type)}"><span class="art">${pic(u.id)}</span><div>
+      <div class="tags">${u.rar?`<span class="pill">${u.rar}</span>`:''}<span class="pill" style="--t:${tc(u.type)}"><i class="dot"></i>${u.type?tl(u.type):tl('Type ?')}</span><span class="pill">${u.role?tl(u.role):tl('Role ?')}</span></div>
+      <div class="mut sm">${esc(tx(u.fac))}${rel?(soon(u)?tl(' · arrives {d}',{d:fdate(rel)}):tl(' · released {d}',{d:fdate(rel)})):''}</div></div></div>
+    <div class="t3">${MODES.map(m=>`<div><b class="${u.tiers[m]==='T0'?'t0':''}">${u.tiers[m]||'–'}</b><span>${tl(MODEL[m])}</span></div>`).join('')}</div>
+    ${u.pull?`<div class="verd">${vdC(u.pull.verdict)}<p>${esc(tx(u.pull.why))}</p></div>`:''}
+    ${has(u.summary)?`<p style="margin:0">${esc(tx(u.summary))}</p>`:''}
+    ${build.length?`<div class="blk"><h4>${tl('Build')}</h4><div class="kv">${build.map(([k,v])=>`<div><span>${tl(k)}</span>${esc(tx(v))}</div>`).join('')}</div></div>`:''}
+    ${ps.length?`<div class="blk"><h4>${tl('Best partners')}</h4><div class="teamrow">${ps.map(x=>uchip(x,ttxt(x))).join('')}</div></div>`:''}
+    ${ss.length?`<div class="blk"><h4>${tl('Cheaper options')}</h4><div class="teamrow">${ss.map(x=>uchip(x,ttxt(x))).join('')}</div></div>`:''}
+    ${u.tips.length?`<div class="blk"><h4>${tl('Tips')}</h4><ul class="bl">${u.tips.map(t=>`<li>${esc(tx(t))}</li>`).join('')}</ul></div>`:''}
+    ${tw.length?`<div class="blk"><h4>${tl('Teams')}</h4>${tw.map(t=>`<div class="lbl" style="margin-top:8px">${esc(tx(t.name))} · ${tl(MODEL[t.mode])}</div><div class="teamrow">${units(t.units).filter(x=>x.id!==u.id).map(x=>uchip(x,uVr(x)||(x.role?tl(x.role):''))).join('')}</div>`).join('')}</div>`:''}
+    ${guided?meta(u.conf,u.sources,u.checked):`<p class="mut sm" style="margin:0">${tl('Full build notes for this character are coming in a later update.')}</p>`}
+  </div>`];
 }
 
-/* checklists: k is 'd' (daily), 'w' (weekly) or 'm' (monthly) */
+/* ---------- Guides ---------- */
+function vGuides(){
+  if(UI.gloss)return vGloss();
+  if(UI.guide&&D.guides&&D.guides.guides.some(g=>g.id===UI.guide))return vGuide();
+  UI.guide=null;
+  const gs=D.guides?D.guides.guides:[],tags=Object.keys(GTAGS).filter(t=>gs.some(g=>g.tag===t));
+  return `<button class="search" data-act="sheet" data-v="search" style="text-align:left;color:var(--mut)">${tl('Search guides, characters, terms…')}</button>
+  <button class="gl hi" data-act="gloss"><span><b>${tl('Glossary · EN ↔ 中文')}</b><span>${tl('Game words in English and Chinese, for guides from either server.')}</span></span>${IC.chev}</button>
+  ${D.guides?tags.map(t=>sech(tl(GTAGS[t]))+gs.filter(g=>g.tag===t).map(g=>`<button class="gl" data-act="guide" data-v="${g.id}"><span><b>${esc(tx(g.title))}</b>${has(g.summary)?`<span>${esc(tx(g.summary))}</span>`:''}</span>${IC.chev}</button>`).join('')).join(''):`<p class="mut">${loadingMsg('guides')}</p>`}`;
+}
+function vGuide(){
+  const g=D.guides.guides.find(x=>x.id===UI.guide);
+  return `<article class="rd"><button class="back" data-act="gback">${IC.back}${tl('All guides')}</button>
+    <div class="lbl">${tl(GTAGS[g.tag])}</div><h2>${esc(tx(g.title))}</h2>${has(g.summary)?`<p class="sum">${esc(tx(g.summary))}</p>`:''}${meta(g.conf,g.sources,g.checked)}
+    ${g.sections.map((s,i)=>`<section id="gs${i}">${has(s.h)?`<h3>${esc(tx(s.h))}</h3>`:''}${bodyHTML(s.body)}</section>`).join('')}
+    <button class="back" data-act="gback" style="margin-top:18px">${IC.back}${tl('All guides')}</button></article>`;
+}
+function vGloss(){
+  const G=D.glossary,kinds=G?Object.keys(GKINDS).filter(k=>G.terms.some(t=>t.kind===k)):[];
+  return `<button class="back" data-act="gback">${IC.back}${tl('All guides')}</button><h2>${tl('Glossary')}</h2>
+  <p class="mut" style="margin:0 0 12px">${tl('Chinese names follow the Chinese server where we could find them.')}</p>
+  <input class="search" type="search" data-u="gq" value="${esc(UI.gq)}" placeholder="${tl('Search terms')}" aria-label="${tl('Search terms')}" autocomplete="off">
+  ${kinds.length?`<div class="chips"><button class="chip" data-act="gk" data-v="" aria-pressed="${!UI.gk}">${tl('All')}</button>${kinds.map(k=>`<button class="chip" data-act="gk" data-v="${k}" aria-pressed="${UI.gk===k}">${tl(GKINDS[k])}</button>`).join('')}</div>`:''}
+  <section class="card" id="gls"></section>`;
+}
+function uGloss(){
+  const el=$('gls');if(!el)return;const G=D.glossary;
+  if(!G){el.innerHTML=`<p class="mut" style="margin:0">${loadingMsg('glossary')}</p>`;return}
+  const q=UI.gq.trim().toLowerCase(),list=G.terms.filter(t=>(!UI.gk||t.kind===UI.gk)&&(!q||[t.en,t.zh,t.note.en,t.note.zh].join(' ').toLowerCase().includes(q)));
+  el.innerHTML=list.length?list.map(t=>`<div class="gt"><b>${esc(t.en)}</b><span class="zh" lang="zh-CN">${esc(t.zh)}</span>${has(t.note)||t.conf==='community'||t.conf==='rumor'?`<p>${esc(tx(t.note))}${t.conf==='community'||t.conf==='rumor'?` <span class="cf c-community">${tl('CN name not confirmed')}</span>`:''}</p>`:''}</div>`).join(''):`<p class="mut" style="margin:0">${tl('No terms match.')}</p>`;
+}
+
+
+/* ---------- checklists: k is 'd' (daily), 'w' (weekly) or 'm' (monthly) ---------- */
 const CKL={d:'Daily',w:'Weekly',m:'Monthly'},CKLATE={d:3*36e5,w:864e5,m:3*864e5};
 const ckNames=k=>S.lists&&S.lists[k]?S.lists[k]:CKDEF[k].map(x=>tl(x));
 const ckDone=k=>k==='d'?S.done:k==='w'?S.wdone:S.mdone;
@@ -836,226 +769,201 @@ function ckSetList(k,names){
   S.lists[k]=neu;
 }
 
-/* Home */
-function ringSvg(){let s='';for(let i=0;i<48;i++){const a=i/48*Math.PI*2-Math.PI/2,c=Math.cos(a),n=Math.sin(a);s+=`<line x1="${(60+45*c).toFixed(2)}" y1="${(60+45*n).toFixed(2)}" x2="${(60+56*c).toFixed(2)}" y2="${(60+56*n).toFixed(2)}"/>`}return `<svg viewBox="0 0 120 120" id="ring" aria-hidden="true">${s}</svg>`}
-function vHome(){
-  const p=plan(),tg=tgt(),cap=+S.cap||120,best=values()[0],now=Date.now(),nc=newCodes();
-  const ck=UI.ck;
-  const bl=BANNERS.filter(b=>bEnd(b)>now-864e5).sort((a,b)=>bEnd(a)-bEnd(b)||Date.parse(a.s)-Date.parse(b.s)),stale=!liveB().length;
-  return `${S.sample?`<div class="sample"><span>${tl('Showing sample data')}</span><button class="lnk" data-act="clean">${tl('Use my own')}</button></div>`:''}
-  ${nc?`<button class="nbar" data-tab="news"><span>${nc>1?tl('{n} new redeem codes',{n:nc}):tl('1 new redeem code')}</span>${IC.chev}</button>`:''}
-  <div class="grid2">
-    <section class="card stam" aria-label="${tl('Stamina')}">
-      <div class="ring">${ringSvg()}<div class="ringt"><b id="snum"></b><span>${tl('of {n}',{n:cap})}</span></div></div>
-      <div><div class="lbl">${tl('Stamina full at')}</div><div class="bigt" id="sat"></div><div class="mut sm" id="sin"></div></div>
-      <div class="warn" id="swarn" hidden></div>
-      <div class="qb"><button data-act="spend" data-v="10" aria-label="${tl('Spent {n}',{n:10})}">−10</button><button data-act="spend" data-v="20" aria-label="${tl('Spent {n}',{n:20})}">−20</button><button data-act="spend" data-v="40" aria-label="${tl('Spent {n}',{n:40})}">−40</button><button data-act="sheet" data-v="stam">${tl('Set')}</button></div>
-    </section>
-    <section class="card" aria-label="${tl('Pull planner')}">
-      <div class="ph"><div><div class="lbl">${tl('Chance before it ends')}</div><div class="tname">${esc(tName(tg))}</div></div><span class="pill${p.ms>0&&p.ms<3*864e5?' hot':''}">${p.ms>0?tl('{d} left',{d:dur(p.ms)}):tl('Ended')}</span></div>
-      <div class="pbig"><b>${p.ms<=0?'–':Math.round(p.prob*100)+'%'}</b><span class="${p.ms<=0?'mut':p.short?'bad':'good'}">${p.ms<=0?tl('Pity carries over'):p.short?tl('{n} pulls short',{n:p.short}):tl('Guaranteed, {n} spare',{n:p.spare})}</span></div>
-      <div class="meter" role="img" aria-label="${tl('Pity {a} plus {b} pulls, out of 80 for the guarantee',{a:S.pity,b:p.have})}"><i class="mp" style="width:${(Math.min(79,+S.pity||0)/80*100).toFixed(1)}%"></i><i class="mh" style="width:${(Math.min(p.have,p.needC)/80*100).toFixed(1)}%"></i></div>
-      <div class="mlab"><span>${tl('Pity {n}',{n:S.pity})}</span><span>${tl('+{n} by the end',{n:p.have})}${S.stamp?tl(' (stamp too)'):''}</span><span>80</span></div>
-      ${p.short&&p.ms>0&&isFinite(p.daysTo)?`<div class="mut sm">${tl('Free Jade gets you there around {d}.',{d:fday(new Date(now+p.daysTo*864e5))})}</div>`:''}
-      <div class="btns"><button class="btn" data-act="sheet" data-v="res">${tl('Jade & pity')}</button><button class="btn red" data-act="sheet" data-v="log">${tl('Log pulls')}</button></div>
-      ${best&&best.gain>0?`<button class="pick" data-act="unit" data-v="${best.u.id}"><span class="av" style="--t:${tc(best.u.type)}">${pic(best.u.id)}</span><span class="pk">${tl('Best pick for you')}<b>${esc(uNick(best.u))}${uVr(best.u)?' · '+esc(uVr(best.u)):''}</b></span><span class="pill" style="--t:${tc(best.u.type)}"><i class="dot"></i>+${best.gain} ${tl(best.u.type)}</span></button>`:''}
-    </section>
-  </div>
-  <section class="card">
-    <div class="row"><h3>${tl('Checklist')}</h3><span class="sm ${ckLate(ck)?'bad':'mut'}">${ckWhen(ck)}</span></div>
-    <div class="seg ck">${['d','w','m'].map(k=>`<button data-act="ck" data-v="${k}" aria-pressed="${ck===k}"${k!==ck&&ckLate(k)?' class="late"':''}>${tl(CKL[k])}<span class="ckn">${ckDone(k).length}/${ckNames(k).length}</span></button>`).join('')}</div>
-    <div class="pills">${ckNames(ck).map((x,i)=>`<button data-act="chk" data-v="${ck}:${i}" aria-pressed="${ckDone(ck).includes(i)}">${esc(x)}</button>`).join('')}</div>
-    <div class="ckf"><button class="lnk" data-act="sheet" data-v="tasks">${tl('Edit list')}</button></div>
-  </section>
-  <div class="row" style="margin:22px 0 10px"><h3 class="sec" style="margin:0">${tl('Banners')}</h3><span class="sm ${stale?'bad':'mut'}">${tl('Game data {d}',{d:fday(new Date(DATA_TS+432e5))})}</span></div>
-  ${bl.length?`<div class="hs">${bl.map(b=>{const s=new Date(b.s),e=b.e?new Date(b.e):null,on=now>=s,fr=e&&on?Math.min(1,(now-s)/(e-s)):0;
-    return `<div class="bn"><span class="lbl">${esc(bKind(b))}</span><span class="bt">${esc(bName(b))}</span><span class="bc">${!on?tl('in {d}',{d:dur(s-now)}):e?(e<now?tl('Ended'):dur(e-now)):tl('Open')}</span><span class="lbl">${!on?tl('Starts {d}',{d:fday(s)}):e?tl('Ends {d}, {t}',{d:fday(e),t:ftime(e)}):tl('No end date yet')}</span>${on&&e?`<div class="tbar"><i style="width:${(fr*100).toFixed(0)}%"></i></div>`:''}</div>`}).join('')}</div>`:`<p class="mut" style="margin:0">${tl("No live banners in the app's game data yet.")}</p>`}`;
+/* ---------- Tools ---------- */
+/* pull planner: numbers typed in by the player; 80-pull guarantee, 0.8% base rate (soft pity is disputed, so it is left out) */
+const planTargets=()=>{const now=Date.now();return D.today?D.today.banners.filter(b=>b.end&&Date.parse(b.end)>now&&(b.kind==='limited'||b.kind==='rerun')):[]};
+function tgtSel(){const l=planTargets();if(S.target==='custom'||!l.length)return 'custom';return l.some(b=>b.id===S.target)?S.target:l[0].id}
+function planEnd(){const t=tgtSel();if(t==='custom')return S.until?new Date(S.until+'T23:59:59'):null;return new Date(planTargets().find(b=>b.id===t).end)}
+function plan(){
+  const end=planEnd(),ms=end?end-Date.now():0,days=Math.max(0,Math.floor(ms/864e5));
+  const daily=(+S.income||0)+(S.card?100:0);
+  const have=Math.floor(((+S.jade||0)+days*daily)/COST)+(+S.tickets||0);
+  const needC=80-Math.min(79,+S.pity||0),needS=S.stamp?40-Math.min(39,+S.spity||0):0;
+  const need=needC+needS,short=Math.max(0,need-have),prob=have>=needC?1:1-Math.pow(1-P,have);
+  const jadeNeeded=Math.max(0,(need-(+S.tickets||0))*COST-(+S.jade||0));
+  return {end,ms,have,needC,need,short,prob,daysTo:daily>0?Math.ceil(jadeNeeded/daily):Infinity,spare:Math.max(0,have-need)};
 }
-function uLed(){const st=stamInfo(),l=$('led');if(l)l.classList.toggle('alert',!st.left||sleepSpend(st)>0||ckLate('d')||ckLate('w'))}
-function uStam(){
-  uLed();const r=$('ring');if(!r)return;
-  const st=stamInfo(),cap=+S.cap||120,lit=Math.round(Math.min(1,st.cur/cap)*48);
-  r.querySelectorAll('line').forEach((l,i)=>l.classList.toggle('on',i<lit));
-  $('snum').textContent=st.cur;
-  $('sat').textContent=st.left?ftime(st.at):tl('Full');
-  $('sin').textContent=st.left?tl('in {d}',{d:dur(st.at-Date.now())})+(isToday(st.at)?'':tl(', tomorrow')):tl('Regen is going to waste');
-  const sl=sleepSpend(st),w=$('swarn');
-  w.hidden=!(sl>0||!st.left);
-  w.textContent=!st.left?tl('Full now. Spend some before it wastes more.'):sl>0?tl('Caps while you sleep. Spend {n} before bed.',{n:sl}):'';
-}
-
-/* Roster */
-function tile(u,still){
-  const on=S.owned.includes(u.id);
-  return `<div class="u${on?' on':''}" style="--t:${tc(u.type)}"><button class="ub" data-act="unit" data-v="${u.id}" aria-label="${esc(uName(u))}, ${u.rar}, ${tl(u.type)} ${tl(u.role)}${on?', '+tl('owned'):''}"><span class="art">${pic(u.id)}</span><span class="cap"><b>${esc(uNick(u))}</b><span>${esc(uVr(u)||u.rar)}</span></span></button><span class="tierb${u.tier==='T0'?' t0':''}${S.tiers&&S.tiers[u.id]?' cus':''}">${u.tier==='new'?tl('New'):u.tier}</span>${still?'':`<button class="ownb" data-act="own" data-v="${u.id}" aria-pressed="${on}" aria-label="${tl('Own {n}',{n:esc(uName(u))})}"><i>${IC.check}</i></button>`}</div>`;
-}
-function vRoster(){
-  const tm=teams(new Set(S.owned)),best=tm[0],vals=values().slice(0,3);
-  return `<div class="grid2">
-  <section class="card">
-    <div class="row"><div><div class="lbl">${tl('Best team')}</div><div class="tname">${tl(best.t)}</div></div><div class="score">${best.full?best.score:'–'}<small>/15</small></div></div>
-    <div class="trio">${best.slots.map(x=>`<div><div class="rlab">${tl(x.r)}</div>${x.u?tile(x.u,true):`<div class="u empty">${tl('None owned')}</div>`}</div>`).join('')}</div>
-    ${tm.map(m=>`<div class="trow" style="--t:${TC[m.t]}"><span><i class="dot"></i>${tl(m.t)}</span>${m.full?`<div class="tbar"><i style="width:${(m.score/15*100).toFixed(0)}%"></i></div><b>${m.score}</b>`:`<span class="mut sm">${tl('Needs {r}',{r:m.slots.filter(x=>!x.u).map(x=>tl(x.r)).join(zh()?'、':', ')})}</span><b class="mut">–</b>`}</div>`).join('')}
-  </section>
-  <section class="card">
-    <div class="lbl">${tl('Worth pulling')}</div><div class="tname">${tl('For your teams')}</div>
-    <div style="margin-top:6px">${vals.length?vals.map(x=>`<button class="wrow" style="--t:${tc(x.u.type)}" data-act="unit" data-v="${x.u.id}"><span class="av">${pic(x.u.id)}</span><div><b>${esc(uNick(x.u))}${uVr(x.u)?' · '+esc(uVr(x.u)):''}</b><div class="mut sm">${tl(x.u.type)} ${tl(x.u.role)} · ${wh(x.where)}</div></div><span class="gain${x.gain>0?'':' z'}">${x.gain>0?'+'+x.gain:'0'}</span></button>`).join(''):`<p class="mut">${liveB().length?tl('You own everything on the live banners.'):tl("No live banners in the app's game data yet.")}</p>`}</div>
-    <p class="mut sm foot">${tl("Points a unit adds to its type's best team. T0 = 5 … T4 = 1, max 15.")}</p>
-  </section></div>
-  <div class="row" style="margin:22px 0 10px"><h3 class="sec" style="margin:0">${tl('Characters')} <span class="mut sm" id="oc"></span></h3>
-    <button class="btn sm2" data-act="sheet" data-v="exp">${tl('EXP calc')}</button></div>
-  <div class="chips">${[['all','All'],['own','Owned'],['miss','Missing']].map(([v,l])=>`<button class="chip" data-act="fown" data-v="${v}" aria-pressed="${UI.own===v}">${tl(l)}</button>`).join('')}<span class="sep"></span>${TYPES.map(y=>`<button class="chip" style="--t:${TC[y]}" data-act="ftype" data-v="${y}" aria-pressed="${UI.ft===y}"><i class="dot"></i>${tl(y)}</button>`).join('')}</div>
-  <input class="search" id="r-q" type="search" data-u="q" value="${esc(UI.q)}" placeholder="${tl('Search')}" aria-label="${tl('Search characters')}">
-  <div class="ug" id="ug"></div>`;
-}
-function uGrid(){
-  const g=$('ug');if(!g)return;const q=UI.q.trim().toLowerCase();
-  const list=U.filter(u=>(!q||(u.name+' '+u.fac+' '+(ZHN[u.id]?ZHN[u.id].n:'')).toLowerCase().includes(q))&&(UI.own==='all'||(UI.own==='own')===S.owned.includes(u.id))&&(!UI.ft||u.type===UI.ft));
-  g.innerHTML=list.length?list.map(u=>tile(u)).join(''):`<p class="mut">${tl('No characters match.')}</p>`;
-  $('oc').textContent=S.owned.filter(id=>byId[id]).length+'/'+U.length;
-}
-
-/* sheets */
-const segB=(attr,key,opts,cur)=>opts.map(([v,l])=>`<button data-act="seg" data-${attr}="${key}" data-v="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('');
-const inp=(k,l,max)=>`<label class="f">${tl(l)}<input id="s-${k}" type="number" min="0"${max?` max="${max}"`:''} inputmode="numeric" data-k="${k}" value="${S[k]}"></label>`;
-function sheetHTML(k){
-  if(k==='res')return [tl('Jade & pity'),`<div class="stack">
-    ${liveT().length?`<div class="seg">${segB('k','target',liveT().slice(0,3).map(([id,x])=>[id,esc(tName(x))]),tgtId())}</div>`:`<p class="mut sm" style="margin:0">${tl('No live banner to plan for right now.')}</p>`}
+const inp=(k,l,max)=>`<label class="f">${tl(l)}<input type="number" min="0"${max?` max="${max}"`:''} inputmode="numeric" data-k="${k}" value="${S[k]}"></label>`;
+function plannerCard(){
+  const l=planTargets(),t=tgtSel();
+  return `<section class="card"><h3>${tl('Pull planner')}</h3><p class="mut sm">${tl('Type in what you have. Nothing here is linked to your game account.')}</p>
+  <div class="stack" style="margin-top:12px">
+    <label class="f">${tl('Pull for')}<select data-k="target">${l.map(b=>`<option value="${esc(b.id)}"${t===b.id?' selected':''}>${esc(tx(b.name))}</option>`).join('')}<option value="custom"${t==='custom'?' selected':''}>${tl('My own date')}</option></select></label>
+    ${t==='custom'?`<label class="f">${tl('Pull by')}<input type="date" data-k="until" value="${esc(S.until)}"></label>`:''}
     <div class="g2f">${inp('jade','Spiritual Jade')}${inp('tickets','Limited tickets')}${inp('pity','Character pity',79)}${inp('income','Free Jade a day')}</div>
-    <label class="sw">${tl('Monthly card (+100 a day)')}<input type="checkbox" id="s-card" data-k="card"${S.card?' checked':''}></label>
-    <label class="sw">${tl('Also get the stamp')}<input type="checkbox" id="s-stamp" data-k="stamp"${S.stamp?' checked':''}></label>
+    <label class="sw">${tl('Monthly card (+100 a day)')}<input type="checkbox" data-k="card"${S.card?' checked':''}></label>
+    <label class="sw">${tl('Also get the stamp')}<input type="checkbox" data-k="stamp"${S.stamp?' checked':''}></label>
     ${S.stamp?inp('spity','Stamp pity',39):''}
-    <p class="mut sm" style="margin-bottom:0">${tl('160 Jade a pull. SSR guaranteed by 80, no 50/50, pity carries over.')}</p></div>`];
-  if(k==='log'){
-    const opts=UI.recBanner==='stamp'?`<option value="stamp"${UI.recSSR==='stamp'?' selected':''}>${tl('SSR stamp')}</option>`:U.filter(u=>u.rar==='SSR').map(u=>`<option value="${u.id}"${UI.recSSR===u.id?' selected':''}>${esc(uName(u))}</option>`).join('');
-    const ch=S.log.filter(x=>x.b==='char'),pulls=ch.reduce((s,x)=>s+x.n,0),ssr=ch.filter(x=>x.ssr).length;
-    return [tl('Log pulls'),`<div class="stack">
-      <div class="seg">${segB('u','recBanner',[['char',tl('Limited')],['stamp',tl('Stamp')],['std',tl('Standard')]],UI.recBanner)}</div>
-      <div class="seg">${segB('u','recPay',[['jade',tl('Jade')],['tix',tl('Tickets')],['free',tl('Free')]],UI.recPay)}</div>
-      <div class="g2f"><label class="f">${tl('Pulls')}<input id="l-n" type="number" min="1" max="200" inputmode="numeric" data-u="recN" value="${UI.recN}"></label>
-      <label class="f">${tl('SSR result')}<select id="l-ssr" data-u="recSSR"><option value="">${tl('None')}</option>${opts}</select></label></div>
-      ${UI.recSSR?`<label class="f">${tl('Pulls after the SSR in this batch')}<input id="l-after" type="number" min="0" inputmode="numeric" data-u="recAfter" value="${UI.recAfter}"></label>`:''}
-      <button class="btn red wide" data-act="record" id="l-go"></button>
-      <div class="hist"><div class="row"><span class="lbl">${ch.length?tl(ssr===1?'{a} limited pulls, {b} SSR':'{a} limited pulls, {b} SSRs',{a:pulls,b:ssr})+(ssr?tl(' · {n} per SSR (typical {m})',{n:Math.round(pulls/ssr),m:Math.round(EXPECT)}):''):tl('No pulls logged yet')}</span>${S.log.length?`<button class="lnk" data-act="undo">${tl('Undo')}</button>`:''}</div>
-      ${S.log.slice(-5).reverse().map(x=>{const u=byId[x.ssr];return `<div class="hrow"><span class="mut">${fday(new Date(x.t))}</span><span>${x.n} × ${tl(x.b==='char'?'limited':x.b==='stamp'?'stamp':'standard')}${x.ssr?' · <b>'+(x.ssr==='stamp'?tl('SSR stamp'):esc(u?uNick(u)+(uVr(u)?' '+uVr(u):''):x.ssr))+'</b>':''}</span></div>`}).join('')}</div></div>`];
-  }
-  if(k==='stam')return [tl('Set stamina'),`<div class="stack"><label class="f">${tl('Stamina right now')}<input id="st-in" type="number" min="0" inputmode="numeric" value="${stamNow().cur}"></label>
-    <div class="g3b"><button class="btn" data-act="stampre" data-v="0">0</button><button class="btn" data-act="stampre" data-v="half">${Math.round((+S.cap||120)/2)}</button><button class="btn" data-act="stampre" data-v="full">${tl('Full')}</button></div>
-    <button class="btn red wide" data-act="stamset">${tl('Save')}</button></div>`];
+  </div><div id="pres"></div></section>`;
+}
+function uPlan(){
+  const el=$('pres');if(!el)return;const p=plan();
+  if(!p.end||p.ms<=0){el.innerHTML=`<p class="mut" style="margin:14px 0 0">${tl(p.end?'That date has passed.':'Pick a date to plan for.')}</p>`;return}
+  el.innerHTML=`<div class="pbig" style="margin-top:16px"><b>${Math.round(p.prob*100)}%</b><span class="${p.short?'bad':'good'}">${p.short?tl('{n} pulls short',{n:p.short}):tl('Guaranteed, {n} spare',{n:p.spare})}</span></div>
+    <div class="meter" role="img" aria-label="${tl('Pity {a} plus {b} pulls, out of 80 for the guarantee',{a:S.pity,b:p.have})}"><i class="mp" style="width:${(Math.min(79,+S.pity||0)/80*100).toFixed(1)}%"></i><i class="mh" style="width:${(Math.min(p.have,p.needC)/80*100).toFixed(1)}%"></i></div>
+    <div class="mlab"><span>${tl('Pity {n}',{n:S.pity})}</span><span>${tl('+{n} by then',{n:p.have})}${S.stamp?tl(' (stamp too)'):''}</span><span>80</span></div>
+    <p class="mut sm">${tl('Chance to get the character by {d}, {t}.',{d:fday(p.end),t:ftime(p.end)})}${p.short&&isFinite(p.daysTo)?' '+tl('Free Jade gets you there around {d}.',{d:fday(new Date(Date.now()+p.daysTo*864e5))}):''}</p>
+    <p class="mut sm">${tl('160 Jade a pull. The character is guaranteed by pull 80 and pity carries over to the next limited banner. Check the Pulls & pity guide for details.')}</p>`;
+}
+/* level-up calculator: fewest items for the EXP you need, least spill-over */
+function books(need,vals,have){
+  let rem=need;const use=vals.map(()=>0);
+  for(let i=vals.length-1;i>=0;i--){const k=Math.min(have[i]-use[i],Math.floor(rem/vals[i]));use[i]+=k;rem-=k*vals[i]}
+  if(rem>0)for(let i=0;i<vals.length;i++){if(use[i]<have[i]&&vals[i]>=rem){use[i]++;rem-=vals[i];break}}
+  for(let i=0;i<vals.length&&rem>0;i++){while(use[i]<have[i]&&rem>0){use[i]++;rem-=vals[i]}}
+  return {use,short:Math.max(0,rem),waste:Math.max(0,-rem)};
+}
+function expCard(){
+  const e=S.exp,vals=EXPV[e.mode],arr=e.mode==='char'?e.b:e.w;
+  return `<section class="card"><h3>${tl('Level-up calculator')}</h3><div class="stack" style="margin-top:12px">
+    <div class="seg">${[['char',tl('Character EXP')],['wpn',tl('Tamahagane')]].map(([v,l])=>`<button data-act="expm" data-v="${v}" aria-pressed="${e.mode===v}">${l}</button>`).join('')}</div>
+    <label class="f">${tl('EXP needed')}<input type="number" min="0" inputmode="numeric" data-e="need" value="${e.need}"></label>
+    <div class="g2f">${vals.map((v,i)=>`<label class="f">${tl('{v} items owned',{v:n0(v)})}<input type="number" min="0" inputmode="numeric" data-e="b${i}" value="${arr[i]}"></label>`).join('')}</div>
+    <div class="res" id="e-res"></div></div></section>`;
+}
+function uExp(){
+  const el=$('e-res');if(!el)return;const e=S.exp,vals=EXPV[e.mode],arr=(e.mode==='char'?e.b:e.w).map(x=>+x||0),r=books(+e.need||0,vals,arr);
+  el.innerHTML=!(+e.need)?`<span class="mut">${tl('Enter the EXP you need.')}</span>`:`<b>${tl('Use {x}',{x:vals.map((v,i)=>r.use[i]?r.use[i]+' × '+n0(v):'').filter(Boolean).join(', ')||tl('nothing')})}</b><br>`+(r.short?`<span class="bad">${tl('Short by {n} EXP',{n:n0(r.short)})}</span>`:r.waste?`<span class="mut">${tl('{n} EXP spills over, the least possible',{n:n0(r.waste)})}</span>`:`<span class="good">${tl('Exact, nothing wasted')}</span>`);
+}
+/* banner calendar: banners plus what is coming, by start date */
+function calendarCard(){
+  const T=D.today;if(!T)return '';
+  const now=Date.now(),t=x=>x?Date.parse(x):9e15;
+  const rows=[...T.banners.map(b=>({s:b.start,e:b.end,n:b.name,k:tl(KINDB[b.kind]),c:b.conf,id:b.id})),...T.upcoming.map(x=>({s:x.date,e:null,n:x.name,k:tl('Coming up'),c:x.conf}))].sort((a,b)=>t(a.s)-t(b.s));
+  if(!rows.length)return '';
+  return sech(tl('Banner calendar'))+`<section class="card">${rows.map(r=>{const s=r.s?Date.parse(r.s):null,e=r.e?Date.parse(r.e):null,past=!!e&&e<now,live=!!s&&s<=now&&!past;
+    return `<div class="cal${past?' past':''}"><span class="cd8">${s?fday(new Date(s)):tl('TBA')}${e?'<br>– '+fday(new Date(e)):''}</span><span>${esc(tx(r.n))}<br><span class="sm mut">${r.k}</span></span>${live?`<span class="pill hot">${tl('Now')}</span>`:past?`<span class="pill">${tl('Ended')}</span>`:cfl(r.c)}</div>`}).join('')}</section>`;
+}
+function vTools(){return `<div class="grid2">${plannerCard()}${expCard()}</div>${calendarCard()}`}
+
+/* ---------- search everything ---------- */
+function snip(text,q){
+  const i=text.toLowerCase().indexOf(q);if(i<0)return esc(text.slice(0,120));
+  const a=Math.max(0,i-40);return (a?'…':'')+esc(text.slice(a,i))+'<mark>'+esc(text.slice(i,i+q.length))+'</mark>'+esc(text.slice(i+q.length,i+q.length+90))+(i+q.length+90<text.length?'…':'');
+}
+function uSearch(){
+  const el=$('sr');if(!el)return;const q=UI.sq.trim().toLowerCase();
+  if(!q){el.innerHTML=`<p class="mut sm">${tl('Try a name like Aizen, a word like pity, or Chinese like 灵玉.')}</p>`;return}
+  const inc=s=>s.toLowerCase().includes(q),L=o=>o?o.en+' '+o.zh:'';
+  const cs=U.filter(u=>inc(hay(u))).slice(0,12);
+  const gs=[];if(D.guides)for(const g of D.guides.guides){
+    if(inc(L(g.title)+' '+L(g.summary))){gs.push({g,i:-1,t:tx(g.summary)});continue}
+    const i=g.sections.findIndex(s=>inc(L(s.h)+' '+s.body.en.join(' ')+' '+s.body.zh.join(' ')));
+    if(i>=0){const s=g.sections[i],cur=(zh()&&s.body.zh.length?s.body.zh:s.body.en).find(inc)||s.body.en.find(inc)||s.body.zh.find(inc)||(zh()&&s.body.zh[0])||s.body.en[0]||'';gs.push({g,i,t:cur})}}
+  const ts=D.glossary?D.glossary.terms.filter(t=>inc(t.en+' '+t.zh+' '+L(t.note))).slice(0,12):[];
+  const tm=D.chars?D.chars.teams.filter(t=>inc(L(t.name)+' '+L(t.why))):[];
+  const bs=D.today?D.today.banners.filter(b=>inc(L(b.name)+' '+L(b.why))):[];
+  const es=D.today?D.today.events.filter(e=>inc(L(e.name)+' '+L(e.what)+' '+e.shop.map(L).join(' '))):[];
+  const grp=(t,a)=>a.length?`<h4>${t}</h4>${a.join('')}`:'';
+  const out=grp(tl('Characters'),cs.map(u=>`<button class="sri" data-act="unit" data-v="${u.id}">${av(u)}<span><b>${esc(uName(u))}</b><span>${esc(ttxt(u))}</span></span></button>`))
+    +grp(tl('Guides'),gs.map(({g,i,t})=>`<button class="sri" data-act="guide" data-v="${g.id}" data-s="${i}"><span class="gi">${tl('Guide')}</span><span><b>${esc(tx(g.title))}${i>=0&&has(g.sections[i].h)?' · '+esc(tx(g.sections[i].h)):''}</b><span>${snip(String(t||''),q)}</span></span></button>`))
+    +grp(tl('Glossary'),ts.map(t=>`<button class="sri" data-act="term" data-v="${esc(t.en||t.zh)}"><span class="gi">${esc(t.zh.slice(0,2)||'?')}</span><span><b>${esc(t.en)} · ${esc(t.zh)}</b><span>${esc(tx(t.note))}</span></span></button>`))
+    +grp(tl('Banners'),bs.map(b=>`<button class="sri" data-act="banner" data-v="${esc(b.id)}"><span class="gi">${tl(KINDB[b.kind]).slice(0,4)}</span><span><b>${esc(tx(b.name))}</b><span>${esc(tx(b.why))}</span></span></button>`))
+    +grp(tl('Events'),es.map(e=>`<button class="sri" data-act="jump" data-v="today"><span class="gi">${tl('Event').slice(0,5)}</span><span><b>${esc(tx(e.name))}</b><span>${esc(tx(e.what))}</span></span></button>`))
+    +grp(tl('Teams'),tm.map(t=>`<button class="sri" data-act="team" data-v="${t.mode}">${avs(units(t.units),3)}<span><b>${esc(tx(t.name))}</b><span>${esc(tx(t.why))}</span></span></button>`));
+  el.innerHTML=out||`<p class="mut">${tl('Nothing found for “{q}”.',{q:esc(UI.sq.trim())})}</p>`;
+}
+
+/* ---------- sheets ---------- */
+function sheetHTML(k){
+  if(k==='unit')return unitSheet();
+  if(k==='search')return [tl('Search'),`<input class="search" id="sq" type="search" data-u="sq" value="${esc(UI.sq)}" placeholder="${tl('Search guides, characters, terms…')}" aria-label="${tl('Search')}" autocomplete="off" enterkeyhint="search"><div class="sr" id="sr"></div>`];
+  if(k==='banner'){
+    const b=D.today&&D.today.banners.find(x=>x.id===UI.banner);if(!b)return ['',''];
+    const s=b.start?new Date(b.start):null,e=b.end?new Date(b.end):null,m=curMode(),us=units(b.units).sort((a,c)=>(a.tiers[m]||'T9').localeCompare(c.tiers[m]||'T9'));
+    return [tx(b.name),`<div class="stack"><div class="row"><span class="pill">${tl(KINDB[b.kind])}</span>${vdB(b.verdict)}</div>
+      <p class="mut" style="margin:0">${s?fdate(s)+' '+ftime(s):tl('Date not announced')}${e?' – '+fdate(e)+' '+ftime(e):''}</p>
+      ${has(b.why)?`<p style="margin:0">${esc(tx(b.why))}</p>`:''}
+      ${us.length?`<div class="blk"><h4>${tl('On this banner')}</h4><div class="teamrow">${us.map(u=>uchip(u,ttxt(u))).join('')}</div></div>`:''}
+      ${meta(b.conf,b.source?[b.source]:[],'')}</div>`]}
+  if(k==='conf')return [tl('How sure is each fact?'),`<div class="stack"><p class="mut" style="margin:0">${tl('Every tip shows where it comes from. Tap a source to check it yourself.')}</p>
+    ${CONF.map(c=>`<div><span class="cf c-${c}">${tl(CONFL[c])}</span><p class="sm" style="margin:2px 0 0">${tl(CONFD[c])}</p></div>`).join('')}</div>`];
   if(k==='settings')return [tl('Settings'),`<div class="stack">
-    <div class="f">${tl('Language')}<div class="seg">${segB('k','lang',[['en','English'],['zh','中文']],S.lang)}</div></div>
-    <div class="g2f">${inp('cap','Stamina cap')}<label class="f">${tl('Daily reset')}<select id="s-reset" data-k="resetHour">${Array.from({length:24},(_,h)=>`<option value="${h}"${S.resetHour==h?' selected':''}>${pad(h)}:00</option>`).join('')}</select></label></div>
-    <div class="f">${tl('Weekly reset')}<div class="seg wd">${segB('k','wday',[1,2,3,4,5,6,0].map(i=>[i,wdName(new Date(2024,0,i||7))]),S.wday)}</div></div>
-    <div class="f">${tl('Stamina regen')}<div class="seg">${segB('k','regen',[['12',tl('1 per 12 min')],['6',tl('1 per 6 min')]],S.regen)}</div></div>
-    <div class="row" style="min-height:44px"><span class="lbl">${tl('Your data')}</span><button class="lnk" data-act="sheet" data-v="backup">${tl('On this device · Backup')}</button></div>
-    <div class="row" style="min-height:44px"><span class="lbl">${tl('Game data')}</span><span class="sm">${fdate(new Date(DATA_TS+432e5))}</span></div>
-    <div class="g2f"><button class="btn" data-act="sample">${tl('Load sample')}</button><button class="btn danger" data-act="clear">${tl('Clear everything')}</button></div>
-    <p class="mut sm" style="margin-bottom:0">${tl("A Soul Pager (伝令神機) is the phone Soul Reapers carry. Personal fan tool, not affiliated with the game's makers. Character art belongs to its owners.")}</p></div>`];
-  if(k==='backup'){const j=UI.bkData,st=j&&j.state;
-    return [tl('Backup'),`<div class="stack">
-      <p class="mut sm" style="margin:0">${tl('Your data is saved on this device only. Save a backup to keep it safe or to move it to another device.')}</p>
-      <div class="g2f"><button class="btn red" data-act="bksave">${tl('Save backup')}</button><button class="btn" data-act="bkcopy">${tl('Copy code')}</button></div>
-      ${UI.bkShow?`<label class="f">${tl('Backup code')}<textarea id="bk-out" rows="4">${esc(bkText())}</textarea></label>`:''}
-      ${UI.bkMsg?`<p class="sm ${UI.bkErr?'bad':'good'}" style="margin:0" role="status">${esc(UI.bkMsg)}</p>`:''}
-      <div class="hist"><div class="lbl" style="margin-bottom:10px">${tl('Restore')}</div>
-      ${j?`<div class="res">${tl('Backup from {d}',{d:isFinite(+j.at)&&+j.at>0?fdate(new Date(+j.at)):'?'})}<br><span class="mut sm">${tl('{a} characters owned · {b} Jade. Restoring replaces everything on this device.',{a:Array.isArray(st.owned)?st.owned.length:0,b:n0(int(st.jade,0,1e8,0))})}</span></div>
-        <div class="g2f" style="margin-top:10px"><button class="btn" data-act="bkcancel">${tl('Cancel')}</button><button class="btn danger" data-act="bkrestore">${tl('Restore')}</button></div>`
-       :`<div class="stack"><label class="btn wide">${tl('Open backup file')}<input id="bk-f" type="file" accept=".json,application/json,text/plain" hidden></label>
-        <label class="f">${tl('Or paste a backup code')}<textarea id="bk-t" rows="3" data-u="bkT" placeholder="${tl('Paste the code here')}">${esc(UI.bkT)}</textarea></label>
-        <button class="btn wide" data-act="bkread">${tl('Check code')}</button></div>`}</div></div>`]}
-  if(k==='exp'){const e=S.exp,vals=EXPV[e.mode],arr=e.mode==='char'?e.b:(e.w||(e.w=[0,0,0,0]));
-    return [tl('Level-up calculator'),`<div class="stack"><div class="seg">${segB('e','mode',[['char',tl('Character EXP')],['wpn',tl('Tamahagane')]],e.mode)}</div>
-    <label class="f">${tl('EXP needed')}<input id="e-need" type="number" min="0" inputmode="numeric" data-e="need" value="${e.need}"></label>
-    <div class="g2f">${vals.map((v,i)=>`<label class="f">${tl('{v} items owned',{v:n0(v)})}<input id="e-b${i}" type="number" min="0" inputmode="numeric" data-e="b${i}" value="${arr[i]}"></label>`).join('')}</div>
-    <div class="res" id="e-res"></div></div>`]}
+    <div class="f">${tl('Language')}<div class="seg">${segS('lang',[['en','English'],['zh','中文']],S.lang)}</div></div>
+    <label class="f">${tl('Daily reset')}<select data-k="resetHour">${Array.from({length:24},(_,h)=>`<option value="${h}"${S.resetHour==h?' selected':''}>${pad(h)}:00</option>`).join('')}</select></label>
+    <div class="f">${tl('Weekly reset')}<div class="seg wd">${segS('wday',[1,2,3,4,5,6,0].map(i=>[i,wdName(new Date(2024,0,i||7))]),S.wday)}</div></div>
+    <p class="mut sm" style="margin:0">${tl('Reset times use your phone’s clock. Set them to when your game resets.')}</p>
+    <div class="blk"><h4>${tl('Guide content')}</h4><div class="kv">${[['today','Today'],['chars','Characters'],['guides','Guides'],['glossary','Glossary'],['news','News and codes']].map(([k,l])=>`<div><span>${tl(l)}</span>${D[k]&&D[k].updated?tl('Checked {d}',{d:fdate(tdate(D[k].updated))}):D[k]?tl('Loaded'):DERR[k]?tl('Could not load'):tl('Loading…')}</div>`).join('')}</div>
+    <button class="lnk" data-act="sheet" data-v="conf" style="padding:0">${tl('How sure is each fact?')}</button></div>
+    <button class="btn danger wide" data-act="clear">${tl('Clear my data on this phone')}</button>
+    <p class="mut sm" style="margin-bottom:0">${tl("A Soul Pager (伝令神機) is the phone Soul Reapers carry. Personal fan guide, not affiliated with the game's makers. Character art belongs to its owners.")}</p></div>`];
   if(k==='tasks'){const c=UI.ckEdit,cus=!!(S.lists&&S.lists[c]),r=ckReset(c);
     return [tl(c==='d'?'Edit daily list':c==='w'?'Edit weekly list':'Edit monthly list'),`<div class="stack">
       <label class="f">${tl('One item per line, up to 12.')}<textarea id="tk-t" rows="7" maxlength="600">${esc(ckNames(c).join('\n'))}</textarea></label>
       ${c==='d'?'':`<p class="mut sm" style="margin:0">${tl('Guides don’t agree on these mode names. Rename them to match your game.')} ${c==='w'?tl('Resets every {d} at {t}. Change the day in Settings.',{d:wdName(r,true),t:ftime(r)}):tl('Resets on the 1st of each month at {t}.',{t:ftime(r)})}</p>`}
       <div class="g2f"><button class="btn" data-act="tkdef"${cus?'':' disabled'}>${tl('Use default list')}</button><button class="btn red" data-act="tksave">${tl('Save')}</button></div></div>`]}
-  if(k==='unit'){const u=byId[UI.unit];if(!u)return ['',''];const on=S.owned.includes(u.id),has=!!PICS[u.id],rel=u.rel?new Date(u.rel+'T12:00:00'):null,cus=!!(S.tiers&&S.tiers[u.id]);
-    return [uName(u),`<div class="stack"><div class="ud" style="--t:${tc(u.type)}"><span class="art">${pic(u.id)}</span><div>
-      <div class="tags"><span class="pill">${u.rar}</span><span class="pill${u.tier==='T0'?' hot':''}">${u.tier==='new'?tl('Not ranked'):tl('Tier {t}',{t:u.tier})}</span><span class="pill" style="--t:${tc(u.type)}"><i class="dot"></i>${u.type?tl(u.type):tl('Type ?')}</span><span class="pill">${u.role?tl(u.role):tl('Role ?')}</span></div>
-      <div class="mut sm">${esc(tl(u.fac))}${rel?(Date.parse(u.rel+'T23:59:59')>Date.now()?tl(' · arrives {d}',{d:fdate(rel)}):tl(' · released {d}',{d:fdate(rel)})):''}</div></div></div>
-      <div class="tierp"><div class="lbl">${tl('Your tier')}</div><div class="seg" role="group" aria-label="${tl('Your tier')}">${MYT.map(t=>`<button data-act="tier" data-v="${t}" aria-pressed="${u.tier===t}">${t}</button>`).join('')}</div>
-      <div class="tnote mut sm">${cus?`${tl('Set by you · tier list says {t}',{t:u.tier0==='new'?tl('Not ranked'):u.tier0})}<button class="lnk" data-act="tier" data-v="">${tl('Use tier list')}</button>`:u.tier0==='new'?tl('The tier list doesn’t rank this one yet. Pick a tier to use your own.'):tl('From the tier list. Pick another to use your own.')}</div></div>
-      <label class="sw">${tl('I own this')}<input type="checkbox" id="u-own" data-own="${u.id}"${on?' checked':''}></label>
-      <div class="g2f"><label class="btn">${tl('Use my picture')}<input type="file" id="pic-in" accept="image/*" hidden></label><button class="btn" data-act="picreset"${has?'':' disabled'}>${tl('Use default')}</button></div>
-      <p class="mut sm" style="margin:0">${tl('Your own picture stays on this device.')}</p></div>`]}
   return ['',''];
 }
-function uLogBtn(){const b=$('l-go');if(!b)return;const n=Math.max(1,Math.min(200,Math.floor(+UI.recN||1)));b.textContent=tl(n>1?'Log {n} pulls':'Log {n} pull',{n})+(UI.recPay==='jade'?tl(' · {n} Jade',{n:n0(n*COST)}):UI.recPay==='tix'?tl(n>1?' · {n} tickets':' · {n} ticket',{n}):'')}
-function uExp(){
-  const el=$('e-res');if(!el)return;const e=S.exp,vals=EXPV[e.mode],arr=(e.mode==='char'?e.b:e.w||[0,0,0,0]).map(x=>+x||0),r=books(+e.need||0,vals,arr);
-  el.innerHTML=!(+e.need)?`<span class="mut">${tl('Enter the EXP you need.')}</span>`:`<b>${tl('Use {x}',{x:vals.map((v,i)=>r.use[i]?r.use[i]+' × '+n0(v):'').filter(Boolean).join(', ')||tl('nothing')})}</b><br>`+(r.short?`<span class="bad">${tl('Short by {n} EXP',{n:n0(r.short)})}</span>`:r.waste?`<span class="mut">${tl('{n} EXP spills over, the least possible',{n:n0(r.waste)})}</span>`:`<span class="good">${tl('Exact, nothing wasted')}</span>`);
+function openSheet(k){
+  UI.sheet=k;UI.arm=false;if(k==='tasks')UI.ckEdit=UI.ck;if(k!=='unit')UI.ustack=[];
+  fillSheet();$('sh').hidden=false;document.body.style.overflow='hidden';
+  if(k==='search'){const i=$('sq');if(i){i.focus();i.select()}}else $('sp').focus();
 }
-function openSheet(k){UI.sheet=k;UI.arm=false;if(k==='tasks')UI.ckEdit=UI.ck;if(k==='backup'){UI.bkMsg='';UI.bkShow=false;UI.bkData=null}fillSheet();$('sh').hidden=false;document.body.style.overflow='hidden';$('sp').focus()}
-function fillSheet(){if(!UI.sheet)return;const [ti,b]=sheetHTML(UI.sheet);$('sh-t').textContent=ti;$('sh-b').innerHTML=b;uLogBtn();uExp()}
-function closeSheet(){UI.sheet=null;$('sh').hidden=true;document.body.style.overflow=''}
+function fillSheet(){if(!UI.sheet)return;const [ti,b]=sheetHTML(UI.sheet);$('sh-t').textContent=ti;$('sh-b').innerHTML=b;$('sp').scrollTop=0;uSearch()}
+function closeSheet(){UI.sheet=null;UI.ustack=[];$('sh').hidden=true;document.body.style.overflow=''}
 
-function record(){
-  const n=Math.max(1,Math.min(200,Math.floor(+UI.recN||1))),b=UI.recBanner,pay=UI.recPay,ssr=UI.recSSR||null,after=Math.max(0,Math.min(n-1,Math.floor(+UI.recAfter||0)));
-  const prev={jade:S.jade,tickets:S.tickets,pity:S.pity,spity:S.spity,owned:S.owned.slice()};
-  if(pay==='jade')S.jade=Math.max(0,S.jade-n*COST);
-  if(pay==='tix')S.tickets=Math.max(0,S.tickets-n);
-  if(b==='char'){S.pity=ssr?after:Math.min(79,S.pity+n);if(ssr&&!S.owned.includes(ssr))S.owned.push(ssr)}
-  if(b==='stamp')S.spity=ssr?after:Math.min(39,S.spity+n);
-  S.log.push({t:Date.now(),b,n,pay,ssr,prev});if(S.log.length>300)S.log=S.log.slice(-300);
-  UI.recSSR='';UI.recAfter=0;S.sample=false;save();
-}
-function undo(){const x=S.log.pop();if(!x)return;if(x.prev)Object.assign(S,x.prev);save()}
-
-/* routing and events */
-const V={home:[vHome,uStam],roster:[vRoster,uGrid],news:[vNews,()=>{}]};
+/* ---------- screens, events, start-up ---------- */
+const V={today:[vToday,()=>{}],chars:[vChars,uChars],guides:[vGuides,uGloss],tools:[vTools,()=>{uPlan();uExp()}]};
+function uLed(){const l=$('led');if(l)l.classList.toggle('alert',ckLate('d')||ckLate('w'))}
 function uTabs(){
   document.documentElement.lang=zh()?'zh-CN':'en';
   document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=tl(el.dataset.t)});
   document.querySelectorAll('[data-ta]').forEach(el=>el.setAttribute('aria-label',tl(el.dataset.ta)));
-  const d=$('nbd');if(d)d.hidden=!newCodes();
-}
-function renderView(){
-  $('view').innerHTML=V[UI.tab][0]();V[UI.tab][1]();uLed();uTabs();
+  const d=$('tbd');if(d)d.hidden=!newCodes();
   document.querySelectorAll('.tabs button').forEach(b=>{if(b.dataset.tab===UI.tab)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
 }
-function save(){persist();renderView();fillSheet()}
-function go(x){UI.tab=V[x]?x:'home';try{localStorage.setItem(LKEY+'-tab',UI.tab)}catch(e){}if(UI.tab==='news')loadNews();renderView();window.scrollTo(0,0)}
+function renderView(){$('view').innerHTML=V[UI.tab][0]();V[UI.tab][1]();uLed();uTabs()}
+/* new content arrived: redraw, unless the player is typing in a search box */
+function refresh(){
+  const a=document.activeElement,typing=a&&(a.tagName==='INPUT'||a.tagName==='TEXTAREA'||a.tagName==='SELECT');
+  if(!(typing&&$('view').contains(a)))renderView();else uTabs();
+  if(UI.sheet&&!(typing&&$('sh').contains(a)))fillSheet();else uSearch();
+}
+function save(){persist();renderView();if(UI.sheet&&UI.sheet!=='search')fillSheet()}
+function go(x,keep){
+  UI.tab=V[x]?x:'today';try{localStorage.setItem(LKEY+'-tab',UI.tab)}catch(e){}
+  if(!keep){UI.guide=null;UI.gloss=false}
+  renderView();window.scrollTo(0,0);
+}
+async function copyText(s){
+  try{await navigator.clipboard.writeText(s);return true}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=s;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,s.length);const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+}
+async function copyCode(c){
+  const ok=await copyText(c);UI.copied=ok?c:'';UI.copyFail=ok?'':c;if(UI.tab==='today')renderView();
+  setTimeout(()=>{if(UI.copied===c||UI.copyFail===c){UI.copied='';UI.copyFail='';if(UI.tab==='today')renderView()}},2000);
+}
 function act(a,v,b){
   if(a==='sheet')openSheet(v);
   else if(a==='close')closeSheet();
-  else if(a==='spend')setStam(stamNow().cur-(+v));
-  else if(a==='stampre'){setStam(v==='full'?(+S.cap||120):v==='half'?Math.round((+S.cap||120)/2):+v);closeSheet()}
-  else if(a==='stamset'){const x=$('st-in');if(x&&x.value!=='')setStam(+x.value);closeSheet()}
+  else if(a==='unit'){if(UI.sheet==='unit'&&UI.unit&&UI.unit!==v)UI.ustack.push(UI.unit);UI.unit=v;if(UI.sheet==='unit')fillSheet();else openSheet('unit')}
+  else if(a==='uback'){UI.unit=UI.ustack.pop()||UI.unit;fillSheet()}
+  else if(a==='banner'){UI.banner=v;openSheet('banner')}
   else if(a==='chk'){const [k,n]=String(v).split(':'),i=+n;if(!Object.hasOwn(CKL,k)||!(Number.isInteger(i)&&i>=0&&i<ckNames(k).length))return;const arr=ckDone(k),x=arr.indexOf(i);if(x<0)arr.push(i);else arr.splice(x,1);save()}
   else if(a==='ck'){UI.ck=Object.hasOwn(CKL,v)?v:'d';try{localStorage.setItem(LKEY+'-ck',UI.ck)}catch(e){}renderView()}
   else if(a==='tksave'){const t=$('tk-t');if(!t)return;const r=[...new Set(t.value.split('\n').map(x=>x.replace(/\s+/g,' ').trim().slice(0,40)).filter(Boolean))].slice(0,12);ckSetList(UI.ckEdit,r);closeSheet();save()}
   else if(a==='tkdef'){ckSetList(UI.ckEdit,null);closeSheet();save()}
-  else if(a==='clean'){const keep={cap:S.cap,regen:S.regen,resetHour:S.resetHour,wday:S.wday,upd:S.upd,lang:S.lang,used:S.used,tiers:S.tiers,lists:S.lists};S=Object.assign(fresh(),keep,{sample:false,jade:0,tickets:0,pity:0,owned:[],stam:{v:0,t:Date.now()}});save();openSheet('res')}
-  else if(a==='sample'){S=Object.assign(fresh(),{upd:S.upd,lang:S.lang,used:S.used,tiers:S.tiers,lists:S.lists});checkDay();save();closeSheet()}
-  else if(a==='clear'){
-    if(!UI.arm){UI.arm=true;b.textContent=tl('Tap again to clear');setTimeout(()=>{UI.arm=false;if(b.isConnected)b.textContent=tl('Clear everything')},4000);return}
-    S=Object.assign(fresh(),{sample:false,jade:0,tickets:0,pity:0,income:0,card:false,owned:[],stam:{v:0,t:Date.now()},upd:S.upd,lang:S.lang});PICS=Object.create(null);savePics();applyData();UI.arm=false;save();closeSheet()}
   else if(a==='seg'){
     const d=b.dataset;
-    if(d.k){S[d.k]=NUMK.has(d.k)?+v:v;if(d.k==='wday')S.wkey=weekKey();if(d.k!=='lang')S.sample=false;persist()}
-    else if(d.u){UI[d.u]=v;if(d.u==='recBanner')UI.recSSR=''}
-    else if(d.e){S.exp.mode=v;persist()}
-    renderView();fillSheet()}
-  else if(a==='record')record();
-  else if(a==='undo')undo();
-  else if(a==='own'){const i=S.owned.indexOf(v);if(i<0)S.owned.push(v);else S.owned.splice(i,1);S.sample=false;save()}
-  else if(a==='unit'){UI.unit=v;openSheet('unit')}
-  else if(a==='picreset'){if(UI.unit)removePic(UI.unit)}
-  else if(a==='tier'){if(UI.unit)setTier(UI.unit,v)}
-  else if(a==='fown'){UI.own=v;renderView()}
-  else if(a==='ftype'){UI.ft=UI.ft===v?'':v;renderView()}
+    if(d.k){S[d.k]=NUMK.has(d.k)?+v:v;if(d.k==='wday')S.wkey=weekKey();persist()}
+    else if(d.u)UI[d.u]=v;
+    renderView();if(UI.sheet)fillSheet()}
+  else if(a==='ft'){UI.ft=UI.ft===v?'':v;renderView()}
+  else if(a==='fr'){UI.fr=UI.fr===v?'':v;renderView()}
+  else if(a==='tm'){UI.tm=v;renderView()}
+  else if(a==='expm'){S.exp.mode=v==='wpn'?'wpn':'char';persist();renderView()}
+  else if(a==='guide'){const s=b&&b.dataset.s!=null?+b.dataset.s:-1;closeSheet();UI.gy=window.scrollY;UI.guide=v;UI.gloss=false;go('guides',true);const el=s>=0&&$('gs'+s);if(el)el.scrollIntoView()}
+  else if(a==='gloss'){UI.gy=window.scrollY;UI.gloss=true;UI.guide=null;renderView();window.scrollTo(0,0)}
+  else if(a==='gback'){UI.guide=null;UI.gloss=false;renderView();window.scrollTo(0,UI.gy||0)}
+  else if(a==='gk'){UI.gk=v||'';renderView()}
+  else if(a==='term'){closeSheet();UI.gloss=true;UI.guide=null;UI.gk='';UI.gq=v||'';go('guides',true)}
+  else if(a==='team'){closeSheet();UI.cv='teams';UI.tm=MODES.includes(v)?v:'all';go('chars')}
+  else if(a==='jump'){closeSheet();if(UI.tab!=='today')go('today');if(v==='codes'){const el=$('codes');if(el)el.scrollIntoView({behavior:'smooth'})}}
+  else if(a==='allnews'){UI.allNews=!UI.allNews;renderView()}
   else if(a==='ccopy')copyCode(v);
-  else if(a==='bksave')bkSave();
-  else if(a==='bkcopy')bkCopy();
-  else if(a==='bkread')bkLoad(UI.bkT);
-  else if(a==='bkcancel'){UI.bkData=null;UI.arm=false;fillSheet()}
-  else if(a==='bkrestore'){
-    if(!UI.arm){UI.arm=true;b.textContent=tl('Tap again to replace');setTimeout(()=>{UI.arm=false;if(b.isConnected)b.textContent=tl('Restore')},4000);return}
-    bkRestore()}
+  else if(a==='clear'){
+    if(!UI.arm){UI.arm=true;b.textContent=tl('Tap again to clear');setTimeout(()=>{UI.arm=false;if(b.isConnected)b.textContent=tl('Clear my data on this phone')},4000);return}
+    S=Object.assign(fresh(),{lang:S.lang});checkDay();UI.arm=false;save();closeSheet()}
 }
 document.addEventListener('click',e=>{
   const tb=e.target.closest('[data-tab]');if(tb){go(tb.dataset.tab);return}
@@ -1064,30 +972,28 @@ document.addEventListener('click',e=>{
 document.addEventListener('input',e=>{
   const el=e.target,d=el.dataset||{};
   if(d.used){const i=S.used.indexOf(d.used);if(el.checked&&i<0)S.used.push(d.used);if(!el.checked&&i>=0)S.used.splice(i,1);persist();renderView();return}
-  if(d.own){const i=S.owned.indexOf(d.own);if(el.checked&&i<0)S.owned.push(d.own);if(!el.checked&&i>=0)S.owned.splice(i,1);S.sample=false;persist();renderView();return}
   if(d.k){
     const k=d.k;
     if(el.type==='checkbox')S[k]=el.checked;
-    else if(NUMK.has(k)){let x=Math.max(0,Math.floor(+el.value||0));if(k==='pity')x=Math.min(79,x);if(k==='spity')x=Math.min(39,x);if(k==='cap')x=Math.max(1,x);S[k]=x}
-    else S[k]=el.value;
-    if(k==='resetHour')checkDay();
-    S.sample=false;persist();renderView();if(k==='stamp')fillSheet();return;
+    else if(NUMK.has(k)){let x=Math.max(0,Math.floor(+el.value||0));if(k==='pity')x=Math.min(79,x);if(k==='spity')x=Math.min(39,x);S[k]=x}
+    else if(k==='until')S.until=DATE.test(el.value)?el.value:'';
+    else if(k==='target')S.target=/^[a-z0-9-]{1,40}$/i.test(el.value)?el.value:'';
+    if(k==='resetHour'){checkDay();persist();renderView();fillSheet();return}
+    persist();
+    if(k==='target'||k==='stamp')renderView();else uPlan();
+    return;
   }
-  if(d.u){UI[d.u]=el.type==='number'?Math.max(0,Math.floor(+el.value||0)):el.value;if(d.u==='q'){uGrid();return}if(d.u==='recSSR'){fillSheet();return}uLogBtn();return}
-  if(d.e){const e2=S.exp;if(d.e==='need')e2.need=Math.max(0,Math.floor(+el.value||0));else{const arr=e2.mode==='char'?e2.b:(e2.w||(e2.w=[0,0,0,0]));arr[+d.e.slice(1)]=Math.max(0,Math.floor(+el.value||0))}persist();uExp()}
-});
-document.addEventListener('change',e=>{
-  const f=e.target.files&&e.target.files[0];if(!f)return;
-  if(e.target.id==='pic-in'&&UI.unit){setPic(UI.unit,f);e.target.value=''}
-  if(e.target.id==='bk-f'){f.text().then(bkLoad,()=>bkSay(tl('Could not read that file.'),true));e.target.value=''}
+  if(d.u){UI[d.u]=String(el.value).slice(0,60);if(d.u==='q')uChars();else if(d.u==='gq')uGloss();else if(d.u==='sq')uSearch();return}
+  if(d.e){const e2=S.exp,x=Math.max(0,Math.floor(+el.value||0));if(d.e==='need')e2.need=x;else(e2.mode==='char'?e2.b:e2.w)[+d.e.slice(1)]=x;persist();uExp()}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.sheet)closeSheet()});
-/* a reset that happens while the app is open (or in the background) clears the ticks and redraws Home */
-function tick(){const ch=checkDay();if(ch)persist();if(UI.tab==='home'){if(ch)renderView();else uStam()}else uLed()}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();loadNews()}});
-applyData();renderView();
+/* a reset while the app is open (or in the background) clears the ticks and redraws */
+function tick(){const ch=checkDay();if(ch)persist();if(ch&&UI.tab==='today')renderView();else uLed()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();loadAll()}});
+if(checkDay())persist();
+renderView();
 setInterval(tick,30000);
-loadNews(true);
+loadAll(true);
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});
 }

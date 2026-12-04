@@ -1,7 +1,7 @@
 {
   "name": "Soul Pager",
   "short_name": "Soul Pager",
-  "description": "Personal companion for BLEACH: Soul Resonance.",
+  "description": "Pocket guide for BLEACH: Soul Resonance.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

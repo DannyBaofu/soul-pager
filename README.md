@@ -1,21 +1,39 @@
 # Soul Pager
 
-A personal companion web app for the mobile game BLEACH: Soul Resonance: stamina timer, pull planner, roster and teams, redeem codes and news, in English and Simplified Chinese.
+A pocket guide for the mobile game BLEACH: Soul Resonance, in English and Simplified Chinese:
 
-Personal fan tool, not affiliated with the game's makers. Character art belongs to its owners.
+- **Today:** banners with a pull / only-if / skip verdict, events, what is coming (including Chinese-server previews), redeem codes, news, and a daily, weekly and monthly checklist.
+- **Characters:** tier list, character builds (stamps, partners, cheaper options, tips) and recommended teams.
+- **Guides:** beginner roadmap, Jade and shop spending, pulls and pity, stamps, materials, game modes, combat, and an English ↔ Chinese glossary.
+- **Tools:** pull planner (numbers typed in by hand), level-up calculator and banner calendar. Search covers everything.
+
+Every fact carries a label for how sure it is (official, guides agree, one source, CN server, rumor) and links to its sources.
+
+Personal fan guide, not affiliated with the game's makers. Character art belongs to its owners.
 
 ## Install on iPhone
 
-Open the site in Safari, tap Share, then Add to Home Screen. It opens full screen and works offline. Your data stays on the phone: use Settings → Backup to keep a copy or move it to another device.
+Open the site in Safari, tap Share, then Add to Home Screen. It opens full screen and works offline. Checklist ticks, used codes and planner numbers stay on the phone.
 
 ## Updating (notes for Claude)
 
-Everything is plain files; there is no build step on the server.
+Everything is plain files; there is no build step on the server. The page re-checks every file in the app when it opens, so most updates are a JSON edit.
 
-- **News and redeem codes:** edit `news.json` (shape: `updated`, `howto`, `codes[]`, `items[]`, every text as `{"en": "...", "zh": "..."}`). The app fetches it on every open, so nothing else needs to change.
-- **Characters:** the `R` list in `index.html`. Each row is `[id, "Name · Version", rarity, role, type, faction, tier, confidence, release date]`. Add a Chinese name to `ZHN` and a picture as `pics/<id>.<ext>`, then add it to `ART`.
-- **Tiers:** the tier in `R` is the tier-list default. Players can pick their own tier per character (saved on the phone as `tiers`), and that pick wins over `R`, so updating `R` only changes characters they haven't set themselves.
-- **Checklists:** the starting daily, weekly and monthly lists are `TASKS`, `WTASKS` and `MTASKS` in `index.html` (English text, with Chinese in `ZH`). Players can edit each list (saved as `lists`), and an edited list wins, so changing these only affects players who kept the defaults. Weekly resets on the day set in Settings (`wday`, Monday by default); monthly resets on the 1st.
-- **Banners:** the `B0` list in `index.html` (`n`/`nz` names, `k` kind, `s`/`e` UTC start and end, `u` character ids).
-- When `R` or `B0` changes, set `DATA_AT` to the date of the update.
-- When pictures or icons change, bump `V` in `sw.js` so phones fetch the new files.
+| File | What it holds |
+|---|---|
+| `news.json` | Redeem codes and news: `updated`, `howto`, `codes[]` (`code`, `rewards`, `expires`, `status`), `items[]` (`date`, `tag`, `title`, `body`, `url`). |
+| `data/today.json` | `banners[]` (`id`, `name`, `kind` limited/stamp/rerun/standard, `start`, `end`, `units`, `verdict` pull/maybe/skip, `why`, `conf`, `source`), `events[]` (`name`, `start`, `end`, `what`, `shop[]` in buy order, `tips`), `boss` (or null) and `upcoming[]` (`date`, `name`, `units`, `note`). |
+| `data/chars.json` | `chars[]`: `id`, `name`, `short`, `vr` (version), `fac`, `rar`, `role`, `type`, `rel`, `tiers` (`story`, `boss`, `ua`: T0–T4 or null), `summary`, `pull` (`verdict` must/good/optional/skip, `why`), `dupes`, `stamps` (`signature`, `sets`, `stats`), `skills`, `partners`, `subs`, `tips[]`; plus `teams[]` (`id`, `name`, `type`, `mode`, `units`, `subs`, `why`). |
+| `data/guides.json` | `guides[]`: `id`, `tag` (start/spend/pulls/stamps/materials/modes/combat), `title`, `summary`, `sections[]` (`h`, `body.en[]`, `body.zh[]`; a line starting with `- ` is a bullet). |
+| `data/glossary.json` | `terms[]`: `en`, `zh`, `kind` (currency/item/mode/system/stat/status), `note`. |
+
+Rules for content:
+
+- Every text is `{"en": "...", "zh": "..."}`. Write in your own words, short, for a phone. Use Chinese-server names for game terms (see the glossary).
+- Every entry has `conf` (`official`, `guide`, `community`, `cn-server`, `rumor`), `sources` or `source` (https links) and, where it fits, `checked` (YYYY-MM-DD). Leave unknown things out instead of guessing.
+- Character ids are the `id`s in `data/chars.json`. A new character needs an entry there and a picture `pics/<id>.<ext>`; add the picture to the `ART` list near the top of the script in `index.html`, and bump `V` in `sw.js`.
+- A mode tab (Story, Boss, Unknown Adventure) only appears once its tiers differ from another mode's, so fill `tiers.boss` or `tiers.ua` only from a source that ranks that mode.
+- Set `updated` in each file you change. When pictures or icons change, bump `V` in `sw.js` so phones fetch the new files.
+- The page checks every file as it loads: a field that is missing or wrong is skipped, never shown broken.
+
+The interface text lives in `index.html` (English is the key; the Chinese is in `ZH`). Checklist starting lists are `TASKS`, `WTASKS` and `MTASKS`; players can rename them, and their own list wins.
