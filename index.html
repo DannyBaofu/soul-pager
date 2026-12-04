@@ -191,6 +191,10 @@ html{-webkit-text-size-adjust:100%}
 .tabs button{position:relative}
 .bd{position:absolute;top:11px;left:calc(50% + 8px);width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red)}
 .bd[hidden]{display:none}
+.tierb.cus{box-shadow:0 0 0 2px #fff}
+.tierp{display:grid;gap:8px}
+.tnote{display:flex;align-items:center;flex-wrap:wrap;gap:0 6px;min-height:36px}
+.tnote .lnk{min-height:36px;padding:0 4px;font-size:inherit}
 .nbar{display:flex;align-items:center;gap:10px;width:100%;background:var(--p1);border:1px solid var(--line);border-radius:14px;padding:0 10px 0 14px;min-height:48px;margin-bottom:12px;font-weight:600;text-align:left}
 .nbar::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red);flex:none}
 .nbar span{flex:1}
@@ -297,9 +301,10 @@ const SAMPLE_OWNED=['ichigo-bk','ichigo-in','ichigo-sk','ichigo-ih','toshiro','a
 /* when the built-in game data (R, B0) was last brought up to date: change both when you update them */
 const DATA_AT='2026-12-04',DATA_TS=Date.parse(DATA_AT+'T00:00:00Z');
 const LANG0=/^zh/i.test(navigator.language||'')?'zh':'en';
-const fresh=()=>({v:1,sample:true,lang:LANG0,jade:5120,tickets:6,pity:23,spity:0,income:90,card:true,target:'fh',stamp:false,stam:{v:46,t:Date.now()},cap:120,regen:12,resetHour:5,owned:SAMPLE_OWNED.slice(),done:[],doneDay:'',log:[],pics:[],used:[],exp:{mode:'char',need:25000,b:[10,6,3,1],w:[8,4,2,1]},upd:freshUpd()});
+const fresh=()=>({v:1,sample:true,lang:LANG0,jade:5120,tickets:6,pity:23,spity:0,income:90,card:true,target:'fh',stamp:false,stam:{v:46,t:Date.now()},cap:120,regen:12,resetHour:5,owned:SAMPLE_OWNED.slice(),done:[],doneDay:'',log:[],pics:[],used:[],tiers:{},exp:{mode:'char',need:25000,b:[10,6,3,1],w:[8,4,2,1]},upd:freshUpd()});
 const NUMK=new Set(Object.keys(fresh()).filter(k=>typeof fresh()[k]==='number'));
 const IDRE=/^[a-z0-9-]{1,40}$/,CODERE=/^[A-Za-z0-9_-]{1,40}$/;
+const MYT=['T0','T1','T2','T3','T4'];  /* tiers you can pick yourself; 'new' (not ranked) only comes from the built-in list */
 const int=(v,lo,hi,d)=>{const n=Math.floor(+v);return isFinite(n)?Math.max(lo,Math.min(hi,n)):d};
 /* saved data and backups pass through here, so a bad or old file can never break the page */
 function cleanState(j){
@@ -315,6 +320,7 @@ function cleanState(j){
   if(Array.isArray(j.owned))o.owned=ids(j.owned);
   o.pics=ids(j.pics);
   o.used=Array.isArray(j.used)?[...new Set(j.used.filter(x=>typeof x==='string'&&CODERE.test(x)))].slice(-200):[];
+  if(j.tiers&&typeof j.tiers==='object'&&!Array.isArray(j.tiers))for(const [id,t] of Object.entries(j.tiers).slice(0,300))if(IDRE.test(id)&&MYT.includes(t))o.tiers[id]=t;
   if(j.stam&&isFinite(+j.stam.v)&&isFinite(+j.stam.t))o.stam={v:int(j.stam.v,0,9999,0),t:+j.stam.t};
   if(j.exp&&typeof j.exp==='object'){const e=j.exp,a4=a=>[0,1,2,3].map(i=>Array.isArray(a)?int(a[i],0,1e6,0):0);o.exp={mode:e.mode==='wpn'?'wpn':'char',need:int(e.need,0,1e9,0),b:a4(e.b),w:a4(e.w)}}
   if(Array.isArray(j.log))o.log=j.log.filter(x=>x&&typeof x==='object').slice(-300).map(x=>{const p=x.prev&&typeof x.prev==='object'?x.prev:null;
@@ -358,7 +364,7 @@ const ZH=Object.assign(Object.create(null),{
 "A Soul Pager (伝令神機) is the phone Soul Reapers carry. Personal fan tool, not affiliated with the game's makers. Character art belongs to its owners.":'伝令神機是死神随身带的手机。这是个人粉丝工具，与游戏官方无关。角色图片版权归原作者所有。',
 'Level-up calculator':'升级计算器','Character EXP':'角色经验','Tamahagane':'玉钢','EXP needed':'所需经验','{v} items owned':'{v} 经验道具数量','Enter the EXP you need.':'输入所需经验。','Use {x}':'使用 {x}','nothing':'无',
 'Short by {n} EXP':'还差 {n} 经验','{n} EXP spills over, the least possible':'溢出 {n} 经验，已经是最少','Exact, nothing wasted':'刚好，没有浪费',
-'Not ranked':'未评级','Tier {t}':'{t} 级','Type ?':'属性 ?','Role ?':'定位 ?',' · arrives {d}':' · {d} 上线',' · released {d}':' · {d} 推出','I own this':'我已拥有','Use my picture':'用我的图片','Use default':'恢复默认','Your own picture stays on this device.':'你的图片只保存在本机。',
+'Not ranked':'未评级','Tier {t}':'{t} 级','Your tier':'你的评级','From the tier list. Pick another to use your own.':'来自强度榜。点选其他等级即可改成你自己的评级。','The tier list doesn’t rank this one yet. Pick a tier to use your own.':'强度榜暂未评级。点选等级即可设定你自己的评级。','Set by you · tier list says {t}':'你的设定 · 强度榜为 {t}','Use tier list':'恢复榜单评级','Type ?':'属性 ?','Role ?':'定位 ?',' · arrives {d}':' · {d} 上线',' · released {d}':' · {d} 推出','I own this':'我已拥有','Use my picture':'用我的图片','Use default':'恢复默认','Your own picture stays on this device.':'你的图片只保存在本机。',
 'Backup':'备份','Your data is saved on this device only. Save a backup to keep it safe or to move it to another device.':'你的数据只保存在本机。备份一下，可以防丢失，也能搬到别的设备。',
 'Save backup':'保存备份','Copy code':'复制代码','Backup code':'备份代码','Restore':'恢复','Open backup file':'打开备份文件','Or paste a backup code':'或粘贴备份代码','Paste the code here':'在这里粘贴代码','Check code':'检查代码',
 'Backup from {d}':'{d} 的备份','{a} characters owned · {b} Jade. Restoring replaces everything on this device.':'拥有 {a} 个角色 · {b} 灵玉。恢复会覆盖本机的全部数据。','Cancel':'取消','Tap again to replace':'再按一次覆盖',
@@ -692,11 +698,19 @@ function applyData(){
  const names=new Set(U.map(u=>u.name.toLowerCase()));
  for(const x of Array.isArray(d.units)?d.units:[]){const u=cleanUnit(x);if(!u||byId[u.id]||names.has(u.name.toLowerCase()))continue;U.push(u);byId[u.id]=u;names.add(u.name.toLowerCase());const l=cleanLook(x.look);if(l)LOOK[u.id]=l}
  if((+d.at||0)>DATA_TS&&d.tiers&&typeof d.tiers==='object')for(const [id,tr] of Object.entries(d.tiers))if(byId[id]&&TIERS.includes(tr))byId[id].tier=tr;
+ for(const u of U)u.tier0=u.tier;  /* the tier list's tier; your own pick (S.tiers) goes on top */
+ for(const [id,t] of Object.entries(S.tiers||{}))if(byId[id]&&MYT.includes(t))byId[id].tier=t;
  const m=new Map();for(const b of B0){const c=cleanBanner(b);if(c)m.set(c.id,c)}
  const same=(a,b)=>a.n.toLowerCase()===b.n.toLowerCase()&&Math.abs(Date.parse(a.s)-Date.parse(b.s))<2*864e5;
  for(const b of Array.isArray(d.banners)?d.banners:[]){const c=cleanBanner(b);if(c&&![...m.values()].some(x=>same(x,c)))m.set(c.id,c)}
  BANNERS.push(...m.values());
  for(const b of BANNERS)if(b.e&&b.u.length&&!/stamp/i.test(b.k))TARGETS[b.id]={n:b.tn||b.n,nz:b.tnz||b.nz,e:b.e};
+}
+/* your own tier for a character; picking the tier list's tier (or '') goes back to the list */
+function setTier(id,t){
+ const u=byId[id];if(!u)return;if(!S.tiers||typeof S.tiers!=='object')S.tiers={};
+ if(MYT.includes(t)&&t!==u.tier0){S.tiers[id]=t;u.tier=t}else{delete S.tiers[id];u.tier=u.tier0}
+ save();
 }
 const wh=x=>x&&x.k==='from'?tl('from {d}',{d:fday(new Date(x.d))}):tl(x&&x.k==='rerun'?'rerun':'limited banner');
 
@@ -821,7 +835,7 @@ function uStam(){
 /* Roster */
 function tile(u,still){
   const on=S.owned.includes(u.id);
-  return `<div class="u${on?' on':''}" style="--t:${tc(u.type)}"><button class="ub" data-act="unit" data-v="${u.id}" aria-label="${esc(uName(u))}, ${u.rar}, ${tl(u.type)} ${tl(u.role)}${on?', '+tl('owned'):''}"><span class="art">${pic(u.id)}</span><span class="cap"><b>${esc(uNick(u))}</b><span>${esc(uVr(u)||u.rar)}</span></span></button><span class="tierb${u.tier==='T0'?' t0':''}">${u.tier==='new'?tl('New'):u.tier}</span>${still?'':`<button class="ownb" data-act="own" data-v="${u.id}" aria-pressed="${on}" aria-label="${tl('Own {n}',{n:esc(uName(u))})}"><i>${IC.check}</i></button>`}</div>`;
+  return `<div class="u${on?' on':''}" style="--t:${tc(u.type)}"><button class="ub" data-act="unit" data-v="${u.id}" aria-label="${esc(uName(u))}, ${u.rar}, ${tl(u.type)} ${tl(u.role)}${on?', '+tl('owned'):''}"><span class="art">${pic(u.id)}</span><span class="cap"><b>${esc(uNick(u))}</b><span>${esc(uVr(u)||u.rar)}</span></span></button><span class="tierb${u.tier==='T0'?' t0':''}${S.tiers&&S.tiers[u.id]?' cus':''}">${u.tier==='new'?tl('New'):u.tier}</span>${still?'':`<button class="ownb" data-act="own" data-v="${u.id}" aria-pressed="${on}" aria-label="${tl('Own {n}',{n:esc(uName(u))})}"><i>${IC.check}</i></button>`}</div>`;
 }
 function vRoster(){
   const tm=teams(new Set(S.owned)),best=tm[0],vals=values().slice(0,3);
@@ -901,10 +915,12 @@ function sheetHTML(k){
     <label class="f">${tl('EXP needed')}<input id="e-need" type="number" min="0" inputmode="numeric" data-e="need" value="${e.need}"></label>
     <div class="g2f">${vals.map((v,i)=>`<label class="f">${tl('{v} items owned',{v:n0(v)})}<input id="e-b${i}" type="number" min="0" inputmode="numeric" data-e="b${i}" value="${arr[i]}"></label>`).join('')}</div>
     <div class="res" id="e-res"></div></div>`]}
-  if(k==='unit'){const u=byId[UI.unit];if(!u)return ['',''];const on=S.owned.includes(u.id),has=!!PICS[u.id],rel=u.rel?new Date(u.rel+'T12:00:00'):null;
+  if(k==='unit'){const u=byId[UI.unit];if(!u)return ['',''];const on=S.owned.includes(u.id),has=!!PICS[u.id],rel=u.rel?new Date(u.rel+'T12:00:00'):null,cus=!!(S.tiers&&S.tiers[u.id]);
     return [uName(u),`<div class="stack"><div class="ud" style="--t:${tc(u.type)}"><span class="art">${pic(u.id)}</span><div>
       <div class="tags"><span class="pill">${u.rar}</span><span class="pill${u.tier==='T0'?' hot':''}">${u.tier==='new'?tl('Not ranked'):tl('Tier {t}',{t:u.tier})}</span><span class="pill" style="--t:${tc(u.type)}"><i class="dot"></i>${u.type?tl(u.type):tl('Type ?')}</span><span class="pill">${u.role?tl(u.role):tl('Role ?')}</span></div>
       <div class="mut sm">${esc(tl(u.fac))}${rel?(Date.parse(u.rel+'T23:59:59')>Date.now()?tl(' · arrives {d}',{d:fdate(rel)}):tl(' · released {d}',{d:fdate(rel)})):''}</div></div></div>
+      <div class="tierp"><div class="lbl">${tl('Your tier')}</div><div class="seg" role="group" aria-label="${tl('Your tier')}">${MYT.map(t=>`<button data-act="tier" data-v="${t}" aria-pressed="${u.tier===t}">${t}</button>`).join('')}</div>
+      <div class="tnote mut sm">${cus?`${tl('Set by you · tier list says {t}',{t:u.tier0==='new'?tl('Not ranked'):u.tier0})}<button class="lnk" data-act="tier" data-v="">${tl('Use tier list')}</button>`:u.tier0==='new'?tl('The tier list doesn’t rank this one yet. Pick a tier to use your own.'):tl('From the tier list. Pick another to use your own.')}</div></div>
       <label class="sw">${tl('I own this')}<input type="checkbox" id="u-own" data-own="${u.id}"${on?' checked':''}></label>
       <div class="g2f"><label class="btn">${tl('Use my picture')}<input type="file" id="pic-in" accept="image/*" hidden></label><button class="btn" data-act="picreset"${has?'':' disabled'}>${tl('Use default')}</button></div>
       <p class="mut sm" style="margin:0">${tl('Your own picture stays on this device.')}</p></div>`]}
@@ -952,11 +968,11 @@ function act(a,v,b){
   else if(a==='stampre'){setStam(v==='full'?(+S.cap||120):v==='half'?Math.round((+S.cap||120)/2):+v);closeSheet()}
   else if(a==='stamset'){const x=$('st-in');if(x&&x.value!=='')setStam(+x.value);closeSheet()}
   else if(a==='chk'){const i=+v,k=S.done.indexOf(i);if(k<0)S.done.push(i);else S.done.splice(k,1);save()}
-  else if(a==='clean'){const keep={cap:S.cap,regen:S.regen,resetHour:S.resetHour,upd:S.upd,lang:S.lang,used:S.used};S=Object.assign(fresh(),keep,{sample:false,jade:0,tickets:0,pity:0,owned:[],stam:{v:0,t:Date.now()}});save();openSheet('res')}
-  else if(a==='sample'){S=Object.assign(fresh(),{upd:S.upd,lang:S.lang,used:S.used});save();closeSheet()}
+  else if(a==='clean'){const keep={cap:S.cap,regen:S.regen,resetHour:S.resetHour,upd:S.upd,lang:S.lang,used:S.used,tiers:S.tiers};S=Object.assign(fresh(),keep,{sample:false,jade:0,tickets:0,pity:0,owned:[],stam:{v:0,t:Date.now()}});save();openSheet('res')}
+  else if(a==='sample'){S=Object.assign(fresh(),{upd:S.upd,lang:S.lang,used:S.used,tiers:S.tiers});save();closeSheet()}
   else if(a==='clear'){
     if(!UI.arm){UI.arm=true;b.textContent=tl('Tap again to clear');setTimeout(()=>{UI.arm=false;if(b.isConnected)b.textContent=tl('Clear everything')},4000);return}
-    S=Object.assign(fresh(),{sample:false,jade:0,tickets:0,pity:0,income:0,card:false,owned:[],stam:{v:0,t:Date.now()},upd:S.upd,lang:S.lang});PICS=Object.create(null);savePics();UI.arm=false;save();closeSheet()}
+    S=Object.assign(fresh(),{sample:false,jade:0,tickets:0,pity:0,income:0,card:false,owned:[],stam:{v:0,t:Date.now()},upd:S.upd,lang:S.lang});PICS=Object.create(null);savePics();applyData();UI.arm=false;save();closeSheet()}
   else if(a==='seg'){
     const d=b.dataset;
     if(d.k){S[d.k]=NUMK.has(d.k)?+v:v;if(d.k!=='lang')S.sample=false;persist()}
@@ -968,6 +984,7 @@ function act(a,v,b){
   else if(a==='own'){const i=S.owned.indexOf(v);if(i<0)S.owned.push(v);else S.owned.splice(i,1);S.sample=false;save()}
   else if(a==='unit'){UI.unit=v;openSheet('unit')}
   else if(a==='picreset'){if(UI.unit)removePic(UI.unit)}
+  else if(a==='tier'){if(UI.unit)setTier(UI.unit,v)}
   else if(a==='fown'){UI.own=v;renderView()}
   else if(a==='ftype'){UI.ft=UI.ft===v?'':v;renderView()}
   else if(a==='ccopy')copyCode(v);
