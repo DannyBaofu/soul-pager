@@ -1,0 +1,199 @@
+{
+ "updated": "2026-12-04",
+ "banners": [
+  {
+   "id": "fh",
+   "name": {
+    "en": "Ichigo · Full Hollowfication (limited)",
+    "zh": "黑崎一护 · 完全虚化 限定集结"
+   },
+   "kind": "limited",
+   "start": "2026-11-25T11:00:00Z",
+   "end": "2026-12-15T20:59:59Z",
+   "units": [
+    "ichigo-fh"
+   ],
+   "verdict": "pull",
+   "why": {
+    "en": "Newest limited Slash DPS and a clear upgrade for Slash teams (with Inner Hollow Ichigo + Kisuke Bankai). Guaranteed in 80 pulls; pity is shared with the rerun. Sources differ on the end time—check the timer.",
+    "zh": "最新限定斩系输出，斩系队（搭配一护·内在的虚、浦原·卍解）提升明显。80抽必得，保底与周年返场池共享。各来源结束时间不一，以游戏内倒计时为准。"
+   },
+   "conf": "guide",
+   "source": "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-full-hollowfication"
+  },
+  {
+   "id": "who-are-you",
+   "name": {
+    "en": "“Who Are You” SSR weapon stamp",
+    "zh": "限定SSR武器刻印「你究竟是谁」"
+   },
+   "kind": "stamp",
+   "start": "2026-11-25T11:00:00Z",
+   "end": "2026-12-15T20:59:59Z",
+   "units": [
+    "ichigo-fh"
+   ],
+   "verdict": "maybe",
+   "why": {
+    "en": "Full Hollowfication Ichigo's signature stamp: more crit and much more damage in his two states. Guaranteed in 40 pulls. Only pull once you have him; guides tell F2P to get him + this stamp before any dupes.",
+    "zh": "完全虚化一护的专属刻印：提升暴击，并大幅提高两种状态下的伤害。40抽必得。抽到角色后再考虑；攻略建议零氪优先“本体＋专武”，不追重复角色。"
+   },
+   "conf": "guide",
+   "source": "https://anigacha.com/bleach-soul-resonance/weapon-stamps/"
+  },
+  {
+   "id": "anniv-rerun",
+   "name": {
+    "en": "1st Anniversary limited SSR rerun",
+    "zh": "周年限定SSR返场集结"
+   },
+   "kind": "rerun",
+   "start": "2026-11-20T07:00:00Z",
+   "end": "2026-12-16T06:59:59Z",
+   "units": [
+    "kisuke-bk",
+    "kensei",
+    "candice",
+    "uryu-v",
+    "bambietta",
+    "ichigo-dz",
+    "ulq-r",
+    "ichigo-ih",
+    "grimm-r",
+    "szayel",
+    "soifon",
+    "mayuri",
+    "nelliel",
+    "kenpachi",
+    "aizen",
+    "toshiro"
+   ],
+   "verdict": "maybe",
+   "why": {
+    "en": "Pick a target from Kisuke (Bankai) and all earlier limited SSRs; 80-pull guarantee. Use the free selector first. Best: Uryū (Vollständig), Candice, Bambietta (Finesse); Inner Hollow Ichigo or Kisuke (Bankai) for Slash.",
+    "zh": "可从浦原·卍解及之前的限定SSR中自选定向，80抽必得。先用免费自选。推荐：技系的雨龙（完圣体）、嘉蒂丝、邦比爱塔；斩系补一护·内在的虚或浦原·卍解。"
+   },
+   "conf": "guide",
+   "source": "https://anigacha.com/bleach-soul-resonance/anniversary/"
+  },
+  {
+   "id": "anniv-stamps",
+   "name": {
+    "en": "1st Anniversary limited stamp rerun",
+    "zh": "周年限定武器刻印返场"
+   },
+   "kind": "stamp",
+   "start": "2026-11-20T07:00:00Z",
+   "end": "2026-12-16T06:59:59Z",
+   "units": [],
+   "verdict": "skip",
+   "why": {
+    "en": "Every past limited weapon stamp returns. Use the free stamp selector on your main DPS's signature; F2P should keep Limited Stamp tickets for Full Hollowfication Ichigo's stamp.",
+    "zh": "往期限定武器刻印全部返场。用免费刻印自选拿主C专武即可；零氪建议把限定刻印抽取券留给完全虚化一护的专武。"
+   },
+   "conf": "official",
+   "source": "https://anigacha.com/news/bleach-soul-resonance-ichigo-full-hollowfication-anniversary-banners/"
+  }
+ ],
+ "events": [
+  {
+   "id": "anniv",
+   "name": {
+    "en": "1st Anniversary celebration",
+    "zh": "一周年庆典"
+   },
+   "start": "2026-11-20T07:00:00Z",
+   "end": "2026-12-16T06:59:59Z",
+   "what": {
+    "en": "Login gifts: Spiritual Jade, a limited SSR selector plus its stamp selector, an avatar frame. 14 days of 10 standard tickets (140 total), plus 10 Limited and 10 Limited Stamp tickets. Top-up milestones too.",
+    "zh": "登录领灵玉、限定SSR自选及其刻印自选、周年头像框。连续14天每天10张常驻抽取券（共140抽），另有限定抽取券和限定刻印抽取券各10张。另有累计充值奖励。"
+   },
+   "tips": {
+    "en": "Use the selector to fill a gap in your main team, not on a unit you own. The 140 free pulls are standard tickets—keep Jade and limited tickets for Ichigo FH. Free Monthly Pass code: 27JANRYUJINJAKKA.",
+    "zh": "自选优先补主力队空缺，别选已有角色。140抽是常驻券，灵玉和限定券留给完全虚化一护。免费月卡兑换码：27JANRYUJINJAKKA。"
+   },
+   "conf": "guide",
+   "source": "https://www.animenewsnetwork.com/press-release/2026-11-20/bleach-soul-resonance-celebrates-its-first-anniversary/.243898"
+  },
+  {
+   "id": "ua-season",
+   "name": {
+    "en": "Unknown Adventure: new season",
+    "zh": "未知冒险 新赛季"
+   },
+   "start": null,
+   "end": null,
+   "what": {
+    "en": "Anniversary phase 2 adds a new season: new bosses, your own setups and a points leaderboard. Global date not announced. The CN server opened a Showdown mode on 2 Dec and raised the license level cap to 100.",
+    "zh": "周年第二阶段推出新赛季：新Boss、自由搭配、积分排行榜。国际服日期未公布。国服已于12月2日开放“决战”模式，并将未知冒险执照等级上限提升至100级。"
+   },
+   "tips": {
+    "en": "Date not announced—check the Events tab. Bring full same-type teams (Assault + Tactic + Support of one type) for the best scores.",
+    "zh": "日期未公布，请留意活动页。尽量带同系的完整队伍（强攻＋战术＋支援同一系别）以争取高分。"
+   },
+   "conf": "official",
+   "source": "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns"
+  }
+ ],
+ "boss": null,
+ "upcoming": [
+  {
+   "date": null,
+   "name": {
+    "en": "Daily gift-box check-in (anniversary phase 2)",
+    "zh": "每日礼盒签到（周年第二阶段）"
+   },
+   "units": [],
+   "note": {
+    "en": "Log in daily for a random gift box, with a chance at a bigger Mystery Gift Box. Global date not announced; on the CN server it starts 9 Dec and runs 14 days.",
+    "zh": "每日登录领随机礼盒，有机会开出奖励更丰厚的神秘礼盒。国际服日期未公布；国服12月9日开启，持续14天。"
+   },
+   "conf": "official",
+   "source": "https://www.animenewsnetwork.com/press-release/2026-11-20/bleach-soul-resonance-celebrates-its-first-anniversary/.243898"
+  },
+  {
+   "date": "2026-12-09",
+   "name": {
+    "en": "Coyote Stark (SR+)",
+    "zh": "柯雅泰·史塔克（SR+）"
+   },
+   "units": [
+    "stark"
+   ],
+   "note": {
+    "en": "SR+ Finesse Assault DPS; fits Uryū (Vollständig) + Candice. CN notice: obtainable after 9 Dec; one guide says 9 Dec on global too. How to get him isn't confirmed (SR+ Grimmjow was free via events).",
+    "zh": "SR+技系强攻输出，可搭配雨龙（完圣体）＋嘉蒂丝。国服公告：12月9日后开放获取；有攻略称国际服同日上线。获取方式未确认（此前SR+葛力姆乔可通过活动免费获得）。"
+   },
+   "conf": "cn-server",
+   "source": "https://news.17173.com/content/11242026/190601146.shtml"
+  },
+  {
+   "date": null,
+   "name": {
+    "en": "Double-drop event",
+    "zh": "邂逅之刻（双倍掉落）"
+   },
+   "units": [],
+   "note": {
+    "en": "The CN server ran it for 7 days from 2 Dec: double rewards from one resource stage type (CN name 异变之境). Not announced on global yet; watch the Events tab.",
+    "zh": "国服12月2日起开放7天：挑战「异变之境」可使用双倍掉落次数。国际服尚未公布，请留意活动页。"
+   },
+   "conf": "cn-server",
+   "source": "https://news.17173.com/content/11242026/190601146.shtml"
+  },
+  {
+   "date": null,
+   "name": {
+    "en": "Hōgyoku Aizen (leak)",
+    "zh": "崩玉融合蓝染（爆料）"
+   },
+   "units": [],
+   "note": {
+    "en": "An older leak schedule lists a Hōgyoku-fused Aizen for early 2027. The same list got other months wrong, so treat it as a guess.",
+    "zh": "一份较早的爆料排期称“崩玉融合蓝染”将于2027年初登场。该排期其他月份多有出入，仅供参考。"
+   },
+   "conf": "rumor",
+   "source": "https://www.ldshop.gg/blog/bleach-soul-resonance/banner-schedule.html"
+  }
+ ]
+}

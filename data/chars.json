@@ -1,0 +1,3229 @@
+{
+ "updated": "2026-12-04",
+ "note": "Built from content-drafts by src/build.js. Texts are {en, zh}; conf is official|guide|community|cn-server|rumor.",
+ "chars": [
+  {
+   "id": "ichigo-fh",
+   "name": {
+    "en": "Ichigo · Full Hollowfication",
+    "zh": "黑崎一护 · 完全虚化"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Full Hollowfication",
+    "zh": "完全虚化"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Slash",
+   "rel": "2026-11-25",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Close-range Slash DPS. Special Attacks and Technique fill Spiritual Pressure for enhanced skills, which build toward a huge enhanced Ultimate. His Max HP is turned into extra ATK.",
+    "zh": "近战斩属性主C。用特殊攻击和战技攒满灵压后放出强化技能，再逐步攒出威力极高的强化必杀。最大生命值会转化为额外攻击力。"
+   },
+   "pull": {
+    "verdict": "must",
+    "why": {
+     "en": "Newest limited Slash DPS and a clear step up from Kenpachi or Bankai Ichigo. Top pick if you play Slash or are starting fresh; his banner ends mid-December.",
+     "zh": "最新限定斩属性主C，比更木剑八、黑崎一护 · 卍解明显更强。玩斩队或新号的首选；限定池12月中旬结束。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Who Are You”: his exclusive SSR weapon stamp (top 50% stat tier), on its own limited stamp banner. Usual order: get him first, then this stamp, before chasing dupes.",
+     "zh": "专武「Who Are You」：专属SSR武器刻印（最高的50%属性档），在独立的限定刻印池。常规顺序：先抽角色，再抽专武，最后才考虑重复角色。"
+    },
+    "sets": {
+     "en": "Core: his exclusive Full Hollowfication I, II and III stamps (Technique, Basic Attack and Ultimate damage). Guides list the Full Hollowfication set as his pick.",
+     "zh": "核心刻印用他的专属「Full Hollowfication」I、II、III（分别强化战技、普攻、必杀伤害），攻略推荐的套装同样是「Full Hollowfication」。"
+    },
+    "stats": {
+     "en": "HP% first: every 25 Max HP (up to 18,000) gives a Hollowfication Level that turns into ATK. One HP% roll slightly beats one crit roll. Keep ATK% only without a double HP% roll.",
+     "zh": "优先生命%：最大生命（18000以内）每25点给1级虚化等级，并转化为攻击力。单条生命%略优于单条暴击。没有双生命%词条时才保留攻击%。"
+    }
+   },
+   "partners": [
+    "ichigo-ih",
+    "kisuke-bk"
+   ],
+   "subs": [
+    "kisuke",
+    "yachiru"
+   ],
+   "tips": [
+    {
+     "en": "Pair him with Inner Hollow Ichigo: his Battlefield Skill gives the team +40% Slash DMG while active.",
+     "zh": "搭配黑崎一护 · 内在的虚：其战场技生效期间全队斩属性伤害+40%。"
+    },
+    {
+     "en": "Fill Spiritual Pressure before using enhanced skills; they are what build toward his enhanced Ultimate.",
+     "zh": "先攒满灵压再放强化技能，强化技能是攒出强化必杀的关键。"
+    },
+    {
+     "en": "No Bankai Kisuke? Base Kisuke is the listed stand-in, and F2P versions use Yachiru.",
+     "zh": "没有浦原喜助 · 卍解？可用浦原喜助代替，零氪版本常用草鹿八千流。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-full-hollowfication",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-full-hollowfication",
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/",
+    "https://anigacha.com/bleach-soul-resonance/teams/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ichigo-dz",
+   "name": {
+    "en": "Ichigo · Dual Zangetsu",
+    "zh": "黑崎一护 · 双刀斩月"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Dual Zangetsu",
+    "zh": "双刀斩月"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Thrust",
+   "rel": "2026-07-15",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Thrust DPS. His Ultimate spends both blades' Spiritual Pressure on a cross-shaped double Getsuga (about 3,400% ATK at max level) and applies 8 Breach Mark stacks.",
+    "zh": "突属性主C。必杀消耗双刀全部灵压，打出十字形双重月牙（满级约3400%攻击），并施加8层「Breach Mark」印记。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Top-tier Thrust DPS, but he wants a full Thrust team (Nelliel, Mayuri). Pull if you build Thrust; he is in the anniversary rerun pool.",
+     "zh": "顶级突属性主C，但需要完整突队（妮莉艾露、涅茧利）。玩突队就抽；目前在周年复刻池中。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Vessel of the King's Power”: exclusive SSR weapon stamp (50% stat tier). The guides we read don't measure its gain.",
+     "zh": "专武「Vessel of the King's Power」：专属SSR武器刻印（50%属性档），现有攻略未给出具体提升幅度。"
+    },
+    "sets": {
+     "en": "One team guide uses the Duty Borne set; no second source yet.",
+     "zh": "有组队攻略推荐「Duty Borne」套装，暂无第二来源印证。"
+    },
+    "stats": {
+     "en": "Guides differ: Crit Rate > Crit DMG > Ult Charge > ATK% in one; another ranks Ailment DMG with crit and ATK%. Crit and ATK% appear in both.",
+     "zh": "攻略有分歧：一说暴击率>暴击伤害>充能>攻击%；另一说异常伤害与暴击、攻击%同为高优先。两者都看重暴击和攻击%。"
+    }
+   },
+   "partners": [
+    "nelliel",
+    "mayuri"
+   ],
+   "tips": [
+    {
+     "en": "Field two other Thrust units: each one gives him +25% ATK.",
+     "zh": "队里再放两名突属性角色：每多一名，他的攻击+25%。"
+    },
+    {
+     "en": "His True Shikai bond adds 10% Thrust Mastery; on an Assault unit it also gives +10% Thrust DMG and +10% Ailment Mastery.",
+     "zh": "羁绊「True Shikai」提供10%突属性精通；装在强攻角色身上再加10%突属性伤害和10%异常精通。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-dual-zangetsu",
+    "https://www.gacha.gg/bleach-soul-resonance/characters/ichigo-kurosaki-dual-zangetsu",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ichigo-ih",
+   "name": {
+    "en": "Ichigo · Inner Hollow",
+    "zh": "黑崎一护 · 内在的虚"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Inner Hollow",
+    "zh": "内在的虚"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Slash",
+   "rel": "2026-06-05",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Slash Tactic. While his Battlefield Skill is active he attacks from off-field and the team deals +40% Slash DMG. His Getsuga stacks (up to 3) lower the enemy's Slash RES.",
+    "zh": "斩属性战术位。战场技生效期间可在场外连击，全队斩属性伤害+40%；月牙天冲层数（最多3层）会降低敌人斩属性抗性。"
+   },
+   "pull": {
+    "verdict": "must",
+    "why": {
+     "en": "The engine of every top Slash team (with Full Hollowfication, Bankai Ichigo or Kenpachi). In the anniversary rerun pool until mid-December.",
+     "zh": "所有强势斩队的核心（搭配黑崎一护 · 完全虚化、黑崎一护 · 卍解或更木剑八）。周年复刻池开放到12月中旬。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“The King Who Rules the Battle”: exclusive SSR weapon stamp (50% stat tier). Its exact effect and gain are not yet documented.",
+     "zh": "专武「The King Who Rules the Battle」：专属SSR武器刻印（50%属性档）。具体效果和提升幅度暂无可靠资料。"
+    },
+    "sets": {
+     "en": "His exclusive SSR core stamp is “The Way to Use Bankai”. No agreed set recommendation yet.",
+     "zh": "专属SSR核心刻印为「The Way to Use Bankai」。套装推荐暂无共识。"
+    },
+    "stats": {
+     "en": "Ult Charge Rate first; aim for 120%+ so the Battlefield Skill comes back often. CN players running him on-field aim for about 45% Crit Rate and 110% charge at B0.",
+     "zh": "首要充能效率，目标120%以上，让战场技更快转好。国服把他当主C用时，0命约需45%暴击率和110%充能。"
+    }
+   },
+   "partners": [
+    "ichigo-fh",
+    "kisuke-bk"
+   ],
+   "subs": [
+    "ichigo-bk",
+    "kisuke",
+    "yachiru"
+   ],
+   "tips": [
+    {
+     "en": "Start his Battlefield Skill just before your DPS bursts so the +40% Slash DMG covers it.",
+     "zh": "在主C爆发前开战场技，让+40%斩属性伤害覆盖爆发期。"
+    },
+    {
+     "en": "Keep his Getsuga stacks on the boss (max 3) to keep its Slash RES down.",
+     "zh": "保持Boss身上的月牙层数（最多3层），持续压低斩属性抗性。"
+    },
+    {
+     "en": "CN rotation: let supports buff first, then use his Battlefield Skill. A whiffed skill breaks the loop.",
+     "zh": "国服常见手法：先让支援位上增益，再开他的战场技；技能打空会断掉循环。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-inner-hollow",
+    "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-inner-hollow",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.233leyuan.com/post-detail/2066667296843325440"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ichigo-bk",
+   "name": {
+    "en": "Ichigo · Bankai",
+    "zh": "黑崎一护 · 卍解"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Bankai",
+    "zh": "卍解"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Slash",
+   "rel": "2025-11-21",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Launch Slash DPS. Getsuga Tensho marks enemies and his passives hit marked targets harder. His Hollowfication Ultimate powers up attacks, resets Technique cooldowns and keeps HP above 1.",
+    "zh": "开服斩属性主C。月牙天冲给敌人挂印记，被动对带印记目标增伤。必杀「虚化」强化攻击、刷新战技冷却，期间生命值不会低于1。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Still a solid Slash DPS and not in the limited pool, so probably permanent. Full Hollowfication Ichigo now does his job better.",
+     "zh": "仍是合格的斩属性主C，不在限定池，大概率是常驻。如今黑崎一护 · 完全虚化做得更好。"
+    }
+   },
+   "dupes": {
+    "en": "B1 and B2 matter most (B1: crits cut cooldowns and more special-attack uptime; B2: longer Getsuga Mark plus a damage buff). B6 is optional for min-maxers.",
+    "zh": "1命、2命最关键（1命：暴击减冷却、特殊攻击更频繁；2命：月牙印记延长并附加增伤）。6命为高投入可选。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Power of Hollowfication”: adds Crit Rate, wider attack range and extra follow-up damage; ascending unlocks afterimage attacks. CN view: B2 plus one copy is the best value.",
+     "zh": "专武「虚化之力」：加暴击率、扩大攻击范围并增加分支伤害，突破后解锁残影攻击。国服观点：“2命+1阶专武”性价比最高。"
+    },
+    "sets": {
+     "en": "Rising Black Moon set (3 pieces add about 18% Basic Attack damage). Budget weapon stamp: Sundering Slash (+15% Basic Attack for 12 s after dealing Slash damage).",
+     "zh": "套装「Rising Black Moon」（3件约+18%普攻伤害）。平民武器刻印可用「Sundering Slash」（造成斩属性伤害后12秒内普攻+15%）。"
+    },
+    "stats": {
+     "en": "Crit Rate > Crit DMG > ATK% > ATK. Crit Rate above 100% turns into extra Crit DMG, so it is never wasted.",
+     "zh": "暴击率>暴击伤害>攻击%>攻击。暴击率超过100%的部分会转为暴击伤害，不会浪费。"
+    }
+   },
+   "partners": [
+    "ichigo-ih",
+    "kisuke-bk"
+   ],
+   "subs": [
+    "kisuke",
+    "byakuya",
+    "yachiru"
+   ],
+   "tips": [
+    {
+     "en": "After Getsuga Tensho lands, tap Basic Attack to dash in for a follow-up, and keep the mark up.",
+     "zh": "月牙天冲命中后点普攻可冲刺追击，并尽量保持印记。"
+    },
+    {
+     "en": "Treat Hollowfication as your burst window: it resets Technique cooldowns.",
+     "zh": "把「虚化」当爆发窗口：会刷新战技冷却。"
+    },
+    {
+     "en": "A perfect Flash Step dodge triggers True Time Freeze and boosts his attack and move speed.",
+     "zh": "瞬步完美闪避会触发时停，并提升攻速和移速。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-bankai-build-guide-en.html",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-bankai",
+    "https://mobi.gg/en/tips/bleach-soul-resonance-ichigo-kurosaki-bankai-build/",
+    "https://cg.163.com/static/content/692ab2f63c76f6428d003430"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ichigo-sk",
+   "name": {
+    "en": "Ichigo · Shikai",
+    "zh": "黑崎一护 · 始解"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Shikai",
+    "zh": "始解"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SR",
+   "role": "Assault",
+   "type": "Slash",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Slash Assault. A simple melee damage dealer for the early story; outclassed once you own any SSR Assault.",
+    "zh": "SR斩属性强攻。前期剧情用的简单近战输出，拿到任何SSR强攻后就可以换下。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "An SR you will get anyway from normal pulls. Never spend Jade aiming for him.",
+     "zh": "普通抽卡自然会出的SR，不值得为他花灵玉。"
+    }
+   },
+   "partners": [
+    "rukia",
+    "yachiru",
+    "candice"
+   ],
+   "subs": [
+    "ichigo-in"
+   ],
+   "tips": [
+    {
+     "en": "Give him basic levels only; save rare materials for your first SSR.",
+     "zh": "只做基础升级，稀有材料留给第一个SSR。"
+    },
+    {
+     "en": "AniGacha's budget team pairs him with Rukia and Candice (Candice is in the anniversary limited selector).",
+     "zh": "AniGacha的平民队把他和朽木露琪亚、嘉蒂丝放在一起（嘉蒂丝可从周年限定自选中领取）。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ichigo-in",
+   "name": {
+    "en": "Ichigo · Initial",
+    "zh": "黑崎一护 · 初始"
+   },
+   "short": {
+    "en": "Ichigo",
+    "zh": "一护"
+   },
+   "vr": {
+    "en": "Initial",
+    "zh": "初始"
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SR",
+   "role": "Assault",
+   "type": "Slash",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Slash Assault and the weakest Ichigo form. Near the bottom of every list; early-game filler only.",
+    "zh": "SR斩属性强攻，一护最弱的形态。各榜单都接近垫底，只适合前期过渡。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Bottom-tier on most lists. Replace him as soon as you can.",
+     "zh": "多数榜单垫底，有替代就换下。"
+    }
+   },
+   "partners": [
+    "kisuke-bk",
+    "yachiru"
+   ],
+   "subs": [
+    "ichigo-sk"
+   ],
+   "tips": [
+    {
+     "en": "AniGacha lists a budget team of him with Kisuke Bankai and Yachiru, but any SSR Slash Assault does his job better.",
+     "zh": "AniGacha有让他搭配浦原喜助·卍解和八千流的平民方案，但任何SSR斩属性强攻都比他强。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://mobi.gg/en/tips/bleach-soul-resonance-tier-list/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "kisuke-bk",
+   "name": {
+    "en": "Kisuke Urahara · Bankai",
+    "zh": "浦原喜助 · 卍解"
+   },
+   "short": {
+    "en": "Kisuke",
+    "zh": "浦原"
+   },
+   "vr": {
+    "en": "Bankai",
+    "zh": "卍解"
+   },
+   "fac": {
+    "en": "Urahara Shop",
+    "zh": "浦原商店"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Slash",
+   "rel": "2026-11-04",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Slash support. His Bankai stacks team buffs, shreds enemy DEF and amplifies Ultimate damage; a passive adds team Slash DMG once his ATK passes a threshold. His own damage is low.",
+    "zh": "斩属性支援。卍解为全队叠加增益、削减敌方防御并放大必杀伤害；攻击力达到门槛后，被动为全队加斩属性伤害。自身输出偏低。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Best support for Slash teams built on Full Hollowfication and Inner Hollow, but of little use outside Slash. In the anniversary rerun pool until mid-December.",
+     "zh": "以黑崎一护 · 完全虚化、内在的虚为核心的斩队里最强的支援，但离开斩队价值不高。周年复刻池开放到12月中旬。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Bankai Beyond Intel”: exclusive SSR weapon stamp (50% tier) with a team damage boost and an all-damage boost, both stronger when worn by a Support.",
+     "zh": "专武「Bankai Beyond Intel」：专属SSR武器刻印（50%档），提供全队增伤和全伤害加成，支援位装备时效果更强。"
+    },
+    "stats": {
+     "en": "Build ATK so his team Slash bonus switches on. Guides don't agree on the rest of the substat order.",
+     "zh": "先堆攻击力，确保全队斩属性增伤被动生效。其余副词条顺序各攻略说法不一。"
+    }
+   },
+   "partners": [
+    "ichigo-fh",
+    "ichigo-ih"
+   ],
+   "subs": [
+    "ichigo-bk",
+    "ichigo-in"
+   ],
+   "tips": [
+    {
+     "en": "Keep him in Slash teams; his buffs are built around Slash damage.",
+     "zh": "留在斩队使用，他的增益围绕斩属性伤害设计。"
+    },
+    {
+     "en": "Swap in to apply buffs and DEF shred before your DPS bursts, then swap out; his own hits are weak.",
+     "zh": "主C爆发前切他上场挂增益和破防，然后切走；他自身伤害不高。"
+    },
+    {
+     "en": "No Bankai Kisuke? Base Kisuke is the usual stand-in.",
+     "zh": "没有浦原喜助 · 卍解时，通常用浦原喜助代替。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/kisuke-urahara-bankai",
+    "https://www.ldplayer.net/weblog/bleach-soul-resonance-kisuke-urahara-bankai-guide.html",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/news/bleach-soul-resonance-bankai-kisuke-urahara-november-4/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "kisuke",
+   "name": {
+    "en": "Kisuke Urahara",
+    "zh": "浦原喜助"
+   },
+   "short": {
+    "en": "Kisuke",
+    "zh": "浦原"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Urahara Shop",
+    "zh": "浦原商店"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Slash",
+   "rel": "",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Flexible launch support. His Reishi Analysis stacks team ATK (+10% per stack, up to 3) and he adds a team-wide Crit DMG boost. Fits almost any team.",
+    "zh": "开服通用支援。「灵子解析」可叠加全队攻击（每层+10%，最多3层），还提供全队暴击伤害加成，几乎适配所有队伍。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Probably on the permanent banner and long rated the best-value support. Still the stand-in for Bankai Kisuke in Slash teams.",
+     "zh": "大概率是常驻角色，长期被评为性价比最高的支援。在斩队中仍是浦原喜助 · 卍解的替代。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Sorry I'm Late”: exclusive SSR weapon stamp (50% tier). A cheaper 25%-tier stamp, “Full Volley”, is also tied to him.",
+     "zh": "专武「Sorry I'm Late」：专属SSR武器刻印（50%档）。另有一张25%档的「Full Volley」也与他绑定。"
+    }
+   },
+   "partners": [
+    "ichigo-ih",
+    "ichigo-fh"
+   ],
+   "subs": [
+    "ichigo-bk",
+    "byakuya"
+   ],
+   "tips": [
+    {
+     "en": "After his Ultimate, chain his skills quickly to max out the buff stacks (CN tip).",
+     "zh": "开大后快速衔接技能，把增伤层数叠满（国服玩家经验）。"
+    },
+    {
+     "en": "His ATK buff isn't tied to one type, so he can fill the support slot in most teams.",
+     "zh": "攻击增益不限属性，大多数缺支援的队伍都能放他。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://allthings.how/bleach-soul-resonance-tier-list-june-2026-v1-0-2/",
+    "https://gamingonphone.com/guides/bleach-soul-resonance-character-tier-list-guide-tips/",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "kensei",
+   "name": {
+    "en": "Kensei Muguruma · Bankai",
+    "zh": "六车拳西 · 卍解"
+   },
+   "short": {
+    "en": "Kensei",
+    "zh": "拳西"
+   },
+   "vr": {
+    "en": "Bankai",
+    "zh": "卍解"
+   },
+   "fac": {
+    "en": "Visored",
+    "zh": "假面军势"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Strike",
+   "rel": "2026-10-16",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Strike support. Two Technique uses trigger Special Attacks that build Wind Pressure; Strike allies' hits pop a stack for bonus Strike DMG (25% of his ATK). His Ultimate cuts ally cooldowns per Strike ally.",
+    "zh": "打属性支援。两次战技触发特殊攻击并叠「风压」；其他打属性队友命中时消耗一层，追加相当于他攻击25%的打属性伤害。必杀按打属性队友数量缩短队友冷却。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "The support Strike teams were missing (Grimmjow Resurrección, Yoruichi), and he also works in F2P Strike teams. In the anniversary rerun pool until mid-December.",
+     "zh": "打队一直缺的支援（葛力姆乔 · 归刃、四枫院夜一），零氪打队也能用。周年复刻池开放到12月中旬。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Don't Get Cocky”: exclusive SSR weapon stamp (50% tier). Raises his ATK based on Crit DMG and buffs allies when they trigger Wind Pressure Rupture; ascending adds 20% Crit Rate.",
+     "zh": "专武「Don't Get Cocky」：专属SSR武器刻印（50%档）。按暴击伤害提升自身攻击，队友触发风压爆裂时获得增益；突破后+20%暴击率。"
+    },
+    "stats": {
+     "en": "ATK first; aim for 4,500+ since his bonus hits scale on his ATK.",
+     "zh": "优先攻击力，目标4500以上，追加伤害按他的攻击力计算。"
+    }
+   },
+   "partners": [
+    "grimm-r",
+    "soifon"
+   ],
+   "subs": [
+    "yoruichi",
+    "komamura",
+    "chad"
+   ],
+   "tips": [
+    {
+     "en": "Fill the team with Strike units; his stacks only pop on other Strike allies' hits.",
+     "zh": "队伍尽量全打属性；只有其他打属性队友命中才会消耗风压层数。"
+    },
+    {
+     "en": "Use his Technique twice to build Wind Pressure before swapping to your DPS.",
+     "zh": "先连用两次战技叠风压，再切主C输出。"
+    },
+    {
+     "en": "Budget Strike team: Sajin + Chad + Kensei.",
+     "zh": "平民打队：狛村左阵 + 茶渡泰虎 + 六车拳西 · 卍解。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/kensei-muguruma",
+    "https://www.gacha.gg/bleach-soul-resonance/characters/kensei-muguruma-bankai",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/weapon-stamps",
+    "https://anigacha.com/bleach-soul-resonance/teams/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "candice",
+   "name": {
+    "en": "Candice Catnipp",
+    "zh": "嘉蒂丝"
+   },
+   "short": {
+    "en": "Candice",
+    "zh": "嘉蒂丝"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Quincy",
+    "zh": "灭却师"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Finesse",
+   "rel": "2026-09-23",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Finesse support that scales on Max HP: her team Fixed ATK buff grows with each Finesse ally, and every 6,600 HP adds 4% team Ultimate Mastery (max 20%). Other Quincy allies boost her own damage.",
+    "zh": "技属性支援，靠最大生命成长：每名技属性队友都会提高她给全队的固定攻击；每6600生命提升全队必杀精通4%（上限20%）。其他灭却师队友会提高她自身伤害。"
+   },
+   "pull": {
+    "verdict": "must",
+    "why": {
+     "en": "Core support for every Finesse team, including Stark's (SR+, arriving 9 Dec). In the anniversary rerun pool until mid-December.",
+     "zh": "所有技属性队伍的核心支援，包括12月9日上线的柯雅泰·史塔克队。周年复刻池开放到12月中旬。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Execution Verdict”: exclusive SSR weapon stamp adding team Fixed ATK from her HP and Finesse ally count. Her exclusive SSR core stamp “5 Billion Joules” boosts Finesse DMG.",
+     "zh": "专武「Execution Verdict」：按她的生命值和技属性队友数提高全队固定攻击。专属SSR核心刻印「5 Billion Joules」提升技属性伤害。"
+    },
+    "sets": {
+     "en": "Thunder of Judgment set.",
+     "zh": "套装「Thunder of Judgment」。"
+    },
+    "stats": {
+     "en": "HP% > Ult Charge Rate > flat HP. In the Bambietta + Uryū team aim for about 33k HP and 192% Ult Charge (140% minimum).",
+     "zh": "生命%>充能效率>固定生命。邦比爱塔+石田雨龙 · 完圣体队中，目标约3.3万生命、192%充能（最低140%）。"
+    }
+   },
+   "partners": [
+    "uryu-v",
+    "bambietta",
+    "stark"
+   ],
+   "subs": [
+    "rukia",
+    "ichigo-sk"
+   ],
+   "tips": [
+    {
+     "en": "Every Finesse ally raises her ATK buff, so run her in full Finesse teams.",
+     "zh": "每多一名技属性队友，她的攻击增益就更高，尽量组全技属性队。"
+    },
+    {
+     "en": "Her normal form builds Charge Up; her Vollständig form spends it to chain Techniques.",
+     "zh": "普通形态积攒「Charge Up」，完圣体形态消耗它连放战技。"
+    },
+    {
+     "en": "Early on, Rukia + Ichigo Shikai + Candice holds up until you own a Finesse core.",
+     "zh": "前期可用朽木露琪亚 + 黑崎一护 · 始解 + 嘉蒂丝过渡，等凑齐技属性核心再换。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/candice",
+    "https://anigacha.com/bleach-soul-resonance/characters/candice-catnipp",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/core-stamps",
+    "https://anigacha.com/bleach-soul-resonance/teams/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "uryu-v",
+   "name": {
+    "en": "Uryū Ishida · Vollständig",
+    "zh": "石田雨龙 · 完圣体"
+   },
+   "short": {
+    "en": "Uryū",
+    "zh": "雨龙"
+   },
+   "vr": {
+    "en": "Vollständig",
+    "zh": "完圣体"
+   },
+   "fac": {
+    "en": "Quincy",
+    "zh": "灭却师"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Finesse",
+   "rel": "2026-09-02",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "The first Finesse Tactic. While his Battlefield Skill is active the team resists interruption. He needs enough Ult Charge to re-enter Vollständig every rotation.",
+    "zh": "首位技属性战术角色。战场技生效期间全队抗打断能力提升。需要足够充能，才能每轮重新进入完圣体。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "The only Finesse Tactic, used in the top Finesse teams with Bambietta or Stark. Pull if you build Finesse; he is in the anniversary rerun pool.",
+     "zh": "唯一的技属性战术位，邦比爱塔队和柯雅泰·史塔克队都要用他。打算玩技属性队就抽；目前在周年复刻池中。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Stardust Facing the Moon”: exclusive SSR weapon stamp (50% tier). No guide we read measured its gain.",
+     "zh": "专武「Stardust Facing the Moon」：专属SSR武器刻印（50%档），现有攻略未测出具体提升。"
+    },
+    "sets": {
+     "en": "Fate Reversed set (used in the Bambietta + Candice team).",
+     "zh": "套装「Fate Reversed」（邦比爱塔+嘉蒂丝队中使用）。"
+    },
+    "stats": {
+     "en": "Ult Charge Rate 110%+ first. Then Crit DMG > Crit Rate > ATK% (one guide); another simply asks for ATK 4,500+.",
+     "zh": "先保证充能110%以上。之后暴击伤害>暴击率>攻击%（一份攻略）；另一份只要求攻击4500以上。"
+    }
+   },
+   "partners": [
+    "candice",
+    "bambietta",
+    "stark"
+   ],
+   "subs": [
+    "kisuke",
+    "orihime"
+   ],
+   "tips": [
+    {
+     "en": "Check Ult Charge first: below about 110% he can't re-enter Vollständig every rotation.",
+     "zh": "先看充能：低于约110%就无法每轮重新进入完圣体。"
+    },
+    {
+     "en": "No Candice yet? Kisuke can fill the support slot next to Bambietta and Uryū.",
+     "zh": "还没有嘉蒂丝？可用浦原喜助顶替邦比爱塔+石田雨龙 · 完圣体队的支援位。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/uryu-ishida-vollstandig",
+    "https://anigacha.com/bleach-soul-resonance/characters/uryu-ishida-vollstandig",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/blog/bleach-soul-resonance-vollstandig-uryu-finesse-confirmed/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "bambietta",
+   "name": {
+    "en": "Bambietta Basterbine",
+    "zh": "邦比爱塔"
+   },
+   "short": {
+    "en": "Bambietta",
+    "zh": "邦比爱塔"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Quincy",
+    "zh": "灭却师"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Finesse",
+   "rel": "2026-08-11",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Finesse DPS who debuted the type. Her damage comes from fast basic attacks that build her passive stacks and Explosion stacks on enemies. Entering via Entry Skill gives +25% ATK for 30 s.",
+    "zh": "技属性主C，也是该属性的首位角色。输出来自快速普攻：叠自身被动层数，并给敌人叠「爆炸」层数。通过登场技入场时攻击+25%，持续30秒。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Strong Finesse DPS, but Stark (from 9 Dec) takes the top Finesse team slot in current rankings. Fans can safely run her at B0.",
+     "zh": "强力技属性主C，但当前排名中12月9日上线的柯雅泰·史塔克占了技属性队的头号位置。喜欢她的话0命即可放心用。"
+    }
+   },
+   "dupes": {
+    "en": "B0 is fine per AniGacha. Community notes say B2 raises her Explosion stack cap (70 to 100), but stack numbers differ between sources.",
+    "zh": "AniGacha认为0命即可。社区称2命把「爆炸」层数上限从70提到100，但各来源数字不一致。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "“Total Ruin”: adds Crit Rate and Spiritual Pressure, plus more damage per Explosion stack in Vollständig. She works with other strong weapon stamps; chase it only once you're committed to her.",
+     "zh": "专武「Total Ruin」：加暴击率和灵压，完圣体状态下按目标「爆炸」层数增伤。用其他强力武器刻印也能玩，确定要培养她再考虑抽专武。"
+    },
+    "sets": {
+     "en": "Crushing Force set (listed for her Kisuke team).",
+     "zh": "套装「Crushing Force」（浦原喜助队中的推荐）。"
+    },
+    "stats": {
+     "en": "Totals to aim for: Crit DMG 120%+, Crit Rate about 70%, Ult Charge about 110%+. Guides differ on whether Crit Rate or Crit DMG comes first.",
+     "zh": "目标面板：暴击伤害120%以上、暴击率约70%、充能约110%以上。暴击率与暴击伤害谁优先，各攻略不一。"
+    }
+   },
+   "partners": [
+    "uryu-v",
+    "candice"
+   ],
+   "subs": [
+    "kisuke",
+    "rukia",
+    "orihime"
+   ],
+   "tips": [
+    {
+     "en": "Keep up a steady stream of basic attacks; that's where her stacks come from.",
+     "zh": "保持连续普攻，层数主要靠普攻叠加。"
+    },
+    {
+     "en": "Swap her in through her Entry Skill to get the 25% ATK boost.",
+     "zh": "用登场技切她上场，吃到+25%攻击。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/bambietta-basterbine",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/bambietta",
+    "https://www.ldplayer.net/blog/bleach-soul-resonance-bambietta-build.html",
+    "https://gamemarket.gg/news/bleach-soul-resonance/bleach-soul-resonance-total-devastation-event-guide"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ulq-r",
+   "name": {
+    "en": "Ulquiorra · Resurrección",
+    "zh": "乌尔奇奥拉 · 归刃"
+   },
+   "short": {
+    "en": "Ulquiorra",
+    "zh": "乌尔"
+   },
+   "vr": {
+    "en": "Resurrección",
+    "zh": "归刃"
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Spirit",
+   "rel": "2026-06-26",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Spirit DPS of the Espada team with Aizen and Szayelaporro. His Crit Rate is converted into a capped Spirit DMG bonus, so crit-heavy builds pay off twice.",
+    "zh": "灵属性主C，常与蓝染惣右介、萨尔阿波罗组队。暴击率会按比例转化为灵属性伤害加成（有上限），堆暴击收益翻倍。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Top-ranked Spirit DPS in global guides, but CN players say he needs high dupes to clearly beat a built Aizen. Pull if you play Spirit; he is in the anniversary rerun pool.",
+     "zh": "国际服攻略中的顶级灵属性主C，但国服玩家认为需要较高命座才能明显强过养成好的蓝染惣右介。玩灵队再抽；目前在周年复刻池中。"
+    }
+   },
+   "dupes": {
+    "en": "CN advice: if you can't reach about B4, consider skipping him. Global guides don't give a breakpoint yet.",
+    "zh": "国服建议：若无法拿到约4命，可以考虑放弃。国际服攻略暂无明确命座节点。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "“An Unseen Form”: exclusive SSR weapon stamp (50% tier). No guide we read measured its gain.",
+     "zh": "专武「An Unseen Form」：专属SSR武器刻印（50%档），现有攻略未测出具体提升。"
+    },
+    "sets": {
+     "en": "Fill the Nothingness set.",
+     "zh": "套装「Fill the Nothingness」。"
+    },
+    "stats": {
+     "en": "Substats: ATK% > Crit Rate > Crit DMG > ATK. Guides split on the main stat: ATK% or Spirit DMG Bonus.",
+     "zh": "副词条：攻击%>暴击率>暴击伤害>攻击。主词条选攻击%还是灵属性伤害加成，各攻略不一。"
+    }
+   },
+   "partners": [
+    "aizen",
+    "szayel"
+   ],
+   "subs": [
+    "rukia",
+    "momo"
+   ],
+   "tips": [
+    {
+     "en": "Crit Rate pulls double duty: it also feeds his Spirit DMG bonus up to the cap.",
+     "zh": "暴击率一举两得：还会转化为灵属性伤害加成（到上限为止）。"
+    },
+    {
+     "en": "Budget Spirit team: Rukia + Ulquiorra + Momo.",
+     "zh": "平民灵队：朽木露琪亚 + 乌尔奇奥拉 · 归刃 + 雏森桃。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ulquiorra-resurreccion",
+    "https://anigacha.com/bleach-soul-resonance/characters/ulquiorra-resurreccion",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.233leyuan.com/post-detail/2066611881832554496"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "grimm-r",
+   "name": {
+    "en": "Grimmjow · Resurrección",
+    "zh": "葛力姆乔 · 归刃"
+   },
+   "short": {
+    "en": "Grimmjow",
+    "zh": "葛力姆乔"
+   },
+   "vr": {
+    "en": "Resurrección",
+    "zh": "归刃"
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Strike",
+   "rel": "2026-05-15",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Strike main DPS. Stacks Killing Intent while in Rush, then spends it on his Pounce special attack for a big Crit DMG buff. Lacerate adds extra ailment damage.",
+    "zh": "打系主C。疾驰状态下叠加「杀意」，再用特殊攻击「扑击」一次性消耗，换取大幅暴击伤害提升；「撕裂」还会追加异常伤害。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Top Strike carry that guides rated higher in December 2026. On the anniversary rerun banner until 16 Dec. Best if you also own Soi Fon.",
+     "zh": "12月攻略上调评价的顶级打系输出，周年复刻池开放至12月16日。最好同时拥有碎蜂。"
+    }
+   },
+   "dupes": {
+    "en": "B1 is the key early copy: the Killing Intent cap rises to 10. He keeps scaling with copies and stamps; at high investment guides rank him above Yoruichi.",
+    "zh": "界限1最关键：杀意上限提升到10层。他随界限和刻印投入持续变强，高投入时攻略认为强于四枫院夜一。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Thirst for Battle (his own, 50% weapon boost): faster Rush and more damage as Killing Intent and Lacerate build up. A big upgrade.",
+     "zh": "专属武器刻印「Thirst for Battle」（武器属性加成50%）：加快疾驰，并随杀意和撕裂累积提高伤害，提升明显。"
+    },
+    "sets": {
+     "en": "AniGacha: Becoming the King set (one database lists Blastwave Gust instead). Core stamps: Pantera's Shadow (his exclusive) + Complicated Mood.",
+     "zh": "AniGacha推荐套装「Becoming the King」（另有数据站推荐「Blastwave Gust」）。核心刻印：专属「Pantera's Shadow」+「Complicated Mood」。"
+    },
+    "stats": {
+     "en": "Crit DMG first (120%+), then Crit Rate (about 80% is a solid start), ATK, then Ailment DMG Bonus.",
+     "zh": "暴击伤害优先（120%以上），其次暴击率（约80%起步）、攻击力，最后是异常伤害加成。"
+    }
+   },
+   "partners": [
+    "soifon",
+    "kensei"
+   ],
+   "subs": [
+    "yoruichi",
+    "grimm"
+   ],
+   "tips": [
+    {
+     "en": "Bring Soi Fon: she lowers enemy Strike resistance and is the core enabler of his team.",
+     "zh": "务必带上碎蜂：她能降低敌人的打系抗性，是这套阵容的核心。"
+    },
+    {
+     "en": "Let Killing Intent fill during Rush before you Pounce. The Crit DMG buff lasts 10 s, so burst inside it.",
+     "zh": "疾驰中先攒满杀意再扑击；暴伤增益持续10秒，在此期间集中爆发。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/grimmjow-resurreccion",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/weapon-stamps",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.233leyuan.com/post-detail/2067298874459594752"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "szayel",
+   "name": {
+    "en": "Szayelaporro Granz",
+    "zh": "萨尔阿波罗"
+   },
+   "short": {
+    "en": "Szayel",
+    "zh": "萨尔"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Spirit",
+   "rel": "2026-04-24",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Spirit support. His basic attacks and counters spawn Fracciones that leave Sacrificial Materials; his special attack detonates them to give the team Intel Control buffs. Great Crit DMG support, low personal damage.",
+    "zh": "灵系支援。普攻和反击会召唤从属官并留下「祭品材料」，特殊攻击将其引爆，为全队提供「情报掌控」增益。暴伤辅助很强，自身伤害一般。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "The go-to support for Spirit teams (Ulquiorra · Resurrección, Tōshirō). On the anniversary rerun banner until 16 Dec. Skip if you don't play Spirit.",
+     "zh": "灵系队首选支援（乌尔奇奥拉 · 归刃、日番谷冬狮郎）。周年复刻池开放至12月16日。不玩灵系可跳过。"
+    }
+   },
+   "dupes": {
+    "en": "Works as a buffer at B0. Copies mostly raise his own damage and add a team Spirit DMG bonus; no guide names a must-have level.",
+    "zh": "界限0即可当辅助使用。界限主要提升他自身伤害并追加全队灵系增伤，攻略未指出必拿的界限。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Where the Wreck Next (his own, 50% weapon boost): makes Sacrificial Materials on Technique and raises team ATK after his Ultimate. Speeds up his setup a lot, but he works without it.",
+     "zh": "专属武器刻印「Where the Wreck Next」（武器属性加成50%）：战技生成祭品材料，大招后提升全队攻击。能大幅加快启动，但没有也能用。"
+    },
+    "sets": {
+     "en": "Curtain Falls set. Core stamps: Call Me Genius (his exclusive) + You're Not Worthy.",
+     "zh": "套装「Curtain Falls」。核心刻印：专属「Call Me Genius」+「You're Not Worthy」。"
+    },
+    "stats": {
+     "en": "Crit DMG first (about 170% target), then ATK (5,000 is a solid start), then Ultimate Charge Rate above 120%.",
+     "zh": "暴击伤害优先（目标约170%），其次攻击力（5000起步），再把大招充能效率堆到120%以上。"
+    }
+   },
+   "partners": [
+    "ulq-r",
+    "aizen",
+    "toshiro"
+   ],
+   "subs": [
+    "momo",
+    "orihime"
+   ],
+   "tips": [
+    {
+     "en": "His Ultimate (Resurrección) stops him from moving, dodging or countering. Use it when the boss is not about to attack.",
+     "zh": "大招进入归刃后无法移动、闪避和反击，请在Boss不出招的空档开启。"
+    },
+    {
+     "en": "Run him with Aizen and Ulquiorra · Resurrección: Chinese-server players rated this Spirit trio above the other half-anniversary teams.",
+     "zh": "推荐搭配蓝染惣右介和乌尔奇奥拉 · 归刃：国服玩家认为这支灵系队强于半周年的其他热门队伍。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/szayelaporro-granz",
+    "https://www.gacha.gg/bleach-soul-resonance/characters/szayelaporro-granz",
+    "https://www.233leyuan.com/post-detail/2067298874459594752"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mayuri",
+   "name": {
+    "en": "Mayuri Kurotsuchi",
+    "zh": "涅茧利"
+   },
+   "short": {
+    "en": "Mayuri",
+    "zh": "涅茧利"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Support",
+   "type": "Thrust",
+   "rel": "2026-03-13",
+   "tiers": {
+    "story": "T0",
+    "boss": "T0",
+    "ua": null
+   },
+   "summary": {
+    "en": "Thrust support built on poison. His Bankai stacks Poison and leaves a corrosive pool; his Technique throws a random potion (heal, slow and weaken, or poison).",
+    "zh": "以中毒为核心的突系支援。卍解会叠加中毒并留下腐蚀毒池；战技随机投出一种药剂（治疗、减速易伤或施毒）。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Fits many ailment teams (Gin, Nelliel, Ichigo · Dual Zangetsu, Soi Fon); Chinese-server players call him the most contested support. On the rerun banner until 16 Dec.",
+     "zh": "适配多支异常队（市丸银、妮莉艾露、黑崎一护 · 双刀斩月、碎蜂），国服玩家称他为最抢手的支援。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "Guides disagree: one says B0 plays fine and B4 is the most efficient step, others point to B1 or B2 (faster poison). Get him at B0 first.",
+    "zh": "攻略意见不一：有的说界限0就够用、界限4性价比最高，也有的推荐界限1或界限2（叠毒更快）。建议先拿到界限0。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Wipe Out (his own, 50% weapon boost): starts battles with full Ultimate and Spiritual Pressure and boosts the team's Ultimates. Method is the general backup.",
+     "zh": "专属武器刻印「Wipe Out」（武器属性加成50%）：开场即满大招和满灵压，并强化全队大招。通用替代为「Method」。"
+    },
+    "sets": {
+     "en": "Sample Collection set. Core stamps: Curious About You (his exclusive) + It's My Turn Now.",
+     "zh": "套装「Sample Collection」。核心刻印：专属「Curious About You」+「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Ultimate Charge Rate first (one guide aims for 230%+), then Ailment DMG Bonus and ATK%. He does not need crit.",
+     "zh": "大招充能效率优先（有攻略建议230%以上），其次异常伤害加成和攻击百分比，不需要堆暴击。"
+    }
+   },
+   "partners": [
+    "gin",
+    "nelliel",
+    "ichigo-dz"
+   ],
+   "subs": [
+    "rangiku",
+    "kisuke"
+   ],
+   "tips": [
+    {
+     "en": "Ultimate uptime is everything: frequent Ultimates keep his poison pool and team buffs running.",
+     "zh": "大招频率决定一切：大招放得越勤，毒池和全队增益覆盖越好。"
+    },
+    {
+     "en": "Stack Poison while he is on the field, then swap to your main DPS to cash in.",
+     "zh": "先让他在场上把中毒叠满，再切换主C输出。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/mayuri-kurotsuchi",
+    "https://vortexgaming.io/en/postdetail/711714",
+    "https://www.oslink.io/tw/blog/guide/mayuri-kurotsuchi-build-guide.html",
+    "https://www.233leyuan.com/post-detail/2067298874459594752"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "soifon",
+   "name": {
+    "en": "Soi Fon",
+    "zh": "碎蜂"
+   },
+   "short": {
+    "en": "Soi Fon",
+    "zh": "碎蜂"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Strike",
+   "rel": "2026-04-03",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Strike Tactic who lowers enemy Strike resistance and builds Deathmark with fast hits. The core enabler for Grimmjow · Resurrección and Yoruichi teams.",
+    "zh": "打系战术，能降低敌人打系抗性，并用快速连击叠加「死印」。是葛力姆乔 · 归刃和四枫院夜一队伍的核心。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Close to mandatory if you run Grimmjow · Resurrección or Yoruichi; much less useful outside Strike. On the rerun banner until 16 Dec.",
+     "zh": "玩葛力姆乔 · 归刃或四枫院夜一几乎必备；不玩打系则价值有限。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "One guide rates her top tier only at B6 and mid tier at B0. B4 adds more Strike-resistance shred; B6 boosts her Deathmark finisher.",
+    "zh": "有攻略认为她满界限（界限6）才是顶级，界限0为中游。界限4进一步降低打系抗性，界限6强化死印终结伤害。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Against the Restraint (her own, 50% weapon boost): +50% Spiritual Pressure and Deathmark gain from Technique, counters and special attacks.",
+     "zh": "专属武器刻印「Against the Restraint」（武器属性加成50%）：战技、反击和特殊攻击获得的灵压与死印额外提高50%。"
+    },
+    "sets": {
+     "en": "Stealth Force set.",
+     "zh": "套装「Stealth Force」。"
+    },
+    "stats": {
+     "en": "ATK (4,500 is a solid start), Crit Rate above 60%, Crit DMG above 120%. The current meta leans to an Ailment DMG hybrid with Mayuri; pure ATK/crit suits Kisuke teams.",
+     "zh": "攻击力（4500起步）、暴击率60%以上、暴击伤害120%以上。当前主流是搭配涅茧利的异常伤害混合流；纯攻击暴击流更适合浦原喜助队。"
+    }
+   },
+   "partners": [
+    "grimm-r",
+    "yoruichi",
+    "kensei"
+   ],
+   "subs": [
+    "komamura"
+   ],
+   "tips": [
+    {
+     "en": "Build her as a team enabler for Grimmjow · Resurrección first, not as a solo carry.",
+     "zh": "优先把她当作葛力姆乔 · 归刃的辅助核心来培养，而不是单独输出。"
+    },
+    {
+     "en": "With Mayuri, use his Ultimate before her burst for a smoother rotation.",
+     "zh": "搭配涅茧利时，先放涅茧利大招再让碎蜂爆发，循环更顺。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/soi-fon",
+    "https://vortexgaming.io/en/postdetail/737259",
+    "https://vortexgaming.io/en/postdetail/730266",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "nelliel",
+   "name": {
+    "en": "Nelliel Tu Odelschwanck",
+    "zh": "妮莉艾露"
+   },
+   "short": {
+    "en": "Nelliel",
+    "zh": "妮莉艾露"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Thrust",
+   "rel": "2026-02-20",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Thrust Tactic with a technical kit that needs field time. She triggers Impale often, so she shines next to Gin and other Thrust ailment units.",
+    "zh": "突系战术，操作讲究、需要较多站场时间。她能频繁触发「穿刺」，与市丸银等突系异常角色非常契合。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Strong in Thrust teams (Gin, Ichigo · Dual Zangetsu) but clunky to play. Pull if you main Thrust. On the rerun banner until 16 Dec.",
+     "zh": "在突系队（市丸银、黑崎一护 · 双刀斩月）中很强，但手感偏笨重。主玩突系再抽。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "B0 feels weak. B2 is the key step (one guide: about +20% team damage); B4 lowers the Crit Rate she needs.",
+    "zh": "界限0偏弱。界限2是关键（有攻略称全队增伤约20%）；界限4可降低所需暴击率。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Reason to Fight (her own, 50% weapon boost). Piercing Thrust is the general backup.",
+     "zh": "专属武器刻印「Reason to Fight」（武器属性加成50%）。通用替代为「Piercing Thrust」。"
+    },
+    "sets": {
+     "en": "Knight's Anthem set. Core stamp: I Will Protect You This Time (her exclusive).",
+     "zh": "套装「Knight's Anthem」。核心刻印：专属「I Will Protect You This Time」。"
+    },
+    "stats": {
+     "en": "Crit Rate, ATK%, Crit DMG; Ailment DMG for some fights. AniGacha minimums: 40% Crit Rate, 150% Crit DMG, 4,000 ATK, 150% Ultimate Charge.",
+     "zh": "暴击率、攻击百分比、暴击伤害，部分战斗可加异常伤害。AniGacha建议下限：暴击率40%、暴伤150%、攻击4000、大招充能150%。"
+    }
+   },
+   "partners": [
+    "gin",
+    "mayuri",
+    "ichigo-dz"
+   ],
+   "subs": [
+    "tosen"
+   ],
+   "tips": [
+    {
+     "en": "Stay close: enemies that move out of range break her combos.",
+     "zh": "贴近目标作战：敌人脱离范围会打断她的连招。"
+    },
+    {
+     "en": "Many of her skills scale with ATK, so don't drop ATK% for pure crit.",
+     "zh": "她不少技能按攻击力计算，不要为了暴击放弃攻击百分比。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/nelliel",
+    "https://vortexgaming.io/en/postdetail/687617",
+    "https://vortexgaming.io/en/postdetail/684876"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "aizen",
+   "name": {
+    "en": "Sōsuke Aizen",
+    "zh": "蓝染惣右介"
+   },
+   "short": {
+    "en": "Aizen",
+    "zh": "蓝染"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Traitor captain",
+    "zh": "叛逃队长"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Spirit",
+   "rel": "2025-12-19",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Spirit Tactic who builds Suppression and Enhanced Pressure, hits hard with counters and his Battlefield Skill, and anchors the best Spirit teams.",
+    "zh": "灵系战术，积累「镇压」和「强化灵压」层数，反击与战场技能伤害很高，是顶级灵系队的核心。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Anchors every top Spirit team (Ulquiorra · Resurrección, Tōshirō). On the anniversary rerun banner until 16 Dec.",
+     "zh": "所有顶级灵系队的核心（乌尔奇奥拉 · 归刃、日番谷冬狮郎）。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "B1 is the practical minimum: he starts in Complete Suppression and regains skill energy after Battlefield Skills, so his Ultimate fills much faster. B4 adds DEF penetration; B6 doubles Crit Rate on skill use.",
+    "zh": "界限1是实用底线：开场即进入完全镇压，释放战场技能后返还技能能量，大招充得更快。界限4追加无视防御，界限6释放技能时暴击率翻倍。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Before We Realized (his own, 50% weapon boost): Crit Rate, Enhanced Pressure cap up to 6, more Suppression and stronger counters. High value.",
+     "zh": "专属武器刻印「Before We Realized」（武器属性加成50%）：提供暴击率，强化灵压上限提升至6层，镇压获取更多，反击更强。价值很高。"
+    },
+    "sets": {
+     "en": "Immeasurable Gap: boosts Spirit and Battlefield Skill damage, and teammates' next counters hit harder. Core stamps: Unrivaled (his exclusive) + Back-to-Back Combat.",
+     "zh": "套装「Immeasurable Gap」：提升灵系和战场技能伤害，并强化队友接下来的反击。核心刻印：专属「Unrivaled」+「Back-to-Back Combat」。"
+    },
+    "stats": {
+     "en": "ATK, Crit Rate and Crit DMG. He scales with Spirit damage.",
+     "zh": "攻击力、暴击率、暴击伤害。他吃灵系增伤。"
+    }
+   },
+   "partners": [
+    "ulq-r",
+    "szayel",
+    "toshiro"
+   ],
+   "subs": [
+    "rukia"
+   ],
+   "tips": [
+    {
+     "en": "Practise counters: his weapon stamp and set both reward them.",
+     "zh": "多练反击：他的武器刻印和套装都强化反击收益。"
+    },
+    {
+     "en": "Best trio: Aizen + Ulquiorra · Resurrección + Szayelaporro. Budget version: Aizen + Tōshirō + Momo.",
+     "zh": "最佳组合：蓝染惣右介 + 乌尔奇奥拉 · 归刃 + 萨尔阿波罗。平民版：蓝染惣右介 + 日番谷冬狮郎 + 雏森桃。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/sosuke-aizen",
+    "https://lootbar.gg/blog/en/aizen-build-guide-in-bleach-soul-resonance.html",
+    "https://vortexgaming.io/en/postdetail/621349",
+    "https://www.233leyuan.com/post-detail/2067298874459594752"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "kenpachi",
+   "name": {
+    "en": "Kenpachi Zaraki",
+    "zh": "更木剑八"
+   },
+   "short": {
+    "en": "Kenpachi",
+    "zh": "剑八"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Slash",
+   "rel": "2026-01-30",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Slash DPS who builds Frenzy from hits, counters and skills, then cashes it in with heavy special attacks. Has been buffed since launch.",
+    "zh": "斩系输出，通过攻击、反击和技能积累「狂热」，再用重型特殊攻击一口气打出。上线后获得过加强。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Solid Slash DPS, but Ichigo · Full Hollowfication now leads Slash teams, and Kenpachi needs B2 to feel complete. On the rerun banner until 16 Dec.",
+     "zh": "斩系输出表现稳定，但目前斩系队以黑崎一护 · 完全虚化为首，且剑八需要界限2才完整。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "Aim for B2: two guides say it unlocks his crit and special-attack scaling. One guide calls B6 his strongest level.",
+    "zh": "目标界限2：两份攻略都认为它解锁了暴击和特殊攻击的成长。另有攻略认为界限6最强。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Blade of Lament (his own, 50% weapon boost): refunds 1 Frenzy when a special attack's last hit lands and adds a bonus hit on crits. Sundering Slash is the general backup.",
+     "zh": "专属武器刻印「Blade of Lament」（武器属性加成50%）：特殊攻击最后一击命中返还1点狂热，暴击时追加一段伤害。通用替代为「Sundering Slash」。"
+    },
+    "sets": {
+     "en": "AniGacha: Ready To Go set (other guides vary). Core stamp: Fight to the Death (his exclusive).",
+     "zh": "AniGacha推荐套装「Ready To Go」（其他攻略说法不一）。核心刻印：专属「Fight to the Death」。"
+    },
+    "stats": {
+     "en": "Targets: 40% Crit Rate, 150% Crit DMG, 4,500 ATK, 80% Ailment DMG Bonus.",
+     "zh": "目标：暴击率40%、暴伤150%、攻击4500、异常伤害加成80%。"
+    }
+   },
+   "skills": {
+    "en": "Ultimate > Technique > Basic Attack (one guide).",
+    "zh": "大招 > 战技 > 普攻（单一攻略）。"
+   },
+   "partners": [
+    "kisuke-bk",
+    "ichigo-ih",
+    "yachiru"
+   ],
+   "subs": [
+    "ichigo-bk"
+   ],
+   "tips": [
+    {
+     "en": "Yachiru's Spectate and Inspiration buffs are 1.5x stronger when Kenpachi is on the team: a cheap second support.",
+     "zh": "队伍里有剑八时，草鹿八千流的「观战」和「鼓舞」增益提升至1.5倍，是便宜好用的第二辅助。"
+    },
+    {
+     "en": "Time his Ultimate to finish just before Kisuke's buffs run out.",
+     "zh": "让剑八的大招在浦原喜助增益结束前打完。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/kenpachi-zaraki",
+    "https://vortexgaming.io/en/postdetail/666020",
+    "https://vortexgaming.io/en/postdetail/664576",
+    "https://www.ldplayer.net/weblog/bleach-soul-resonance-kisuke-urahara-bankai-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "toshiro",
+   "name": {
+    "en": "Tōshirō Hitsugaya",
+    "zh": "日番谷冬狮郎"
+   },
+   "short": {
+    "en": "Tōshirō",
+    "zh": "冬狮郎"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Spirit",
+   "rel": "2025-12-05",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "Spirit DPS who stacks Ice Blossoms in Bankai and spends them on his Ultimate. Can freeze enemies and works best next to Aizen.",
+    "zh": "灵系输出，卍解状态下叠加「冰花」，再用大招一并打出。可冰冻敌人，与蓝染惣右介搭配最佳。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Fine Spirit DPS, but current lists rank him below Ulquiorra · Resurrección. Pull if you like him or already have Aizen. On the rerun banner until 16 Dec.",
+     "zh": "灵系输出尚可，但目前排名低于乌尔奇奥拉 · 归刃。喜欢他或已有蓝染惣右介再抽。周年复刻池开放至12月16日。"
+    }
+   },
+   "dupes": {
+    "en": "B1 (+25% damage, 3 Ice Blossoms on entering Bankai) and B2 (+20% Crit Rate for 8 s after Technique or counter) are the essential copies.",
+    "zh": "界限1（伤害+25%，进入卍解获得3朵冰花）和界限2（战技或反击后8秒内暴击率+20%）是必拿的两级。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Crimson Ice Dragon (his own, 50% weapon boost): Crit Rate, and his Bankai basic attacks can't be interrupted. Most guides call it essential, but Chanting Spirit works.",
+     "zh": "专属武器刻印「Crimson Ice Dragon」（武器属性加成50%）：提供暴击率，卍解普攻不会被打断。多数攻略认为必备，「Chanting Spirit」也能凑合。"
+    },
+    "sets": {
+     "en": "World Conquest set. Core stamps: Floating Ice Bloom (his exclusive; Ice Blossom cap 8 → 12) + Rushing into Danger.",
+     "zh": "套装「World Conquest」。核心刻印：专属「Floating Ice Bloom」（冰花上限8→12）+「Rushing into Danger」。"
+    },
+    "stats": {
+     "en": "Targets: 50% Crit Rate, 150% Crit DMG, 4,500 ATK, 130% Ultimate Charge.",
+     "zh": "目标：暴击率50%、暴伤150%、攻击4500、大招充能130%。"
+    }
+   },
+   "skills": {
+    "en": "Passive first, then Ultimate, then Basic Attack. Technique and Counter last.",
+    "zh": "先升被动，再升大招和普攻，战技和反击放最后。"
+   },
+   "partners": [
+    "aizen",
+    "szayel"
+   ],
+   "subs": [
+    "ulq"
+   ],
+   "tips": [
+    {
+     "en": "Rotation: enter Bankai, fill Ice Blossoms, then fire the Ultimate before the window runs out.",
+     "zh": "循环：开卍解，叠满冰花，在时限结束前放出大招。"
+    },
+    {
+     "en": "Budget team: Aizen or Rukia plus Momo.",
+     "zh": "平民配队：蓝染惣右介或朽木露琪亚，再加雏森桃。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://mobi.gg/en/tips/bleach-soul-resonance-toshiro-build/",
+    "https://anigacha.com/bleach-soul-resonance/characters/toshiro-hitsugaya",
+    "https://www.ldplayer.net/blog/bleach-soul-resonance-toshiro-build-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "gin",
+   "name": {
+    "en": "Gin Ichimaru",
+    "zh": "市丸银"
+   },
+   "short": {
+    "en": "Gin",
+    "zh": "市丸银"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Traitor captain",
+    "zh": "叛逃队长"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Thrust",
+   "rel": "2026-01-09",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Thrust ailment DPS. His hits (and his teammates') fill Impale on the enemy; at 100 it bursts and gives him Technique Points that power up his Technique.",
+    "zh": "突系异常输出。他和队友的攻击都会为敌人累积「穿刺」值，满100时爆发，并返还技能点强化他的战技。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Guides are split (S tier vs 'not recommended'). Needs Mayuri and good ailment gear. Not in the anniversary limited pool.",
+     "zh": "攻略评价两极（有的给S级，有的不推荐）。需要涅茧利和较好的异常装备。不在周年限定复刻池中。"
+    }
+   },
+   "dupes": {
+    "en": "B1 gives a head start on Technique Points; B2 adds stacking Crit DMG. Guides disagree on where his team Ailment DMG boost sits.",
+    "zh": "界限1开场预存技能点；界限2追加可叠加的暴击伤害。全队异常增伤位于哪一级界限，各攻略说法不一。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "The Fastest Zanpakuto (his own, 50% weapon boost): stacking damage buff from Impale triggers and a special counter after 3 triggers.",
+     "zh": "专属武器刻印「The Fastest Zanpakuto」（武器属性加成50%）：触发穿刺可叠加增伤，触发3次后追加特殊反击。"
+    },
+    "sets": {
+     "en": "Mocking Visage set. Core stamps: Butō Renjin (his exclusive) + Complicated Mood.",
+     "zh": "套装「Mocking Visage」。核心刻印：专属「Butō Renjin」+「Complicated Mood」。"
+    },
+    "stats": {
+     "en": "Ailment DMG Bonus first (100–150%), then ATK and Crit Rate (about 50%).",
+     "zh": "异常伤害加成优先（100%–150%），其次攻击力和暴击率（约50%）。"
+    }
+   },
+   "partners": [
+    "mayuri",
+    "nelliel",
+    "tosen"
+   ],
+   "subs": [
+    "ikkaku"
+   ],
+   "tips": [
+    {
+     "en": "Teammates' attacks also fill Impale, so his burst stays ready while he is off the field.",
+     "zh": "队友攻击也会累积穿刺值，市丸银不在场时爆发也能随时就绪。"
+    },
+    {
+     "en": "Gear-hungry with a complex rotation: build him only if you commit to Thrust.",
+     "zh": "吃装备、循环复杂：确定主玩突系再培养。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/gin-ichimaru",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html",
+    "https://lootbar.gg/blog/en/gin-character-guide-in-bleach-soul-resonance.html",
+    "https://vortexgaming.io/en/postdetail/718917"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "yoruichi",
+   "name": {
+    "en": "Yoruichi Shihōin",
+    "zh": "四枫院夜一"
+   },
+   "short": {
+    "en": "Yoruichi",
+    "zh": "夜一"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Urahara Shop",
+    "zh": "浦原商店"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Strike",
+   "rel": "",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "Fast Strike DPS. Chains Flash Step, Hakuda combos and Anken to build Thunder Seal, then bursts in Shunko form from her Ultimate.",
+    "zh": "高速打系输出。用瞬步、白打连击和暗剑积累「雷印」，再用大招进入瞬哄形态爆发。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Easy, strong Strike DPS that guides rated higher in December 2026. Check your roster first: she was given free during Soi Fon's release.",
+     "zh": "上手简单的强力打系输出，12月攻略上调了评价。先看看角色列表：碎蜂上线期间曾免费赠送过她。"
+    }
+   },
+   "dupes": {
+    "en": "No guide names a must-have level. Copies add Spiritual Pressure on dodge, a higher Thunder Seal cap and Crit DMG on perfect dodges.",
+    "zh": "攻略未指出必拿界限。界限会带来闪避回灵压、更高的雷印上限，以及完美闪避后的暴伤加成。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Hakuda and Kido (her own, 50% weapon boost). Power Strike is the general backup.",
+     "zh": "专属武器刻印「Hakuda and Kido」（武器属性加成50%）。通用替代为「Power Strike」。"
+    },
+    "sets": {
+     "en": "Midnight Specter set. Core stamps: Raging Thunder (her exclusive: full Ultimate on entry, +5 s Shunko) + Gather Up! Thirteen Court Guard Squads.",
+     "zh": "套装「Midnight Specter」。核心刻印：专属「Raging Thunder」（入场满大招，瞬哄延长5秒）+「Gather Up! Thirteen Court Guard Squads」。"
+    },
+    "stats": {
+     "en": "Main stats Strike DMG Bonus, Crit DMG and ATK% (pieces I–III). Substats: Crit Rate, Crit DMG, ATK%, Ultimate Charge Rate.",
+     "zh": "主属性依次选打系增伤、暴击伤害、攻击百分比（I–III号位）。副属性：暴击率、暴击伤害、攻击百分比、大招充能效率。"
+    }
+   },
+   "partners": [
+    "soifon",
+    "kensei"
+   ],
+   "subs": [
+    "grimm"
+   ],
+   "tips": [
+    {
+     "en": "Save her Ultimate for burst windows: Shunko raises her attack and speed.",
+     "zh": "把大招留到爆发窗口：瞬哄会提高她的攻击和速度。"
+    },
+    {
+     "en": "Pair her with Soi Fon: the Strike-resistance shred and their combo synergy lift her damage.",
+     "zh": "与碎蜂同队：降打系抗性加上两人的联动，能明显提高她的伤害。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/yoruichi-shihoin",
+    "https://www.lootbar.com/blog/en/bleach-soul-resonance-soi-fon-build-guide.html",
+    "https://vortexgaming.io/en/postdetail/730422",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "byakuya",
+   "name": {
+    "en": "Byakuya Kuchiki",
+    "zh": "朽木白哉"
+   },
+   "short": {
+    "en": "Byakuya",
+    "zh": "白哉"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Slash",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "Standard SSR Slash Tactic. Slow to set up: his skills need stacks before they hit hard, and his team buffs are weak.",
+    "zh": "常驻SSR斩属性战术。启动慢，技能要先叠层才有伤害，给队友的增益也偏弱。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Low on current lists. Don't spend a selector on him; Inner Hollow Ichigo is the Slash Tactic to get.",
+     "zh": "当前榜单靠后，别用自选券选他；斩队战术位首选一护·内在的虚。"
+    }
+   },
+   "partners": [
+    "ichigo-bk",
+    "kisuke"
+   ],
+   "subs": [
+    "rukia"
+   ],
+   "tips": [
+    {
+     "en": "Chinese players report much higher Slash-team damage after swapping him for Inner Hollow Ichigo.",
+     "zh": "国服玩家反馈，斩队把他换成一护·内在的虚后伤害大幅提升。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.233leyuan.com/post-detail/2066423044670091264"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "tosen",
+   "name": {
+    "en": "Kaname Tōsen",
+    "zh": "东仙要"
+   },
+   "short": {
+    "en": "Tōsen",
+    "zh": "东仙要"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Traitor captain",
+    "zh": "叛逃队长"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Thrust",
+   "rel": "",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "Standard SSR Thrust Tactic. His Battlefield Skill fires when a Thrust ally deals damage and boosts the team's Thrust damage; he also applies Wounds.",
+    "zh": "常驻SSR突属性战术。突属性队友造成伤害时触发其战场技能，提升全队突属性伤害；还能施加伤痕。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "A solid standard pick for Thrust teams, but limited Tactics such as Nelliel are stronger.",
+     "zh": "突队可靠的常驻选择，但妮莉艾露等限定战术更强。"
+    }
+   },
+   "partners": [
+    "ikkaku",
+    "rangiku",
+    "gin"
+   ],
+   "subs": [
+    "uryu"
+   ],
+   "tips": [
+    {
+     "en": "Battlefield Skill: +30% Thrust DMG for the team for 10 s. Keep the whole team Thrust so it triggers often.",
+     "zh": "战场技能：全队突属性伤害+30%，持续10秒。全队尽量都用突属性，触发更频繁。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.mumuplayer.com/blog/bleach-soul-resonance-kaname-tosen-build-strategy-guide.html",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "komamura",
+   "name": {
+    "en": "Sajin Komamura",
+    "zh": "狛村左阵"
+   },
+   "short": {
+    "en": "Komamura",
+    "zh": "狛村"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Tactic",
+   "type": "Strike",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "Standard SSR Strike Tactic. Attacks from off-field when Strike allies finish a combo or use a Technique; adds shields and lowers enemy Strike RES. Low own damage.",
+    "zh": "常驻SSR打属性战术。打属性队友打完连段或放技能时在场外出手，还能给护盾、降低敌人打属性抗性。自身伤害偏低。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Useful Strike Tactic if you lack Soi Fon; not worth chasing.",
+     "zh": "没有碎蜂时可用的打属性战术，不必刻意追。"
+    }
+   },
+   "partners": [
+    "yoruichi",
+    "kensei",
+    "chad"
+   ],
+   "subs": [
+    "rukia"
+   ],
+   "tips": [
+    {
+     "en": "Pair him with fast Strike attackers such as Yoruichi so his off-field hits trigger often.",
+     "zh": "搭配夜一等出手快的打属性角色，场外攻击触发更频繁。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/bleach-soul-resonance-tier-list.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ikkaku",
+   "name": {
+    "en": "Ikkaku Madarame",
+    "zh": "斑目一角"
+   },
+   "short": {
+    "en": "Ikkaku",
+    "zh": "一角"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SSR",
+   "role": "Assault",
+   "type": "Thrust",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "Standard SSR Thrust Assault. Close-range burst: his Ultimate enters Bankai for a short time and can end in a big finisher. Best against groups.",
+    "zh": "常驻SSR突属性强攻。近战爆发型，必杀技进入卍解一段时间，可收尾放出大招。打群怪最强。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Good early Thrust damage for free players; limited Assaults outclass him later.",
+     "zh": "零氪前期不错的突属性输出，后期被限定强攻超越。"
+    }
+   },
+   "partners": [
+    "tosen",
+    "rangiku",
+    "kisuke"
+   ],
+   "subs": [
+    "renji"
+   ],
+   "tips": [
+    {
+     "en": "His Ultimate gives 14 s of Bankai; press it again before it ends to fire the finisher.",
+     "zh": "必杀技进入卍解14秒，结束前再按一次放出收尾大招。"
+    },
+    {
+     "en": "His passive damage grows with nearby enemies, so he shines in wave stages.",
+     "zh": "被动随身边敌人数量增伤，适合多波次关卡。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.233leyuan.com/post-detail/2049730558878818304",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "stark",
+   "name": {
+    "en": "Coyote Stark",
+    "zh": "柯雅泰·史塔克"
+   },
+   "short": {
+    "en": "Stark",
+    "zh": "史塔克"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SR+",
+   "role": "Assault",
+   "type": "Finesse",
+   "rel": "2026-12-09",
+   "tiers": {
+    "story": null,
+    "boss": null,
+    "ua": null
+   },
+   "summary": {
+    "en": "Upcoming SR+ Finesse DPS for close-to-mid range. Builds Spiritual Pressure with basic attacks and Technique; at 3 points his Technique is enhanced.",
+    "zh": "即将上线的SR+技系输出，偏近中距离。普攻和战技积累灵压，满3点后战技得到强化。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "AniGacha's team builder already ranks his Finesse teams first, including a cheap one. Global release around 9 Dec; check early reviews first.",
+     "zh": "AniGacha的配队工具已把他的技系队排在首位，其中包括平民队。国际服预计12月9日左右上线，先看看首批评测。"
+    }
+   },
+   "stamps": {
+    "signature": {
+     "en": "Time to Get Serious (his own, 50% weapon boost). Effect details not yet confirmed for global.",
+     "zh": "专属武器刻印「Time to Get Serious」（武器属性加成50%）。国际服效果细节尚未确认。"
+    }
+   },
+   "partners": [
+    "uryu-v",
+    "candice"
+   ],
+   "tips": [
+    {
+     "en": "Weave basic attacks and Technique to reach 3 Spiritual Pressure, then use the enhanced Technique.",
+     "zh": "普攻和战技穿插使用，攒满3点灵压后释放强化战技。"
+    },
+    {
+     "en": "Budget team: Rukia and Orihime can stand in for Vollständig Uryū and Candice.",
+     "zh": "平民配队：朽木露琪亚和井上织姬可代替石田雨龙 · 完圣体和嘉蒂丝。"
+    }
+   ],
+   "conf": "cn-server",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ulq",
+   "name": {
+    "en": "Ulquiorra Cifer",
+    "zh": "乌尔奇奥拉"
+   },
+   "short": {
+    "en": "Ulquiorra",
+    "zh": "乌尔"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SR+",
+   "role": "Assault",
+   "type": "Spirit",
+   "rel": "",
+   "tiers": {
+    "story": "T1",
+    "boss": "T1",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR+ Spirit Assault. Rated surprisingly high for a non-SSR (AniGacha T1, A in aggregate lists). How to get him now is unclear.",
+    "zh": "SR+灵属性强攻。作为非SSR评价意外地高（AniGacha T1，综合榜A级）。目前获取途径不明。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "One of the best non-SSR units. If you own him, he is worth building.",
+     "zh": "最强的非SSR角色之一，有的话值得培养。"
+    }
+   },
+   "partners": [
+    "rukia",
+    "momo",
+    "aizen"
+   ],
+   "subs": [
+    "ururu"
+   ],
+   "tips": [
+    {
+     "en": "Use him as a budget Spirit carry: AniGacha's F2P Spirit teams pair a Spirit Assault with Rukia and Momo.",
+     "zh": "可当平民灵队主C：AniGacha的零氪灵队都是灵属性强攻搭配露琪亚和雏森桃。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "grimm",
+   "name": {
+    "en": "Grimmjow Jaegerjaquez",
+    "zh": "葛力姆乔"
+   },
+   "short": {
+    "en": "Grimmjow",
+    "zh": "葛力姆乔"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Espada",
+    "zh": "十刃"
+   },
+   "rar": "SR+",
+   "role": "Assault",
+   "type": "Strike",
+   "rel": "",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR+ Strike Assault, the game's first SR+. Marks enemies, then detonates the marks to power his Strike damage. Copies came from events and the battle pass.",
+    "zh": "SR+打属性强攻，游戏首个SR+角色。给敌人挂破坏印记再引爆，强化打属性伤害。曾通过活动和战令发放。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Fine budget Strike damage if you own him; the Resurrección version is far stronger.",
+     "zh": "有的话是不错的平民打属性输出；归刃版强得多。"
+    }
+   },
+   "partners": [
+    "soifon",
+    "kisuke",
+    "kensei"
+   ],
+   "subs": [
+    "chad"
+   ],
+   "tips": [
+    {
+     "en": "Technique, Ultimate and counters add Destruction Marks; in his Ultimate form, perfect dodges stack extra Strike DMG.",
+     "zh": "技能、必杀技和反击会挂破坏印记；必杀形态下完美闪避可叠加打属性增伤。"
+    },
+    {
+     "en": "Soi Fon is his best partner: she lowers enemy Strike RES.",
+     "zh": "碎蜂是他最好的搭档，能降低敌人打属性抗性。"
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "rukia",
+   "name": {
+    "en": "Rukia Kuchiki",
+    "zh": "朽木露琪亚"
+   },
+   "short": {
+    "en": "Rukia",
+    "zh": "露琪亚"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Tactic",
+   "type": "Spirit",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Spirit Tactic with freeze control. Her Battlefield Skill raises all allies' damage, so she fits almost any budget team.",
+    "zh": "SR灵属性战术，带冰冻控制。战场技能提升全体队友伤害，几乎能放进任何平民队。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Not worth Jade, but very worth levelling: she is the Tactic in most F2P teams.",
+     "zh": "不值得花灵玉抽，但很值得培养：多数零氪队的战术位都是她。"
+    }
+   },
+   "partners": [
+    "stark",
+    "orihime",
+    "momo",
+    "ichigo-sk"
+   ],
+   "subs": [
+    "uryu"
+   ],
+   "tips": [
+    {
+     "en": "AniGacha's F2P teams use her as the Tactic for Stark, Resurrección Ulquiorra and Candice.",
+     "zh": "AniGacha的零氪队里，史塔克、乌尔奇奥拉·归刃、嘉蒂丝队的战术位都是她。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/",
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "orihime",
+   "name": {
+    "en": "Orihime Inoue",
+    "zh": "井上织姬"
+   },
+   "short": {
+    "en": "Orihime",
+    "zh": "织姬"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SR",
+   "role": "Support",
+   "type": "Spirit",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Spirit Support. Gives shields and heals with her Ultimate; little damage boost, but makes new teams far more forgiving.",
+    "zh": "SR灵属性支援。提供护盾，必杀技可治疗；增伤不多，但让新队伍容错高很多。"
+   },
+   "pull": {
+    "verdict": "optional",
+    "why": {
+     "en": "Handy healer when a stage keeps wiping your team; swap her for a damage support once you can.",
+     "zh": "关卡总是团灭时很好用的奶妈；有条件再换成增伤辅助。"
+    }
+   },
+   "partners": [
+    "rukia",
+    "stark",
+    "ichigo-sk"
+   ],
+   "subs": [
+    "momo"
+   ],
+   "tips": [
+    {
+     "en": "AniGacha's budget Stark team uses her as the Support next to Rukia.",
+     "zh": "AniGacha的平民史塔克队用她搭配露琪亚当支援。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "uryu",
+   "name": {
+    "en": "Uryū Ishida",
+    "zh": "石田雨龙"
+   },
+   "short": {
+    "en": "Uryū",
+    "zh": "雨龙"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SR",
+   "role": "Tactic",
+   "type": "Thrust",
+   "rel": "",
+   "tiers": {
+    "story": "T3",
+    "boss": "T3",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Thrust Tactic with ranged attacks. Early-game filler; launch guides used him as ranged damage in starter teams.",
+    "zh": "SR突属性战术，远程攻击。前期过渡角色；开服攻略曾把他当新手队的远程输出。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Near the bottom of current lists; use him only until you have Rukia or Tosen.",
+     "zh": "当前榜单接近垫底，有露琪亚或东仙要后就换下。"
+    }
+   },
+   "partners": [
+    "tosen",
+    "rukia",
+    "orihime"
+   ],
+   "subs": [
+    "rukia"
+   ],
+   "tips": [
+    {
+     "en": "Don't spend rare materials on him; he is a stopgap Tactic.",
+     "zh": "别给他用稀有材料，他只是过渡的战术位。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "chad",
+   "name": {
+    "en": "Yasutora Sado",
+    "zh": "茶渡泰虎"
+   },
+   "short": {
+    "en": "Chad",
+    "zh": "茶渡"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Karakura",
+    "zh": "空座町"
+   },
+   "rar": "SR",
+   "role": "Assault",
+   "type": "Strike",
+   "rel": "",
+   "tiers": {
+    "story": "T4",
+    "boss": "T4",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Strike Assault. Sturdy early-game melee filler; near the bottom of current lists.",
+    "zh": "SR打属性强攻。前期耐打的近战过渡角色，当前榜单接近垫底。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Replace him with any better Strike Assault, such as Yoruichi or Grimmjow.",
+     "zh": "有更好的打属性强攻（如夜一、葛力姆乔）就换掉。"
+    }
+   },
+   "partners": [
+    "komamura",
+    "kensei",
+    "orihime"
+   ],
+   "subs": [
+    "grimm"
+   ],
+   "tips": [
+    {
+     "en": "AniGacha's budget Strike team runs him with Komamura and Kensei Bankai (Kensei is in the anniversary limited selector).",
+     "zh": "AniGacha的平民打队用他搭配狛村左阵和六车拳西·卍解（拳西可从周年限定自选中领取）。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "renji",
+   "name": {
+    "en": "Renji Abarai",
+    "zh": "阿散井恋次"
+   },
+   "short": {
+    "en": "Renji",
+    "zh": "恋次"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Assault",
+   "type": "Thrust",
+   "rel": "",
+   "tiers": {
+    "story": "T4",
+    "boss": "T4",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Thrust Assault with wide sweeping attacks. Fine for clearing early waves; outclassed later.",
+    "zh": "SR突属性强攻，大范围横扫攻击。前期清小怪还行，后期被淘汰。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Bottom-tier now. Move to Ikkaku or a limited Thrust Assault when you can.",
+     "zh": "目前垫底，有条件就换斑目一角或限定突属性强攻。"
+    }
+   },
+   "partners": [
+    "tosen",
+    "rangiku",
+    "rukia"
+   ],
+   "subs": [],
+   "tips": [
+    {
+     "en": "Use him only to clear early wave stages; don't spend rare materials on him.",
+     "zh": "只用来清前期多波次关卡，别给他用稀有材料。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "rangiku",
+   "name": {
+    "en": "Rangiku Matsumoto",
+    "zh": "松本乱菊"
+   },
+   "short": {
+    "en": "Rangiku",
+    "zh": "乱菊"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Support",
+   "type": "Thrust",
+   "rel": "",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Thrust Support. Her Ultimate raises the team's Thrust damage, and her hits help trigger Tosen's Battlefield Skill.",
+    "zh": "SR突属性支援。必杀技提升全队突属性伤害，她的攻击也能帮东仙要触发战场技能。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "The best cheap Thrust support; worth levelling if you run Thrust.",
+     "zh": "最实惠的突属性辅助，玩突队就值得培养。"
+    }
+   },
+   "partners": [
+    "tosen",
+    "gin",
+    "ikkaku"
+   ],
+   "subs": [],
+   "tips": [
+    {
+     "en": "Guides call Gin + Tosen + Rangiku a 'Thrust trinity'. Mayuri is the upgrade for her slot later.",
+     "zh": "攻略把市丸银+东仙要+松本乱菊称为突队三件套。后期可把她换成涅茧利。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "yachiru",
+   "name": {
+    "en": "Yachiru Kusajishi",
+    "zh": "草鹿八千流"
+   },
+   "short": {
+    "en": "Yachiru",
+    "zh": "八千流"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Support",
+   "type": "Slash",
+   "rel": "",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Slash Support, free from the day-2 login. Her Ultimate gives the team +10% Slash DMG for 6 s: the best free Slash support.",
+    "zh": "SR斩属性支援，第2天登录免费赠送。必杀技给全队斩属性伤害+10%，持续6秒，是斩队最好的免费辅助。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "Free, and still used in budget teams even next to Full Hollowfication Ichigo.",
+     "zh": "免费，而且搭配一护·完全虚化的平民队也在用她。"
+    }
+   },
+   "partners": [
+    "ichigo-fh",
+    "kisuke-bk",
+    "mayuri",
+    "ichigo-sk"
+   ],
+   "subs": [],
+   "tips": [
+    {
+     "en": "AniGacha suggests about 180% Ultimate Charge from stamps so her buff is up often.",
+     "zh": "AniGacha建议刻印凑到约180%必杀充能，让增益尽量常驻。"
+    },
+    {
+     "en": "Swap out within 3 s after a Technique or counter to trigger her off-field follow-up.",
+     "zh": "放完技能或反击后3秒内换人，可触发她的场外追击。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/characters/yachiru-kusajishi",
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://lootbar.gg/blog/en/bleach-soul-resonance-yachiru-build-guide-best-strength-build-and-strategy.html",
+    "https://www.taptap.cn/moment/741039861321958250"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "momo",
+   "name": {
+    "en": "Momo Hinamori",
+    "zh": "雏森桃"
+   },
+   "short": {
+    "en": "Momo",
+    "zh": "雏森"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Support",
+   "type": "Spirit",
+   "rel": "2025-12-05",
+   "tiers": {
+    "story": "T2",
+    "boss": "T2",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Spirit Support. Builds Insight stacks that raise team ATK and Spirit DMG, and snares enemies with Kidō so allies can burst them.",
+    "zh": "SR灵属性支援。叠加洞察层数提升全队攻击和灵属性伤害，并用鬼道束缚敌人，方便队友爆发。"
+   },
+   "pull": {
+    "verdict": "good",
+    "why": {
+     "en": "The go-to cheap Spirit support; AniGacha's F2P Spirit teams all use her.",
+     "zh": "首选的平价灵属性辅助，AniGacha的零氪灵队都用她。"
+    }
+   },
+   "partners": [
+    "toshiro",
+    "rukia",
+    "aizen",
+    "ulq-r"
+   ],
+   "subs": [
+    "orihime"
+   ],
+   "tips": [
+    {
+     "en": "Open with her Technique to set the snare and start Insight stacks before your carry swaps in.",
+     "zh": "开局先放技能布下束缚、叠洞察，再换主C进场。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://mobi.gg/en/tips/bleach-soul-resonance-toshiro-build/",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "nemu",
+   "name": {
+    "en": "Nemu Kurotsuchi",
+    "zh": "涅音梦"
+   },
+   "short": {
+    "en": "Nemu",
+    "zh": "音梦"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Gotei 13",
+    "zh": "护廷十三队"
+   },
+   "rar": "SR",
+   "role": "Support",
+   "type": "Strike",
+   "rel": "",
+   "tiers": {
+    "story": "T4",
+    "boss": "T4",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Strike Support. Switches stances to give the active ally ATK or DEF, and her Ultimate boosts team Strike DMG. Weak today.",
+    "zh": "SR打属性支援。切换姿态为在场队友加攻击或防御，必杀技提升全队打属性伤害。目前偏弱。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Bottom-tier; Kensei Bankai is the Strike support to aim for.",
+     "zh": "垫底水平；打属性辅助应以六车拳西·卍解为目标。"
+    }
+   },
+   "partners": [
+    "komamura",
+    "chad",
+    "grimm"
+   ],
+   "subs": [],
+   "tips": [
+    {
+     "en": "Only a stopgap for Strike teams until you get Kensei (anniversary limited selector).",
+     "zh": "只是打队的过渡，拿到拳西（周年限定自选）前用一用。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "ururu",
+   "name": {
+    "en": "Ururu Tsumugiya",
+    "zh": "䌷屋雨"
+   },
+   "short": {
+    "en": "Ururu",
+    "zh": "小雨"
+   },
+   "vr": {
+    "en": "",
+    "zh": ""
+   },
+   "fac": {
+    "en": "Urahara Shop",
+    "zh": "浦原商店"
+   },
+   "rar": "SR",
+   "role": "Assault",
+   "type": "Spirit",
+   "rel": "",
+   "tiers": {
+    "story": "T4",
+    "boss": "T4",
+    "ua": null
+   },
+   "summary": {
+    "en": "SR Spirit Assault, free from the main story. Leaves a burning area, then switches to rapid ranged fire.",
+    "zh": "SR灵属性强攻，主线剧情免费获得。先留下燃烧区域，再切换成远程速射。"
+   },
+   "pull": {
+    "verdict": "skip",
+    "why": {
+     "en": "Free story unit near the bottom of lists; early Spirit filler only.",
+     "zh": "剧情免费角色，榜单接近垫底，只是前期灵属性过渡。"
+    }
+   },
+   "partners": [
+    "rukia",
+    "momo"
+   ],
+   "subs": [],
+   "tips": [
+    {
+     "en": "Fine for early Spirit stages if you lack Tōshirō or Ulquiorra; don't invest rare materials.",
+     "zh": "没有冬狮郎或乌尔奇奥拉时，可在前期灵属性关卡用；别投入稀有材料。"
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ],
+   "checked": "2026-12-04"
+  }
+ ],
+ "teams": [
+  {
+   "id": "slash-hollow",
+   "name": {
+    "en": "Slash: Hollow Ichigo core",
+    "zh": "斩队：虚化一护核心"
+   },
+   "type": "Slash",
+   "mode": "boss",
+   "units": [
+    "ichigo-ih",
+    "ichigo-fh",
+    "kisuke-bk"
+   ],
+   "subs": {
+    "ichigo-fh": [
+     "ichigo-bk",
+     "kenpachi"
+    ],
+    "kisuke-bk": [
+     "kisuke",
+     "yachiru"
+    ]
+   },
+   "why": {
+    "en": "AniGacha's top Slash team. Inner Hollow Ichigo's Battlefield Skill and Kisuke Bankai's ATK buffs power Full Hollowfication Ichigo.",
+    "zh": "AniGacha排名最高的斩队。一护·内在的虚的战场技能和浦原喜助·卍解的攻击增益，全力支撑一护·完全虚化输出。"
+   },
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/"
+   ]
+  },
+  {
+   "id": "finesse-quincy",
+   "name": {
+    "en": "Finesse: Quincy trio",
+    "zh": "技队：灭却师三人组"
+   },
+   "type": "Finesse",
+   "mode": "boss",
+   "units": [
+    "uryu-v",
+    "bambietta",
+    "candice"
+   ],
+   "subs": {
+    "bambietta": [
+     "stark"
+    ]
+   },
+   "why": {
+    "en": "All three are top-rated Finesse units: Vollständig Uryū brings the Battlefield Skill, Candice the buffs. From 9 Dec, AniGacha rates SR+ Stark in Bambietta's slot even higher.",
+    "zh": "三人都是顶级技属性角色：石田雨龙·完圣体提供战场技能，嘉蒂丝负责增益。12月9日起，AniGacha把SR+史塔克放在邦比爱塔的位置，评价更高。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list"
+   ]
+  },
+  {
+   "id": "strike-kensei",
+   "name": {
+    "en": "Strike: Kensei + Grimmjow",
+    "zh": "打队：拳西+葛力姆乔"
+   },
+   "type": "Strike",
+   "mode": "boss",
+   "units": [
+    "soifon",
+    "grimm-r",
+    "kensei"
+   ],
+   "subs": {
+    "grimm-r": [
+     "yoruichi",
+     "grimm"
+    ],
+    "soifon": [
+     "komamura"
+    ]
+   },
+   "why": {
+    "en": "Kensei Bankai cuts teammates' cooldowns for each Strike ally, and Soi Fon lowers enemy Strike RES for Grimmjow's burst.",
+    "zh": "六车拳西·卍解按打属性队友数量缩短全队冷却；碎蜂降低敌人打属性抗性，帮葛力姆乔·归刃爆发。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html",
+    "https://anigacha.com/bleach-soul-resonance/tier-list/"
+   ]
+  },
+  {
+   "id": "spirit-espada",
+   "name": {
+    "en": "Spirit: Espada core",
+    "zh": "灵队：十刃核心"
+   },
+   "type": "Spirit",
+   "mode": "boss",
+   "units": [
+    "aizen",
+    "ulq-r",
+    "szayel"
+   ],
+   "subs": {
+    "ulq-r": [
+     "toshiro",
+     "ulq"
+    ],
+    "szayel": [
+     "momo"
+    ]
+   },
+   "why": {
+    "en": "Aizen, Resurrección Ulquiorra and Szayelaporro are all highly rated Spirit units; Chinese players called this the team to beat in mid-2026.",
+    "zh": "蓝染、乌尔奇奥拉·归刃、萨尔阿波罗都是高评价灵属性角色；2026年年中，国服玩家认为这是最难被超越的队伍。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ]
+  },
+  {
+   "id": "thrust-dz",
+   "name": {
+    "en": "Thrust: Dual Zangetsu",
+    "zh": "突队：双刀一护"
+   },
+   "type": "Thrust",
+   "mode": "boss",
+   "units": [
+    "nelliel",
+    "ichigo-dz",
+    "mayuri"
+   ],
+   "subs": {
+    "ichigo-dz": [
+     "gin"
+    ],
+    "nelliel": [
+     "tosen"
+    ],
+    "mayuri": [
+     "rangiku"
+    ]
+   },
+   "why": {
+    "en": "Nelliel's Battlefield Skill and Mayuri's support back Dual Zangetsu Ichigo, one of the top Assaults. Gin is AniGacha's older pick for the same slot.",
+    "zh": "妮莉艾露的战场技能和涅茧利的辅助，支撑顶级强攻一护·双刀斩月。市丸银是AniGacha推荐的同位置旧选择。"
+   },
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+   ]
+  },
+  {
+   "id": "budget-stark",
+   "name": {
+    "en": "Budget: Stark + Rukia",
+    "zh": "平民：史塔克+露琪亚"
+   },
+   "type": "Finesse",
+   "mode": "story",
+   "units": [
+    "rukia",
+    "stark",
+    "orihime"
+   ],
+   "subs": {},
+   "why": {
+    "en": "AniGacha's no. 2 team, built from SR+ Stark (banner from 9 Dec) and two SRs. Rukia's field skill lifts all damage; Orihime keeps Stark alive.",
+    "zh": "AniGacha排名第2的队伍，由SR+史塔克（12月9日起开卡池）和两名SR组成。露琪亚的战场技能提升全队伤害，井上织姬保证史塔克生存。"
+   },
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/"
+   ]
+  },
+  {
+   "id": "budget-slash",
+   "name": {
+    "en": "Budget Slash",
+    "zh": "平民斩队"
+   },
+   "type": "Slash",
+   "mode": "story",
+   "units": [
+    "rukia",
+    "ichigo-sk",
+    "yachiru"
+   ],
+   "subs": {
+    "ichigo-sk": [
+     "ichigo-in"
+    ],
+    "yachiru": [
+     "kisuke"
+    ]
+   },
+   "why": {
+    "en": "All SR and easy to get: Yachiru is a free login gift. Good enough for story progress until you pull a Slash SSR.",
+    "zh": "全是SR，很容易凑齐：八千流是登录赠送。抽到斩属性SSR之前推主线够用。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://lootbar.gg/blog/en/bleach-soul-resonance-yachiru-build-guide-best-strength-build-and-strategy.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/",
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list"
+   ]
+  },
+  {
+   "id": "budget-thrust",
+   "name": {
+    "en": "Standard Thrust",
+    "zh": "常驻突队"
+   },
+   "type": "Thrust",
+   "mode": "story",
+   "units": [
+    "tosen",
+    "ikkaku",
+    "rangiku"
+   ],
+   "subs": {
+    "rangiku": [
+     "kisuke"
+    ],
+    "ikkaku": [
+     "renji"
+    ]
+   },
+   "why": {
+    "en": "Standard-pool Tosen and Ikkaku plus SR Rangiku. Every Thrust hit feeds Tosen's +30% Thrust DMG field skill, and Ikkaku clears groups fast.",
+    "zh": "常驻的东仙要、斑目一角加SR松本乱菊。每次突属性攻击都能触发东仙要+30%突伤的战场技能，一角清群怪很快。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://www.mumuplayer.com/blog/bleach-soul-resonance-kaname-tosen-build-strategy-guide.html",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+   ]
+  },
+  {
+   "id": "budget-strike",
+   "name": {
+    "en": "Budget Strike (Kensei)",
+    "zh": "平民打队（拳西）"
+   },
+   "type": "Strike",
+   "mode": "story",
+   "units": [
+    "komamura",
+    "chad",
+    "kensei"
+   ],
+   "subs": {
+    "chad": [
+     "grimm"
+    ]
+   },
+   "why": {
+    "en": "Kensei Bankai is in the anniversary limited selector. Komamura attacks off-field on Strike combos; Chad holds the Assault slot until you have better.",
+    "zh": "六车拳西·卍解可从周年限定自选中领取。狛村左阵在打属性连段时场外出手，茶渡在有更好强攻前先顶上。"
+   },
+   "conf": "community",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/bleach-soul-resonance-tier-list.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/"
+   ]
+  },
+  {
+   "id": "budget-spirit",
+   "name": {
+    "en": "Spirit: Tōshirō + Momo",
+    "zh": "灵队：冬狮郎+雏森桃"
+   },
+   "type": "Spirit",
+   "mode": "story",
+   "units": [
+    "rukia",
+    "toshiro",
+    "momo"
+   ],
+   "subs": {
+    "rukia": [
+     "aizen"
+    ],
+    "toshiro": [
+     "ulq-r"
+    ]
+   },
+   "why": {
+    "en": "Momo's Insight stacks and snare set up Tōshirō's burst; Rukia adds team damage. Swap Rukia for Aizen when you can.",
+    "zh": "雏森桃的洞察层数和束缚为冬狮郎创造爆发机会，露琪亚提供全队增伤。有蓝染就把露琪亚换掉。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://mobi.gg/en/tips/bleach-soul-resonance-toshiro-build/",
+    "https://anigacha.com/bleach-soul-resonance/teams/"
+   ]
+  },
+  {
+   "id": "budget-candice",
+   "name": {
+    "en": "Budget Finesse (Candice)",
+    "zh": "平民技队（嘉蒂丝）"
+   },
+   "type": "Finesse",
+   "mode": "story",
+   "units": [
+    "rukia",
+    "ichigo-sk",
+    "candice"
+   ],
+   "subs": {},
+   "why": {
+    "en": "Take Candice from the anniversary limited selector and she carries a team of SRs, then moves straight into Finesse teams once you get Bambietta or Uryū.",
+    "zh": "用周年限定自选领取嘉蒂丝，就能带动一队SR；之后拿到邦比爱塔或石田雨龙·完圣体，可直接转入技队。"
+   },
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list"
+   ]
+  }
+ ]
+}

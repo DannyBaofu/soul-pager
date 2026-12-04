@@ -1,0 +1,735 @@
+{
+ "updated": "2026-12-04",
+ "terms": [
+  {
+   "en": "Spiritual Jade",
+   "zh": "灵玉",
+   "kind": "currency",
+   "note": {
+    "en": "Premium currency. 160 per pull. Comes in paid and free kinds.",
+    "zh": "高级货币，单抽160。分付费与免费两种。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Stamina",
+   "zh": "体力",
+   "kind": "currency",
+   "note": {
+    "en": "Spent on resource stages. The monthly card adds 60 a day. Regen rate is disputed.",
+    "zh": "刷资源关卡消耗。月卡每天加60。恢复速度说法不一。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Kan",
+   "zh": "环",
+   "kind": "currency",
+   "note": {
+    "en": "Coin currency handed out by codes and events. CN name not verified.",
+    "zh": "金币类货币，兑换码和活动会发放。国服名称未核实。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Ticket Stub",
+   "zh": "票根",
+   "kind": "currency",
+   "note": {
+    "en": "Earned from pulls (each R stamp = 40). Spent in the Ticket Stub Exchange.",
+    "zh": "抽卡获得（每张R刻印转为40）。在票根兑换中使用。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Advanced Ticket Stub",
+   "zh": "高级票根",
+   "kind": "currency",
+   "note": {
+    "en": "From duplicate characters and stamps. Buys tickets and Ectoplasm.",
+    "zh": "来自重复的角色和刻印，可兑换抽取券和灵质。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Guild Ectoplasm",
+   "zh": "公会灵质",
+   "kind": "item",
+   "note": {
+    "en": "Sold in the guild shop. Guides say buy it every restock.",
+    "zh": "公会商店出售，攻略建议每次刷新都买。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Stamp Nexus",
+   "zh": "刻印枢纽",
+   "kind": "item",
+   "note": {
+    "en": "Sold in the Challenge shop. Guides rank it a top buy there.",
+    "zh": "挑战商店出售，攻略列为优先购买。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Corridor Key",
+   "zh": "回廊之匙",
+   "kind": "item",
+   "note": {
+    "en": "Entry key for the Stamp Corridor, where core stamps drop.",
+    "zh": "进入刻印回廊的钥匙，核心刻印在此掉落。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Limited Gacha Ticket",
+   "zh": "限定抽取券",
+   "kind": "item",
+   "note": {
+    "en": "One pull on a limited character banner. Counts toward pity.",
+    "zh": "限定角色池单抽一次，计入保底。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Limited Stamp Ticket",
+   "zh": "限定刻印抽取券",
+   "kind": "item",
+   "note": {
+    "en": "One pull on a limited weapon stamp banner.",
+    "zh": "限定武器刻印池单抽一次。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Standard Gacha Ticket",
+   "zh": "常驻抽取券",
+   "kind": "item",
+   "note": {
+    "en": "One pull on the standard banner. Never buy it with Jade.",
+    "zh": "常驻池单抽一次。不要用灵玉购买。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Selector",
+   "zh": "自选券",
+   "kind": "item",
+   "note": {
+    "en": "Pick one unit or stamp from a list. From the 300-pull milestone and some events.",
+    "zh": "从列表中任选一个角色或刻印。来自300抽奖励和部分活动。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Insight (EXP book)",
+   "zh": "心得",
+   "kind": "item",
+   "note": {
+    "en": "Character EXP: Member's 500, Seat Officer's 3,000, Captain's 10,000, Head Captain's 20,000.",
+    "zh": "角色经验书：队员500、席官3,000、队长10,000、总队长20,000。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Tamahagane",
+   "zh": "玉钢",
+   "kind": "item",
+   "note": {
+    "en": "Weapon EXP. I–IV give 500 / 2,000 / 5,000 / 10,000. From Hollow Hunt.",
+    "zh": "武器经验。I–IV分别为500/2,000/5,000/10,000，在虚狩关卡获得。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Essence",
+   "zh": "精华",
+   "kind": "item",
+   "note": {
+    "en": "Type-based material for the level cap every 10 levels. From Karakura Defense.",
+    "zh": "按属性区分的突破材料，每10级上限需要。来自空座町防卫战。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Smith Hammer",
+   "zh": "锻造锤",
+   "kind": "item",
+   "note": {
+    "en": "Weapon ascension material, per a launch-era guide.",
+    "zh": "武器突破材料（开服时期攻略的说法）。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Skill book (e.g. Art of Slash)",
+   "zh": "技能书",
+   "kind": "item",
+   "note": {
+    "en": "Active skill material, split by damage type. Drop stage names vary by guide.",
+    "zh": "主动技能材料，按属性区分。各攻略给出的掉落关卡不同。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Mark",
+   "zh": "印记",
+   "kind": "item",
+   "note": {
+    "en": "Passive skill material, split by role.",
+    "zh": "被动技能材料，按定位区分。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Spiritual Pressure Nourisher",
+   "zh": "灵力滋养剂",
+   "kind": "item",
+   "note": {
+    "en": "Given by codes and compensation mail. Its use is not documented.",
+    "zh": "兑换码和补偿邮件发放，具体用途未见说明。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Set stamp crafting shard",
+   "zh": "套组刻印合成碎片",
+   "kind": "item",
+   "note": {
+    "en": "Crafts set stamps. Drops from Battle Rewind.",
+    "zh": "用于合成套组刻印，历战回溯掉落。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Monthly Card",
+   "zh": "月卡",
+   "kind": "item",
+   "note": {
+    "en": "100 Jade + 60 stamina a day for 30 days. Best value for light spenders.",
+    "zh": "30天内每天100灵玉+60体力。小氪性价比最高。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Battle pass",
+   "zh": "修行手记",
+   "kind": "system",
+   "note": {
+    "en": "Levelled pass with rewards; CN raised its cap to 60. Global name not confirmed.",
+    "zh": "按等级领奖的通行证，国服上限已提至60级。国际服名称未确认。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Banner",
+   "zh": "集结",
+   "kind": "system",
+   "note": {
+    "en": "The gacha. Limited banners run about 3 weeks.",
+    "zh": "即抽卡。限定池每期约3周。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Limited banner",
+   "zh": "限定集结",
+   "kind": "system",
+   "note": {
+    "en": "Time-limited SSR banner. 80-pull pity, no 50/50, counter carries over.",
+    "zh": "限时SSR卡池。80抽保底，不歪，计数可继承。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Standard banner",
+   "zh": "常驻集结",
+   "kind": "system",
+   "note": {
+    "en": "Permanent banner. Separate 80-pull pity; 300 pulls give an SSR selector.",
+    "zh": "常驻卡池。单独80抽保底，累计300抽送SSR自选。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Beginner banner",
+   "zh": "新手集结",
+   "kind": "system",
+   "note": {
+    "en": "For new accounts. SSR within 50 pulls; ends at your first SSR.",
+    "zh": "新号专属。50抽内必出SSR，出SSR后结束。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Pity",
+   "zh": "保底",
+   "kind": "system",
+   "note": {
+    "en": "Guarantee: SSR character by pull 80, SSR stamp by pull 40.",
+    "zh": "保底：角色80抽必出SSR，刻印40抽必出SSR。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Stamp",
+   "zh": "刻印",
+   "kind": "system",
+   "note": {
+    "en": "Gear layer. Three kinds: weapon, core and set.",
+    "zh": "相当于装备，分武器、核心、套组三种。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Weapon Stamp",
+   "zh": "武器刻印",
+   "kind": "system",
+   "note": {
+    "en": "One per weapon. 5 ascension stages (W1–W5) from duplicates.",
+    "zh": "每把武器一个，重复获得可升5阶（W1–W5）。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Signature weapon stamp",
+   "zh": "专武",
+   "kind": "system",
+   "note": {
+    "en": "A unit's exclusive SSR weapon stamp. 50% weapon stat bonus.",
+    "zh": "角色专属SSR武器刻印，提供50%武器属性加成。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Core Stamp",
+   "zh": "核心刻印",
+   "kind": "system",
+   "note": {
+    "en": "Big stat boost with a unique effect. From the Stamp Corridor.",
+    "zh": "大幅属性提升并带独有效果，来自刻印回廊。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Set Stamp",
+   "zh": "套组刻印",
+   "kind": "system",
+   "note": {
+    "en": "3-piece sets with 2-piece and 3-piece bonuses. From the Realm of Mutation.",
+    "zh": "三件一套，有2件和3件效果，来自异变之境。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Boundary Ascension",
+   "zh": "界限突破",
+   "kind": "system",
+   "note": {
+    "en": "Duplicate upgrades I–VI. I, II, IV, VI add passives; III and V add skill levels.",
+    "zh": "重复角色升级，I–VI。I、II、IV、VI解锁被动，III、V提升技能等级。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Battlefield Skill",
+   "zh": "战场技",
+   "kind": "system",
+   "note": {
+    "en": "Off-field skill that only Tactic units have.",
+    "zh": "在后台释放的技能，只有战术角色拥有。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Bond",
+   "zh": "羁绊",
+   "kind": "system",
+   "note": {
+    "en": "Extra stat bonuses; some boost damage in specific modes.",
+    "zh": "额外属性加成，部分在特定玩法中提升伤害。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Auto battle",
+   "zh": "自动战斗",
+   "kind": "system",
+   "note": {
+    "en": "Fine for farming. It won't perfect dodge or counter.",
+    "zh": "适合刷图，但不会完美闪避或封灭。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Sweep",
+   "zh": "扫荡",
+   "kind": "system",
+   "note": {
+    "en": "Instantly clears a stage you have already beaten.",
+    "zh": "已通关的关卡可直接快速完成。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Dispatch",
+   "zh": "派遣",
+   "kind": "system",
+   "note": {
+    "en": "CN idle feature that sends units on errands. Global name not confirmed.",
+    "zh": "国服的派遣玩法。国际服名称未确认。"
+   },
+   "conf": "cn-server"
+  },
+  {
+   "en": "Ticket Stub Exchange",
+   "zh": "票根兑换",
+   "kind": "system",
+   "note": {
+    "en": "Shop that restocks monthly. Buy limited tickets first.",
+    "zh": "每月刷新的兑换商店，优先换限定抽取券。国服攻略称其为特供商店（未核实）。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Assault",
+   "zh": "强攻",
+   "kind": "system",
+   "note": {
+    "en": "Role: main damage dealer.",
+    "zh": "定位：主力输出。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Tactic",
+   "zh": "战术",
+   "kind": "system",
+   "note": {
+    "en": "Role: control and debuffs; holds the Battlefield Skill.",
+    "zh": "定位：控制与减益，拥有战场技。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Support",
+   "zh": "支援",
+   "kind": "system",
+   "note": {
+    "en": "Role: heals and buffs.",
+    "zh": "定位：治疗与增益。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Slash",
+   "zh": "斩",
+   "kind": "system",
+   "note": {
+    "en": "Damage type.",
+    "zh": "伤害属性。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Thrust",
+   "zh": "突",
+   "kind": "system",
+   "note": {
+    "en": "Damage type.",
+    "zh": "伤害属性。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Spirit",
+   "zh": "灵",
+   "kind": "system",
+   "note": {
+    "en": "Damage type.",
+    "zh": "伤害属性。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Strike",
+   "zh": "打",
+   "kind": "system",
+   "note": {
+    "en": "Damage type.",
+    "zh": "伤害属性。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Finesse",
+   "zh": "技",
+   "kind": "system",
+   "note": {
+    "en": "Fifth damage type, added in Aug 2026 with the Quincy units.",
+    "zh": "第五种伤害属性，2026年8月随灭却师角色加入。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Frenzy Feast",
+   "zh": "激斗盛宴",
+   "kind": "mode",
+   "note": {
+    "en": "Weekly boss score mode and a main Jade source. Also Frenzied Feast / Frenzy Fight.",
+    "zh": "每周Boss积分玩法，主要灵玉来源之一。英文也写作 Frenzied Feast / Frenzy Fight。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Battle Rewind",
+   "zh": "历战回溯",
+   "kind": "mode",
+   "note": {
+    "en": "Weekly boss challenge. Drops stamps and set crafting shards.",
+    "zh": "每周Boss挑战，掉落刻印和套组合成碎片。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Unknown Adventure",
+   "zh": "未知冒险",
+   "kind": "mode",
+   "note": {
+    "en": "Roguelike-style mode with Secrets, an exchange shop and seasons.",
+    "zh": "类肉鸽玩法，有秘闻收集、兑换商店和赛季。"
+   },
+   "conf": "official"
+  },
+  {
+   "en": "Secret",
+   "zh": "秘闻",
+   "kind": "system",
+   "note": {
+    "en": "Collectible picked up in Unknown Adventure.",
+    "zh": "未知冒险中收集的要素。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Realm of Mutation",
+   "zh": "异变之境",
+   "kind": "mode",
+   "note": {
+    "en": "Set stamp farm. 2 free runs a day; 5★ drops from about level 45.",
+    "zh": "刷套组刻印的地方。每天2次免费，约45级起掉5星。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Stamp Corridor",
+   "zh": "刻印回廊",
+   "kind": "mode",
+   "note": {
+    "en": "Core stamp farm. Costs Corridor Keys and has a pity bar.",
+    "zh": "刷核心刻印的地方，消耗回廊之匙，有保底进度。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Hidden Path",
+   "zh": "隐秘之径",
+   "kind": "mode",
+   "note": {
+    "en": "Bonus route in the Stamp Corridor, guaranteed when the pity bar fills. EN name is our translation.",
+    "zh": "刻印回廊的特殊路线，保底进度满时必定触发。英文为暂译。"
+   },
+   "conf": "cn-server"
+  },
+  {
+   "en": "Cooperative Campaign",
+   "zh": "协战征伐",
+   "kind": "mode",
+   "note": {
+    "en": "Co-op boss mode with bosses rotating by period. Weekly rewards.",
+    "zh": "组队Boss玩法，Boss按期轮换，有每周奖励。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Guild Challenge",
+   "zh": "公会BOSS",
+   "kind": "mode",
+   "note": {
+    "en": "Guild boss damage race, split into floors.",
+    "zh": "公会BOSS伤害挑战，分为多层。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Training Room",
+   "zh": "个人修行",
+   "kind": "mode",
+   "note": {
+    "en": "Daily, about a minute per character, gives free Jade. Also Personal Training.",
+    "zh": "每日玩法，每个角色约1分钟，送灵玉。也叫 Personal Training。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Supply Run",
+   "zh": "特训物资",
+   "kind": "mode",
+   "note": {
+    "en": "Stamina stages for EXP and materials. Also Supply missions / Training Supplies.",
+    "zh": "消耗体力刷经验和材料的关卡。英文也叫 Supply missions / Training Supplies。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Trial Tower",
+   "zh": "试炼之塔",
+   "kind": "mode",
+   "note": {
+    "en": "Floor-by-floor challenge that pays summon tickets.",
+    "zh": "逐层挑战的爬塔玩法，奖励抽取券。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "ATK%",
+   "zh": "攻击力%",
+   "kind": "stat",
+   "note": {
+    "en": "Top sub stat for most damage dealers.",
+    "zh": "多数输出角色的首选副属性。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Type DMG Bonus",
+   "zh": "属性伤害加成",
+   "kind": "stat",
+   "note": {
+    "en": "Bonus for one damage type, e.g. Slash DMG Bonus.",
+    "zh": "某一属性的伤害加成，如斩属性伤害加成。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Crit Rate",
+   "zh": "暴击率",
+   "kind": "stat",
+   "note": {
+    "en": "Chance to crit.",
+    "zh": "触发暴击的概率。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Crit DMG",
+   "zh": "暴击伤害",
+   "kind": "stat",
+   "note": {
+    "en": "Extra damage on a crit.",
+    "zh": "暴击时的额外伤害。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Ultimate Charge",
+   "zh": "充能效率",
+   "kind": "stat",
+   "note": {
+    "en": "How fast the ultimate fills. Key for supports.",
+    "zh": "必杀技充能速度，辅助角色的关键属性。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Spiritual Pressure",
+   "zh": "灵压",
+   "kind": "status",
+   "note": {
+    "en": "Your gauge fills from basic attacks. Enemies have a blue bar that breaks when drained.",
+    "zh": "自身灵压槽靠普攻积攒；敌人的蓝色灵压条被清空即破防。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Counter",
+   "zh": "封灭",
+   "kind": "status",
+   "note": {
+    "en": "Parry on a purple glow. Drains enemy Spiritual Pressure.",
+    "zh": "看到紫光时格挡反击，可大量削减敌人灵压。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Flash Step",
+   "zh": "瞬步",
+   "kind": "status",
+   "note": {
+    "en": "The dodge.",
+    "zh": "即闪避。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Perfect Dodge",
+   "zh": "完美闪避",
+   "kind": "status",
+   "note": {
+    "en": "A last-moment dodge that freezes time for about 1.5 s.",
+    "zh": "最后一刻闪避，触发约1.5秒时停。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Break",
+   "zh": "破防",
+   "kind": "status",
+   "note": {
+    "en": "Enemy state after its Spiritual Pressure bar empties. Takes heavy damage.",
+    "zh": "敌人灵压条清空后的状态，受到大量伤害。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Blade clash",
+   "zh": "拼刀",
+   "kind": "status",
+   "note": {
+    "en": "Clashing blades with an enemy attack. Guides describe the trigger differently.",
+    "zh": "与敌人攻击对刀。各攻略对触发方式的描述不同。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Technique",
+   "zh": "战技",
+   "kind": "system",
+   "note": {
+    "en": "A character's active skill.",
+    "zh": "角色的主动技能。"
+   },
+   "conf": "guide"
+  },
+  {
+   "en": "Ultimate",
+   "zh": "必杀技",
+   "kind": "system",
+   "note": {
+    "en": "Cinematic finisher with build-up and cooldown.",
+    "zh": "带演出的大招，需要积攒并有冷却。"
+   },
+   "conf": "community"
+  },
+  {
+   "en": "Hold attack",
+   "zh": "蓄力攻击",
+   "kind": "system",
+   "note": {
+    "en": "Charged attack when the Spiritual Pressure gauge is full.",
+    "zh": "灵压槽满时长按攻击键释放的蓄力招式。"
+   },
+   "conf": "community"
+  }
+ ]
+}

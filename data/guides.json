@@ -1,0 +1,1201 @@
+{
+ "updated": "2026-12-04",
+ "guides": [
+  {
+   "id": "start",
+   "tag": "start",
+   "title": {
+    "en": "First week roadmap",
+    "zh": "新手第一周路线"
+   },
+   "summary": {
+    "en": "Bind your account, push the story, build one team of three, and save Jade for limited banners.",
+    "zh": "先绑定账号，推主线，集中养一支三人队，灵玉留给限定池。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Before you start",
+      "zh": "开始之前"
+     },
+     "body": {
+      "en": [
+       "Bind your account on day 1. A guest account lives on one device. Lose the phone or the app data and it may be gone for good.",
+       "- Bind in Settings > Others > User Center (Google, Apple ID or email). Path from a launch-era guide; it may have moved.",
+       "- Bind before you spend any money."
+      ],
+      "zh": [
+       "第一天就绑定账号。游客账号只存在于当前设备，换机或清除数据后很可能找不回来。",
+       "- 路径：设置 > 其他 > 用户中心（Google、Apple ID 或邮箱）。该路径来自开服时期攻略，可能已调整。",
+       "- 充值前务必先绑定。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reroll or not?",
+      "zh": "要不要刷初始？"
+     },
+     "body": {
+      "en": [
+       "Optional. Pity is kind: limited banners have no 50/50 and the counter carries over. Most players can skip it.",
+       "- One run takes about 10–15 minutes (tutorial, mail, pulls).",
+       "- Use fresh email logins, not guest. Guides say a guest account takes about 30 days to delete.",
+       "- Only worth it if you want one specific limited SSR right away."
+      ],
+      "zh": [
+       "可选。保底很友好：限定池不歪，计数还能继承到下一期。大多数人可以不刷。",
+       "- 刷一次大约10–15分钟（教程、领邮件、抽卡）。",
+       "- 用新邮箱登录，不要用游客。攻略称游客账号约30天才能删除。",
+       "- 只有特别想开局拿到某个限定SSR时才值得刷。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Days 1–2",
+      "zh": "第1–2天"
+     },
+     "body": {
+      "en": [
+       "Push the main story. It unlocks most systems and pays a lot of first-clear Jade.",
+       "- Pull the Beginner (Rookie) banner: an SSR is guaranteed within 50 pulls.",
+       "- Claim mail, login rewards and redeem codes.",
+       "- Clear the Memory and Trial stages in Adventure for free Jade.",
+       "- At launch, the first clear of each supply stage gave 20 Jade."
+      ],
+      "zh": [
+       "推主线。主线解锁大部分系统，首通还送大量灵玉。",
+       "- 抽新手池：50抽内必出SSR。",
+       "- 领取邮件、登录奖励，输入兑换码。",
+       "- 打完冒险中的回忆和试炼关卡，白拿灵玉。",
+       "- 开服时每个补给关卡首通送20灵玉。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Days 3–7",
+      "zh": "第3–7天"
+     },
+     "body": {
+      "en": [
+       "Pick one team: one Assault, one Tactic, one Support, ideally the same type. Feed only them.",
+       "- An order that works: character to 50, weapon to 50, then skills, then push to 60/70/80.",
+       "- Join an active guild for the guild shop and guild boss.",
+       "- Start the weekly modes. Frenzy Feast pays Jade every week.",
+       "- Every day: missions, Personal Training (free Jade, about a minute), 2 free Realm of Mutation runs."
+      ],
+      "zh": [
+       "确定一支队伍：强攻、战术、支援各一，最好同属性。资源只喂这三人。",
+       "- 推荐顺序：角色到50级，武器到50级，再升技能，然后冲60/70/80级。",
+       "- 加入活跃的公会，使用公会商店、参加公会BOSS。",
+       "- 开始打周常。激斗盛宴每周都给灵玉。",
+       "- 每天：日常任务、个人修行（送灵玉，约1分钟）、异变之境2次免费挑战。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Level milestones",
+      "zh": "等级节点"
+     },
+     "body": {
+      "en": [
+       "Character level can't pass account level, so story and dailies gate everything.",
+       "- Every 10 levels a character hits a cap and needs ascension materials.",
+       "- Around level 22: stamps unlock (one guide only).",
+       "- Around level 45: Realm of Mutation starts dropping 5★ set stamps. Farm sets seriously from here.",
+       "- Chinese players report income gets tight after level 45. Plan your Jade early."
+      ],
+      "zh": [
+       "角色等级不能超过账号等级，所以主线和日常决定一切进度。",
+       "- 角色每10级遇到一次等级上限，需要突破材料。",
+       "- 约22级：开放刻印（仅一篇攻略的说法）。",
+       "- 约45级：异变之境开始掉落5星套组刻印，从这时起再认真刷套装。",
+       "- 国服玩家反映45级后资源明显变紧，灵玉要提早规划。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Jade in week one",
+      "zh": "第一周的灵玉"
+     },
+     "body": {
+      "en": [
+       "Save Jade for a limited banner you really want. 80 pulls (12,800 Jade) guarantee its SSR.",
+       "- Don't pull the standard banner with Jade.",
+       "- Don't buy stamina with Jade this early."
+      ],
+      "zh": [
+       "把灵玉留给真正想要的限定池。80抽（12,800灵玉）必出UP的SSR。",
+       "- 不要用灵玉抽常驻池。",
+       "- 前期不要用灵玉买体力。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://gamingonphone.com/guides/bleach-soul-resonance-reroll-guide-and-tips",
+    "https://anigacha.com/bleach-soul-resonance/new-player/",
+    "https://anigacha.com/bleach-soul-resonance/gacha-system/",
+    "https://vortexgaming.io/en/postdetail/607476"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mistakes",
+   "tag": "start",
+   "title": {
+    "en": "Common beginner mistakes",
+    "zh": "新手常见错误"
+   },
+   "summary": {
+    "en": "The traps that slow new accounts down, and what to do instead.",
+    "zh": "拖慢新号进度的坑，以及正确做法。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Account and pulls",
+      "zh": "账号与抽卡"
+     },
+     "body": {
+      "en": [
+       "- Playing on an unbound guest account. Bind it on day 1.",
+       "- Pulling the standard banner with Jade. Use free standard tickets there; keep Jade for limited.",
+       "- Starting a limited banner you can't finish. Make sure you can reach 80 pulls, or accept carrying pity forward.",
+       "- Buying the weapon stamp before the character. Order: character, then its stamp, then duplicates."
+      ],
+      "zh": [
+       "- 用未绑定的游客账号玩。第一天就绑定。",
+       "- 用灵玉抽常驻池。常驻池用免费常驻券，灵玉留给限定池。",
+       "- 开了限定池却攒不够。先确认能凑到80抽，或接受保底留到下期。",
+       "- 先抽专武再抽角色。顺序应为：角色 > 专武 > 重复角色。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Resources",
+      "zh": "资源"
+     },
+     "body": {
+      "en": [
+       "- Spreading upgrades over many characters. Build three first.",
+       "- Letting stamina sit at the cap. It stops regenerating, so a full bar is wasted time.",
+       "- Farming low-rarity stamps early. They get replaced fast; 5★ sets start dropping around level 45.",
+       "- Paying for material-only packs. Events and dailies give the same items."
+      ],
+      "zh": [
+       "- 把养成资源分给太多角色。先养好三个人。",
+       "- 体力放满不用。满了就不再恢复，等于白白浪费。",
+       "- 前期刷低稀有度刻印。很快会被替换；约45级才开始掉5星套装。",
+       "- 花钱买纯材料礼包。活动和日常能拿到同样的东西。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Weekly modes and shops",
+      "zh": "周常与商店"
+     },
+     "body": {
+      "en": [
+       "- Skipping Frenzy Feast. It is one of the steadiest Jade sources.",
+       "- Leaving weekly attempts to the last hour. Do them early in the week.",
+       "- Forgetting the Ticket Stub Exchange. It restocks monthly; buy the limited tickets before each reset.",
+       "- Opening event shops on the last day. Spend event currency before the shop closes."
+      ],
+      "zh": [
+       "- 不打激斗盛宴。它是最稳定的灵玉来源之一。",
+       "- 拖到最后一小时才打周常。尽量在周初完成。",
+       "- 忘记票根兑换。每月刷新，刷新前把限定抽取券换掉。",
+       "- 活动最后一天才去看商店。活动代币要在关店前花完。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Combat",
+      "zh": "战斗"
+     },
+     "body": {
+      "en": [
+       "- Using auto on bosses. Auto does not perfect dodge or counter; play bosses by hand.",
+       "- Mixing damage types. Same-type teams get team passives; match the type the stage recommends.",
+       "- Never switching. Swapping out right after a counter or skill can trigger follow-up attacks.",
+       "- Running without a Tactic unit. Only Tactic units have a Battlefield Skill."
+      ],
+      "zh": [
+       "- Boss战开自动。自动不会完美闪避和封灭，Boss请手动打。",
+       "- 混搭属性。同属性队伍有团队被动，并尽量对上关卡推荐属性。",
+       "- 从不切人。封灭或放技能后立刻切人，可触发后台追击。",
+       "- 队伍里没有战术角色。只有战术角色拥有战场技。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://vortexgaming.io/en/postdetail/599409",
+    "https://anigacha.com/bleach-soul-resonance/new-player/",
+    "https://gamingonphone.com/guides/bleach-soul-resonance-the-complete-combat-system-guide-and-tips",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "jade",
+   "tag": "spend",
+   "title": {
+    "en": "What to spend Spiritual Jade on",
+    "zh": "灵玉该花在哪"
+   },
+   "summary": {
+    "en": "Limited banners first. The monthly card if you spend. Never standard tickets.",
+    "zh": "优先限定池；氪金首选月卡；绝不买常驻券。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "The numbers",
+      "zh": "基本数字"
+     },
+     "body": {
+      "en": [
+       "One pull costs 160 Jade. A 10-pull costs 1,600.",
+       "- A guaranteed limited SSR (80 pulls) costs up to 12,800 Jade.",
+       "- A guaranteed SSR weapon stamp (40 pulls) costs up to 6,400 Jade.",
+       "- Free Jade comes from story first clears, achievements, events, codes and weekly modes."
+      ],
+      "zh": [
+       "单抽160灵玉，十连1,600灵玉。",
+       "- 限定SSR保底（80抽）最多需要12,800灵玉。",
+       "- SSR武器刻印保底（40抽）最多需要6,400灵玉。",
+       "- 免费灵玉来自主线首通、成就、活动、兑换码和周常玩法。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Spend order",
+      "zh": "花费顺序"
+     },
+     "body": {
+      "en": [
+       "- Limited character banners for units you want. Every SSR there is the featured unit.",
+       "- The signature weapon stamp, but only for your main damage dealer.",
+       "- Duplicates last. Guides rank: unit > its weapon stamp > duplicates."
+      ],
+      "zh": [
+       "- 想要角色的限定池。限定池出的SSR一定是UP角色。",
+       "- 专属武器刻印（专武），但只给主力输出抽。",
+       "- 重复角色最后考虑。攻略普遍排序：角色 > 专武 > 重复角色。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Stamina refills",
+      "zh": "体力购买"
+     },
+     "body": {
+      "en": [
+       "Guides disagree. Global guides say don't spend Jade on stamina.",
+       "- Chinese guides say the first 3 refills each day are the best value.",
+       "- Middle ground: only buy the first cheap refills when you have a clear upgrade goal. Never touch banner savings."
+      ],
+      "zh": [
+       "攻略意见不一。国际服攻略建议不要用灵玉买体力。",
+       "- 国服攻略认为每天前3次购买性价比最高。",
+       "- 折中做法：只在有明确养成目标时买前几次便宜的，不要动攒池子的灵玉。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Monthly card",
+      "zh": "月卡"
+     },
+     "body": {
+      "en": [
+       "Best value for light spenders: 100 Jade plus 60 stamina every day for 30 days (about US$5; CN ¥30).",
+       "- That is about 3,000 Jade a month, roughly 18 pulls.",
+       "- Each Jade top-up tier pays double on its first purchase. These bonuses were reset at the 1st anniversary."
+      ],
+      "zh": [
+       "小氪首选：30天内每天领100灵玉和60体力（约5美元；国服30元）。",
+       "- 每月约3,000灵玉，约18抽。",
+       "- 每个灵玉充值档位首次购买双倍，一周年时已重置。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Never buy",
+      "zh": "千万别买"
+     },
+     "body": {
+      "en": [
+       "- Standard tickets with Jade. You get plenty for free.",
+       "- Material-only packs. Events give the same items.",
+       "- Big SSR bundles, unless you are a heavy spender.",
+       "- Packs tied to a banner you are not pulling."
+      ],
+      "zh": [
+       "- 用灵玉买常驻抽取券。免费送的已经够多。",
+       "- 纯材料礼包。活动里能拿到同样的东西。",
+       "- 大额SSR礼包，除非你是重氪玩家。",
+       "- 与你不抽的卡池绑定的礼包。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/gacha-system/",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-spending-guide-en.html",
+    "https://www.ldyuncs.com/course/110235",
+    "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "shops",
+   "tag": "spend",
+   "title": {
+    "en": "Shop priorities",
+    "zh": "商店购买优先级"
+   },
+   "summary": {
+    "en": "Which shops to check and what to buy first in each.",
+    "zh": "该逛哪些商店、每家先买什么。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Ticket Stub Exchange",
+      "zh": "票根兑换"
+     },
+     "body": {
+      "en": [
+       "Pulls give Ticket Stubs (each R stamp you pull turns into 40). This shop restocks monthly.",
+       "- Buy first: limited gacha tickets.",
+       "- Then standard tickets, if stubs are left.",
+       "- Spend before the monthly reset. Contents are from guides; check the in-game list."
+      ],
+      "zh": [
+       "抽卡会得到票根（每抽到一张R刻印转为40票根）。该商店每月刷新。",
+       "- 优先：限定抽取券。",
+       "- 有剩余再换常驻抽取券。",
+       "- 每月刷新前花掉。商品内容来自攻略，请以游戏内为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Advanced Ticket Stubs",
+      "zh": "高级票根"
+     },
+     "body": {
+      "en": [
+       "Duplicates turn into Advanced Ticket Stubs.",
+       "- SR stamp 20, SSR stamp 50, duplicate SR character 20, duplicate SSR character 100.",
+       "- After max Boundary Ascension (VI): SR 30, SSR 150.",
+       "- They buy summon tickets, stamp tickets and Ectoplasm. Take the tickets first."
+      ],
+      "zh": [
+       "重复的角色和刻印会转为高级票根。",
+       "- SR刻印20，SSR刻印50，重复SR角色20，重复SSR角色100。",
+       "- 界限突破满级（VI）后：SR 30，SSR 150。",
+       "- 可兑换抽取券、刻印抽取券和灵质，优先换抽取券。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Guild and Challenge shops",
+      "zh": "公会与挑战商店"
+     },
+     "body": {
+      "en": [
+       "- Guild shop: buy Guild Ectoplasm every restock.",
+       "- Challenge shop: buy Stamp Nexus.",
+       "- Shops with a monthly reset also sell summon tickets. Never skip those."
+      ],
+      "zh": [
+       "- 公会商店：每次刷新都买公会灵质。",
+       "- 挑战商店：买刻印枢纽。",
+       "- 每月刷新的商店也卖抽取券，一定要买。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Event shops",
+      "zh": "活动商店"
+     },
+     "body": {
+      "en": [
+       "Each event has its own currency and shop. It closes when the event ends.",
+       "- Buy first: Jade and limited tickets, then unique stamps or selectors.",
+       "- Then upgrade materials you are short on.",
+       "- Don't hoard event currency; spend it before the shop closes."
+      ],
+      "zh": [
+       "每个活动有自己的代币和商店，活动结束即关闭。",
+       "- 优先：灵玉和限定抽取券，其次是独有刻印或自选道具。",
+       "- 再买自己缺的养成材料。",
+       "- 别囤活动代币，关店前花完。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Other shops",
+      "zh": "其他商店"
+     },
+     "body": {
+      "en": [
+       "- Unknown Adventure has its own exchange shop. Check it each season.",
+       "- The cash shop: see the Jade guide. Skip standard tickets and material packs."
+      ],
+      "zh": [
+       "- 未知冒险有专属兑换商店，每个赛季记得去看。",
+       "- 商城：参考灵玉指南，不买常驻券和材料礼包。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://anigacha.com/bleach-soul-resonance/new-player/",
+    "https://www.gacha.gg/bleach-soul-resonance/mechanics",
+    "https://bleachsoulresonance.net/f2p-guide/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "pulls",
+   "tag": "pulls",
+   "title": {
+    "en": "Banners and pity",
+    "zh": "卡池与保底"
+   },
+   "summary": {
+    "en": "80-pull character pity, 40-pull stamp pity, no 50/50, and the counter carries over.",
+    "zh": "角色80抽保底、刻印40抽保底，不歪，计数可继承。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Banner types",
+      "zh": "卡池种类"
+     },
+     "body": {
+      "en": [
+       "- Limited character: a new or returning SSR, about 3 weeks each.",
+       "- Limited stamp: the featured unit's signature weapon stamp.",
+       "- Standard (Permanent): older SSRs, always open.",
+       "- Beginner (Rookie): new accounts; SSR within 50 pulls, ends at your first SSR.",
+       "About one new limited SSR a month, each with its own stamp banner."
+      ],
+      "zh": [
+       "- 限定角色池：新角色或复刻SSR，每期约3周。",
+       "- 限定刻印池：UP角色的专属武器刻印。",
+       "- 常驻池：常驻SSR，一直开放。",
+       "- 新手池：新号专属，50抽内必出SSR，出SSR后结束。",
+       "大约每月一个新限定SSR，并配一个刻印池。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rates",
+      "zh": "概率"
+     },
+     "body": {
+      "en": [
+       "Limited character SSR: 0.8% base, 1.84% overall including pity.",
+       "- Limited stamp SSR: 1.0% base, 3.18% overall.",
+       "- SR+ or better within every 10 pulls on both.",
+       "- Every SSR on a limited character banner is the featured unit (no 50/50)."
+      ],
+      "zh": [
+       "限定角色SSR：基础0.8%，含保底综合1.84%。",
+       "- 限定刻印SSR：基础1.0%，综合3.18%。",
+       "- 两种卡池每10抽内必出SR+或以上。",
+       "- 限定角色池出的SSR一定是UP角色（不歪）。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Pity and carry-over",
+      "zh": "保底与继承"
+     },
+     "body": {
+      "en": [
+       "Character: SSR guaranteed by pull 80.",
+       "- The counter is shared by all limited character banners. It only resets when you get an SSR.",
+       "- So 50 pulls on this banner still count on the next one.",
+       "Stamp: SSR stamp by pull 40, with its own shared counter.",
+       "- Disputed: a beta-era guide said 40 for the first, then 80. Live banners show 40.",
+       "Standard banner: its own separate 80-pull counter."
+      ],
+      "zh": [
+       "角色：第80抽必出SSR。",
+       "- 计数在所有限定角色池之间共享，只有出SSR才清零。",
+       "- 所以这期抽了50抽，下一期接着算。",
+       "刻印：第40抽必出SSR刻印，刻印池之间另有一套共享计数。",
+       "- 存疑：测试期攻略称首次40抽、之后80抽；当前卡池显示为40抽。",
+       "常驻池：单独计算80抽保底。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Soft pity?",
+      "zh": "有软保底吗？"
+     },
+     "body": {
+      "en": [
+       "Disputed. Some sites claim rates rise from about pull 60.",
+       "- They are top-up sellers and calculators that cite no source.",
+       "- The 1.84% overall rate is a bit above what an 80-pull hard pity alone gives, so some ramp may exist. Not confirmed.",
+       "Plan for the full 80."
+      ],
+      "zh": [
+       "存疑。部分网站称约第60抽起概率提升。",
+       "- 这些说法来自充值商和计算器网站，没有给出出处。",
+       "- 1.84%的综合概率略高于单纯80抽硬保底的结果，可能存在概率爬升，但未经证实。",
+       "请按满80抽来规划。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Selectors and tickets",
+      "zh": "自选与抽取券"
+     },
+     "body": {
+      "en": [
+       "- Standard banner: 300 pulls give a one-time pick of a standard SSR.",
+       "- Events sometimes give selectors. The 1st anniversary gave a limited SSR selector and a weapon stamp selector.",
+       "- Limited tickets work on limited banners, standard tickets on the standard banner. Both count toward pity.",
+       "- Duplicates become Advanced Ticket Stubs (see Shop priorities)."
+      ],
+      "zh": [
+       "- 常驻池：累计300抽可一次性自选一个常驻SSR。",
+       "- 活动有时送自选。一周年送了限定SSR自选和武器刻印自选。",
+       "- 限定抽取券用于限定池，常驻抽取券用于常驻池，都计入保底。",
+       "- 重复角色会变成高级票根（见商店指南）。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Should you pull?",
+      "zh": "该不该抽？"
+     },
+     "body": {
+      "en": [
+       "- Pull a limited banner only if you can reach 80, or are happy to carry pity to the next one.",
+       "- Signature stamp only for your main damage dealer.",
+       "- Skip the standard banner with Jade; use free standard tickets there."
+      ],
+      "zh": [
+       "- 只有能攒到80抽，或愿意把保底留到下期时才抽限定池。",
+       "- 专武只给主力输出抽。",
+       "- 常驻池不花灵玉，只用免费常驻券。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/gacha-system/",
+    "https://www.gacha.gg/bleach-soul-resonance/mechanics",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-gacha-guide-en.html",
+    "https://pitycalculator.com/bleach-soul-resonance/pity-calculator"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "stamps",
+   "tag": "stamps",
+   "title": {
+    "en": "Stamps explained",
+    "zh": "刻印详解"
+   },
+   "summary": {
+    "en": "Weapon, core and set stamps: what each does and what to farm first.",
+    "zh": "武器、核心、套组刻印各有什么用，先刷哪个。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Three kinds",
+      "zh": "三种刻印"
+     },
+     "body": {
+      "en": [
+       "- Weapon Stamp: one slot per weapon. Adds weapon stats and an effect.",
+       "- Core Stamp: a big stat boost with its own effect. From the Stamp Corridor.",
+       "- Set Stamp: pieces that give 2-piece and 3-piece bonuses. From the Realm of Mutation.",
+       "Stamps unlock early (around level 22, per one guide)."
+      ],
+      "zh": [
+       "- 武器刻印：每把武器一个槽，提供武器属性和特效。",
+       "- 核心刻印：大幅属性提升并带独有效果，在刻印回廊获得。",
+       "- 套组刻印：凑齐2件、3件触发套装效果，在异变之境获得。",
+       "刻印开放较早（一篇攻略称约22级）。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Signature weapon stamps",
+      "zh": "专属武器刻印"
+     },
+     "body": {
+      "en": [
+       "Each SSR has a signature weapon stamp, sold on the limited stamp banner (40-pull pity).",
+       "- Signature stamps give a 50% weapon stat bonus. General stamps give 25% or 15%.",
+       "- Duplicates raise it through 5 ascension stages (W1–W5).",
+       "- Example: Ichigo · Bankai's signature stamp adds Crit Rate and extra afterimage hits.",
+       "Guides rank: unit first, then its signature stamp, then character duplicates."
+      ],
+      "zh": [
+       "每个SSR角色都有专属武器刻印，在限定刻印池获得（40抽保底）。",
+       "- 专属刻印提供50%武器属性加成，通用刻印为25%或15%。",
+       "- 重复获得可升阶，共5阶（W1–W5）。",
+       "- 例：黑崎一护 · 卍解的专武提升暴击率，并追加残影攻击。",
+       "攻略普遍排序：角色 > 专武 > 重复角色。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Set stamps",
+      "zh": "套组刻印"
+     },
+     "body": {
+      "en": [
+       "A set has 3 pieces. 2 pieces give one bonus; 3 pieces add a stronger one.",
+       "- Farm in the Realm of Mutation: 2 free runs a day. The CN server added up to 3x runs.",
+       "- 5★ pieces start dropping around level 45. Don't over-farm before that.",
+       "- Fragments can craft set pieces with random sub stats. CN added stat targeting for crafting.",
+       "- Battle Rewind now drops set crafting shards too."
+      ],
+      "zh": [
+       "一套3件。2件触发一个效果，3件再触发更强的效果。",
+       "- 在异变之境刷：每天2次免费；国服已加入最多3倍挑战。",
+       "- 约45级起开始掉5星套组，之前不必狂刷。",
+       "- 碎片可合成套组刻印，副属性随机；国服已支持合成时定向属性。",
+       "- 历战回溯现在也掉落套组刻印合成碎片。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Core stamps",
+      "zh": "核心刻印"
+     },
+     "body": {
+      "en": [
+       "Core stamps come from the Stamp Corridor, which costs Corridor Keys.",
+       "- Each has flat ATK/DEF/HP, often a type damage bonus, plus a unique effect.",
+       "- Corridor pity (CN notes): when the bar fills, your next run is a guaranteed Hidden Path.",
+       "- CN also added a targeted core stamp option. Check whether your version has it.",
+       "Most useful on damage dealers."
+      ],
+      "zh": [
+       "核心刻印在刻印回廊获得，需要消耗回廊之匙。",
+       "- 自带攻击/防御/生命，通常还有属性伤害加成，并带独有效果。",
+       "- 回廊保底（国服公告）：进度满后，下一次挑战必定进入隐秘之径。",
+       "- 国服还加入了核心刻印定向功能，请确认你的版本是否已有。",
+       "主要给输出角色使用。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Main and sub stats",
+      "zh": "主属性与副属性"
+     },
+     "body": {
+      "en": [
+       "For damage dealers, guides give this sub-stat order:",
+       "- ATK% > type DMG bonus (e.g. Slash) > Crit Rate > Crit DMG > Ultimate Charge.",
+       "For supports, Ultimate Charge matters most (one build asks for 180% or more).",
+       "Each set piece can be ascended up to 4 times to raise its sub stats.",
+       "We found no reliable main-stat table yet."
+      ],
+      "zh": [
+       "输出角色的副属性优先级，攻略给出的顺序是：",
+       "- 攻击% > 属性伤害加成（如斩） > 暴击率 > 暴击伤害 > 充能效率。",
+       "辅助角色最看重充能效率（有配装要求180%以上）。",
+       "套组刻印每件可升阶4次，用来提升副属性。",
+       "目前还没有找到可靠的主属性表。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "What to farm first",
+      "zh": "先刷什么"
+     },
+     "body": {
+      "en": [
+       "- 1. Signature stamp for your main damage dealer (banner).",
+       "- 2. A 3-piece set for the same unit from the Realm of Mutation.",
+       "- 3. A core stamp for the same unit.",
+       "- 4. Then supports: sets with Ultimate Charge.",
+       "Use the 2 free Realm runs every day, even before level 45."
+      ],
+      "zh": [
+       "- 1. 主力输出的专武（卡池）。",
+       "- 2. 同一角色的3件套，在异变之境刷。",
+       "- 3. 同一角色的核心刻印。",
+       "- 4. 再给辅助配带充能效率的套装。",
+       "异变之境每天2次免费挑战，45级前也要用掉。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/",
+    "https://vortexgaming.io/en/postdetail/607476",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/ichigo-kurosaki-bankai--build.html",
+    "https://www.taptap.cn/moment/750427015550603020"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "materials",
+   "tag": "materials",
+   "title": {
+    "en": "Upgrade materials and where to farm",
+    "zh": "养成材料与刷取地点"
+   },
+   "summary": {
+    "en": "What each upgrade needs, where it drops, and a daily stamina plan.",
+    "zh": "各项养成需要什么、在哪刷，以及每日体力规划。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Character EXP",
+      "zh": "角色经验"
+     },
+     "body": {
+      "en": [
+       "Insight books level characters:",
+       "- Member's 500, Seat Officer's 3,000, Captain's 10,000, Head Captain's 20,000 EXP.",
+       "- Farm EXP stages unlocked by the story; dailies and events give many more.",
+       "- The cap every 10 levels needs Essences of the character's type (Karakura Defense stages)."
+      ],
+      "zh": [
+       "心得（经验书）用于提升角色等级：",
+       "- 队员 500、席官 3,000、队长 10,000、总队长 20,000 经验。",
+       "- 在主线解锁的经验关卡刷，日常和活动也会大量发放。",
+       "- 每10级的上限突破需要对应属性的精华（空座町防卫战关卡）。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Weapons",
+      "zh": "武器"
+     },
+     "body": {
+      "en": [
+       "Tamahagane I–IV give 500 / 2,000 / 5,000 / 10,000 weapon EXP.",
+       "- Farm Hollow Hunt stages.",
+       "- Weapon caps also need Smith Hammers from Court Guard Practice (launch-era guide).",
+       "- Weapon level is one of the biggest stat gains. Level your main damage dealer's weapon early."
+      ],
+      "zh": [
+       "玉钢 I–IV 分别提供500 / 2,000 / 5,000 / 10,000 武器经验。",
+       "- 在虚狩关卡刷取。",
+       "- 武器突破还需要锻造锤，在护廷修炼关卡获得（开服时期攻略）。",
+       "- 武器等级带来的属性提升很大，主力输出的武器优先升。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Skills",
+      "zh": "技能"
+     },
+     "body": {
+      "en": [
+       "Names differ between guides:",
+       "- Active skills: type books such as Art of Slash, from Academy Training.",
+       "- Passives: role Marks (Assault, Tactic, Support), from Hollow Elimination.",
+       "- Other guides say Land of Trials and Training Supplies. Trust the item's source button.",
+       "Ultimates gain the most per level; raise your main damage dealer's first.",
+       "Liberation books: we found no reliable source. Check the in-game item text."
+      ],
+      "zh": [
+       "各攻略叫法不一：",
+       "- 主动技能：按属性区分的技能书（如斩术），在学院修炼关卡获得。",
+       "- 被动技能：按定位区分的印记（强攻、战术、支援），在讨虚关卡获得。",
+       "- 也有攻略说在试炼之地、特训物资获得。以道具的获取途径为准。",
+       "必杀技每级提升最大，主力输出的必杀技先升。",
+       "「Liberation」类书籍：没找到可靠来源，请以游戏内道具说明为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Coins and duplicates",
+      "zh": "金币与重复角色"
+     },
+     "body": {
+      "en": [
+       "Kan is the coin currency. Codes and events hand it out.",
+       "- Duplicates feed Boundary Ascension I–VI. I, II, IV and VI add passives; III and V add +2 to several skills.",
+       "- In the upgrade screen, tap a missing item's icon to jump to where it drops."
+      ],
+      "zh": [
+       "环是金币类货币，兑换码和活动都会发放。",
+       "- 重复角色用于界限突破 I–VI：I、II、IV、VI 解锁被动，III、V 让多个技能+2级。",
+       "- 在养成界面点击缺少的材料图标，可直接跳到掉落关卡。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Daily stamina plan",
+      "zh": "每日体力规划"
+     },
+     "body": {
+      "en": [
+       "- 1. Do daily missions first; they give the best return.",
+       "- 2. Spend on whatever your core three are stuck on: EXP, Tamahagane or skill books.",
+       "- 3. During double-drop events, spend there first (CN: first 3 Realm and first 5 Training Supplies clears a day).",
+       "- 4. Never let stamina sit at the cap.",
+       "- 5. Use the quick-clear (sweep) option on stages you have beaten.",
+       "The monthly card adds 60 stamina a day. Regen is disputed: 1 per 12 min (global, unverified) vs 1 per 6 min (CN guide)."
+      ],
+      "zh": [
+       "- 1. 先做日常任务，收益最高。",
+       "- 2. 核心三人缺什么就刷什么：经验、玉钢或技能书。",
+       "- 3. 有双倍掉落活动时优先刷（国服：每天前3次异变之境、前5次特训物资翻倍）。",
+       "- 4. 别让体力停在上限。",
+       "- 5. 已通关的关卡用扫荡快速完成。",
+       "月卡每天额外给60体力。恢复速度存疑：国际服称每12分钟1点（未核实），国服攻略称每6分钟1点。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://gamingonphone.com/guides/bleach-soul-resonance-guide-tips-to-increase-your-power-quickly/",
+    "https://www.gacha.gg/bleach-soul-resonance/mechanics",
+    "https://www.taptap.cn/moment/750427015550603020"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "modes",
+   "tag": "modes",
+   "title": {
+    "en": "Game modes",
+    "zh": "玩法模式"
+   },
+   "summary": {
+    "en": "What each recurring mode gives and how often it resets. Guides use different names.",
+    "zh": "各常驻玩法的奖励与刷新频率。不同攻略叫法不一。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Frenzy Feast",
+      "zh": "激斗盛宴"
+     },
+     "body": {
+      "en": [
+       "Also called Frenzied Feast or Frenzy Fight. A weekly score attack on bosses.",
+       "- Beat bosses fast for points. Score tiers unlock the weekly rewards.",
+       "- At launch: up to 450 Jade a week, plus about 120 Jade in missions per boss. May have changed.",
+       "- Recommended types rotate. Bring a team of that type.",
+       "- Resets weekly. CN later removed the daily try limit and added sweep."
+      ],
+      "zh": [
+       "也叫 Frenzied Feast 或 Frenzy Fight。每周的Boss积分挑战。",
+       "- 越快击败Boss分数越高，达到分数档位可领周奖励。",
+       "- 开服时每周最多450灵玉，另外每个Boss的任务约120灵玉。现在可能有变。",
+       "- 推荐属性会轮换，带对应属性的队伍。",
+       "- 每周刷新。国服后来取消了每日次数限制并加入扫荡。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Battle Rewind",
+      "zh": "历战回溯"
+     },
+     "body": {
+      "en": [
+       "A weekly boss challenge (at launch the bosses were Kisuke Urahara and Sōsuke Aizen).",
+       "- Gives stamps and stamp materials. Since mid-2026 it also drops set stamp crafting shards.",
+       "- Launch-era tip: harder levels open later in the week, so clear it near the end of the week.",
+       "- Some Bonds add +10% damage in this mode."
+      ],
+      "zh": [
+       "每周Boss挑战（开服时Boss为浦原喜助和蓝染惣右介）。",
+       "- 产出刻印及刻印材料；2026年中起还掉落套组刻印合成碎片。",
+       "- 开服时期技巧：更高难度在周内后期开放，建议临近周末再打。",
+       "- 部分羁绊在此模式提供+10%伤害。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Unknown Adventure",
+      "zh": "未知冒险"
+     },
+     "body": {
+      "en": [
+       "A roguelike-style mode, often compared to Honkai: Star Rail's Simulated Universe. You collect Secrets as you go.",
+       "- Has its own exchange shop.",
+       "- Also called Unknown Adventure Showdown; one guide says Unknown Avenger.",
+       "- Dec 2026 season: new bosses, build your own setup, points leaderboard.",
+       "- A launch guide says it resets weekly; follow the season timer in the mode."
+      ],
+      "zh": [
+       "类肉鸽玩法，常被拿来和《崩坏：星穹铁道》的模拟宇宙比较。过程中可收集秘闻。",
+       "- 有专属兑换商店。",
+       "- 也叫 Unknown Adventure Showdown，有攻略写作 Unknown Avenger。",
+       "- 2026年12月新赛季：新Boss、自定义配置、积分排行榜。",
+       "- 开服攻略称每周刷新；赛季以模式内倒计时为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Guild boss",
+      "zh": "公会BOSS"
+     },
+     "body": {
+      "en": [
+       "Guild Challenge: a damage race against the guild boss, split into floors.",
+       "- New floors are added over time (CN reached floor 6 in Jan 2026).",
+       "- Guild activity feeds the guild shop; buy Guild Ectoplasm there.",
+       "- A handy way to track your damage growth.",
+       "- Reset cadence: not confirmed. Check the guild screen."
+      ],
+      "zh": [
+       "公会挑战：对公会BOSS打伤害，分为多层。",
+       "- 会陆续开放新层（国服2026年1月已开到第6层）。",
+       "- 公会活动支撑公会商店，在那里买公会灵质。",
+       "- 也很适合用来观察自己的伤害成长。",
+       "- 刷新周期：未确认，请看公会界面。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Training Room",
+      "zh": "个人修行"
+     },
+     "body": {
+      "en": [
+       "Daily. Guides also call it Personal Training or Training Hour.",
+       "- About a minute per character, and it gives free Jade.",
+       "- Some guides say the gains stack into permanent stats.",
+       "- Do it every day; it is the easiest Jade in the game."
+      ],
+      "zh": [
+       "每日玩法。攻略中也叫 Personal Training 或 Training Hour。",
+       "- 每个角色约1分钟，送灵玉。",
+       "- 有攻略称其提升会累积为永久属性。",
+       "- 每天都做，这是游戏里最省事的灵玉。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Supply Run, co-op and more",
+      "zh": "补给、协战及其他"
+     },
+     "body": {
+      "en": [
+       "Supply Run (also Supply missions or Training Supplies): stamina stages for EXP and materials.",
+       "- First clears gave 20 Jade each at launch. Some events double the drops.",
+       "Co-op: Cooperative Campaign (CN 协战征伐). Team up against a boss that rotates by period.",
+       "- A weekly Jade source; amounts disputed. CN added auto battle and a 3-minute limit.",
+       "Also: Realm of Mutation (2 free runs a day), Stamp Corridor (keys), Trial Tower (summon tickets).",
+       "Daily reset follows server time (UTC-2); the exact hour is not confirmed."
+      ],
+      "zh": [
+       "补给（也叫 Supply missions 或特训物资）：消耗体力，产出经验和材料。",
+       "- 开服时每关首通送20灵玉，部分活动期间掉落翻倍。",
+       "协战：协战征伐（Cooperative Campaign）。组队挑战按期轮换的Boss。",
+       "- 每周灵玉来源之一，数额说法不一。国服已加入自动战斗和3分钟时限。",
+       "其他：异变之境（每天2次免费）、刻印回廊（需钥匙）、试炼之塔（送抽取券）。",
+       "每日刷新按服务器时间（UTC-2），具体时刻未确认。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://x.com/BleachSRNews_EN/status/1992288625422147898",
+    "https://vortexgaming.io/en/postdetail/599843",
+    "https://www.taptap.cn/moment/810987798126397168",
+    "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "combat",
+   "tag": "combat",
+   "title": {
+    "en": "Combat basics",
+    "zh": "战斗基础"
+   },
+   "summary": {
+    "en": "Types, roles, switching, dodges, counters, breaks and ultimates on one page.",
+    "zh": "属性、定位、切人、闪避、封灭、破防、必杀技一页看懂。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Damage types",
+      "zh": "属性"
+     },
+     "body": {
+      "en": [
+       "Five types: Slash, Thrust, Spirit, Strike, Finesse (Finesse arrived in Aug 2026).",
+       "- Use the type the stage or boss recommends; it hits harder.",
+       "- Same-type teams trigger team passives.",
+       "- Disputed: one wiki claims Slash > Thrust > Spirit > Slash. Other guides say off-type has no penalty."
+      ],
+      "zh": [
+       "五种属性：斩、突、灵、打、技（技属性于2026年8月加入）。",
+       "- 尽量用关卡或Boss推荐的属性，伤害更高。",
+       "- 同属性队伍可触发团队被动。",
+       "- 存疑：有站点称存在 斩>突>灵>斩 的克制环，其他攻略则说异属性没有惩罚。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Roles",
+      "zh": "定位"
+     },
+     "body": {
+      "en": [
+       "- Assault: main damage, on the field most of the time.",
+       "- Tactic: control and debuffs. The only role with a Battlefield Skill, used from off-field.",
+       "- Support: heals and buffs. Many buffs keep running after you switch out.",
+       "Standard team: one of each, all the same type."
+      ],
+      "zh": [
+       "- 强攻：主要输出，大部分时间在场。",
+       "- 战术：控制与减益。唯一拥有战场技的定位，在后台释放。",
+       "- 支援：治疗与增益。很多增益切人后仍然生效。",
+       "标准配队：三种定位各一，属性相同。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Switching",
+      "zh": "切人"
+     },
+     "body": {
+      "en": [
+       "Swaps are near-instant. Use them to chain combos and escape danger.",
+       "- Switching out right after a counter, basic attack or Technique can trigger an off-field follow-up (within about 3 s in one kit).",
+       "- Bring in whoever has skills ready. Pull out a unit that is low on HP."
+      ],
+      "zh": [
+       "切人几乎没有延迟，用来衔接连招和躲避危险。",
+       "- 封灭、普攻或战技后立刻切出，可触发后台追击（有角色技能写明约3秒内）。",
+       "- 换上技能已就绪的角色，把残血角色换下场。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Dodge and counter",
+      "zh": "闪避与封灭"
+     },
+     "body": {
+      "en": [
+       "Perfect dodge (Flash Step) at the last moment freezes time for about 1.5 s. Attack freely.",
+       "- Some units also gain a buff on perfect dodge.",
+       "Purple glow = counter. Press Counter to block and strike back; purple projectiles can be reflected.",
+       "- Other glow colours: guides disagree. Red usually means dodge.",
+       "Auto mode does neither well. Play bosses by hand."
+      ],
+      "zh": [
+       "完美闪避（瞬步）：在最后一刻闪避，触发约1.5秒时停，可放心输出。",
+       "- 部分角色完美闪避后还会获得增益。",
+       "紫光 = 封灭时机。按封灭键格挡并反击，紫色飞行物可以弹回。",
+       "- 其他颜色提示各攻略说法不一，红光一般表示要闪避。",
+       "自动战斗做不好这两件事，Boss请手动打。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Break the shield",
+      "zh": "破防"
+     },
+     "body": {
+      "en": [
+       "Enemies have a blue Spiritual Pressure bar under their HP.",
+       "- Counters drain it fast. When it empties, the enemy breaks (Spiritual Pressure Dissipation).",
+       "- A broken enemy is defenceless and takes heavy damage. Save your ultimate and burst for this window."
+      ],
+      "zh": [
+       "敌人血条下方有一条蓝色灵压条。",
+       "- 封灭能大量削减灵压。灵压清空后敌人破防（灵压溃散）。",
+       "- 破防期间敌人任人宰割，把必杀技和爆发留到这时打。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Gauge and ultimates",
+      "zh": "灵压与必杀技"
+     },
+     "body": {
+      "en": [
+       "Basic attacks fill your Spiritual Pressure gauge. When it is full, hold attack for a charged move.",
+       "- Basic attacks also restore skill energy, so weave them between skills.",
+       "- Ultimates need build-up and have a cooldown. Use them on bosses, elites or broken enemies.",
+       "- Some ultimate buffs carry to the next character after a switch."
+      ],
+      "zh": [
+       "普攻会积攒自身灵压槽，满了以后长按攻击键释放蓄力招式。",
+       "- 普攻还能回复技能能量，技能之间穿插普攻。",
+       "- 必杀技需要积攒并有冷却，留给Boss、精英或破防的敌人。",
+       "- 部分必杀技的增益在切人后会传给下一位角色。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://gamingonphone.com/guides/bleach-soul-resonance-the-complete-combat-system-guide-and-tips",
+    "https://anigacha.com/bleach-soul-resonance/characters/yachiru-kusajishi",
+    "https://www.gacha.gg/bleach-soul-resonance/mechanics",
+    "https://www.233leyuan.com/post-detail/1962622531565934297"
+   ],
+   "checked": "2026-12-04"
+  }
+ ]
+}
