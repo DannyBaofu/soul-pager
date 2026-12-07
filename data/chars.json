@@ -280,7 +280,8 @@
    },
    "reruns": [
     "2026-11-20"
-   ]
+   ],
+   "boost": "Slash"
   },
   {
    "id": "ichigo-bk",
@@ -625,7 +626,8 @@
    "dupes": {
     "en": "B1: team +10% Slash DMG from the start of battle. B2: enemies lose 15% DEF while Mod Enhancement is up; guides call B2 the best place to stop. B3 and B5 add skill levels.",
     "zh": "界限1：开场全队斩属性伤害+10%。界限2：「Mod Enhancement」期间敌人防御-15%，攻略认为停在界限2性价比最高。界限3、5增加技能等级。"
-   }
+   },
+   "boost": "Slash"
   },
   {
    "id": "kisuke",
@@ -812,7 +814,8 @@
    },
    "reruns": [
     "2026-11-20"
-   ]
+   ],
+   "boost": "Strike"
   },
   {
    "id": "candice",
@@ -910,7 +913,8 @@
    },
    "reruns": [
     "2026-11-20"
-   ]
+   ],
+   "boost": "Finesse"
   },
   {
    "id": "uryu-v",
@@ -1555,7 +1559,8 @@
    },
    "reruns": [
     "2026-11-20"
-   ]
+   ],
+   "boost": "Strike"
   },
   {
    "id": "nelliel",
@@ -2195,7 +2200,8 @@
      "en": "Targets: Ultimate Charge first, then 50% Crit Rate, 100% Crit DMG, 3,000 ATK.",
      "zh": "目标：优先充能效率，其次暴击率50%、暴击伤害100%、攻击3000。"
     }
-   }
+   },
+   "boost": "Slash"
   },
   {
    "id": "tosen",
@@ -2281,7 +2287,8 @@
      "en": "Targets: 30% Crit Rate, 100% Crit DMG, 3,500 ATK, 80% Ailment DMG Bonus.",
      "zh": "目标：暴击率30%、暴击伤害100%、攻击3500、异常伤害加成80%。"
     }
-   }
+   },
+   "boost": "Thrust"
   },
   {
    "id": "komamura",
@@ -2361,7 +2368,8 @@
      "en": "Targets: 30% Crit Rate, 100% Crit DMG, 4,500 ATK, 140% Ultimate Charge. An HP build works if you want tougher shields.",
      "zh": "目标：暴击率30%、暴击伤害100%、攻击4500、充能效率140%。想要护盾更厚也可以堆生命。"
     }
-   }
+   },
+   "boost": "Strike"
   },
   {
    "id": "ikkaku",
@@ -3168,7 +3176,8 @@
      "en": "Targets: 200% Ailment DMG Bonus, 130% Ultimate Charge.",
      "zh": "目标：异常伤害加成200%、充能效率130%。"
     }
-   }
+   },
+   "boost": "Thrust"
   },
   {
    "id": "yachiru",
@@ -3259,7 +3268,8 @@
      "en": "Pieces I–III: HP%, ATK%, Ultimate Charge. Aim for about 180% Ultimate Charge.",
      "zh": "I–III号位：生命百分比、攻击百分比、充能效率。充能效率目标约180%。"
     }
-   }
+   },
+   "boost": "Slash"
   },
   {
    "id": "momo",
@@ -3344,7 +3354,8 @@
      "en": "Aim for about 150% Ultimate Charge.",
      "zh": "充能效率目标约150%。"
     }
-   }
+   },
+   "boost": "Spirit"
   },
   {
    "id": "nemu",
@@ -3422,7 +3433,8 @@
      "en": "Targets: about 180% Ultimate Charge, 2,500 ATK.",
      "zh": "目标：充能效率约180%、攻击2500。"
     }
-   }
+   },
+   "boost": "Strike"
   },
   {
    "id": "ururu",
