@@ -1,0 +1,724 @@
+{
+ "updated": "2026-12-04",
+ "items": [
+  {
+   "id": "insight-member",
+   "name": {
+    "en": "Member's Insight",
+    "zh": "队员的心得"
+   },
+   "kind": "exp",
+   "rar": null,
+   "use": {
+    "en": "Character EXP +500.",
+    "zh": "角色经验 +500。"
+   },
+   "from": {
+    "en": "Training Supplies EXP stages (launch guide: Patrol of the World), story, events, codes.",
+    "zh": "特训物资经验关卡（开服攻略称 Patrol of the World）、主线、活动、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "insight-seat",
+   "name": {
+    "en": "Seat Officer's Insight",
+    "zh": "席官的心得"
+   },
+   "kind": "exp",
+   "rar": null,
+   "use": {
+    "en": "Character EXP +3,000.",
+    "zh": "角色经验 +3,000。"
+   },
+   "from": {
+    "en": "Training Supplies EXP stages, story, events, codes.",
+    "zh": "特训物资经验关卡、主线、活动、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "insight-captain",
+   "name": {
+    "en": "Captain's Insight",
+    "zh": "队长的心得"
+   },
+   "kind": "exp",
+   "rar": null,
+   "use": {
+    "en": "Character EXP +10,000.",
+    "zh": "角色经验 +10,000。"
+   },
+   "from": {
+    "en": "Training Supplies EXP stages, story, events, codes.",
+    "zh": "特训物资经验关卡、主线、活动、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "insight-head-captain",
+   "name": {
+    "en": "Head Captain's Insight",
+    "zh": "总队长的心得"
+   },
+   "kind": "exp",
+   "rar": null,
+   "use": {
+    "en": "Character EXP +20,000.",
+    "zh": "角色经验 +20,000。"
+   },
+   "from": {
+    "en": "Higher Training Supplies EXP stages, events, codes.",
+    "zh": "高难度特训物资经验关卡、活动、兑换码。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html"
+   ]
+  },
+  {
+   "id": "tamahagane-1",
+   "name": {
+    "en": "Tamahagane I",
+    "zh": "玉钢 I"
+   },
+   "kind": "weapon",
+   "rar": null,
+   "use": {
+    "en": "Weapon EXP +500.",
+    "zh": "武器经验 +500。"
+   },
+   "from": {
+    "en": "Training Supplies weapon stages (launch guide: Hollow Hunt), codes.",
+    "zh": "特训物资武器关卡（开服攻略称虚狩 Hollow Hunt）、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "tamahagane-2",
+   "name": {
+    "en": "Tamahagane II",
+    "zh": "玉钢 II"
+   },
+   "kind": "weapon",
+   "rar": null,
+   "use": {
+    "en": "Weapon EXP +2,000.",
+    "zh": "武器经验 +2,000。"
+   },
+   "from": {
+    "en": "Training Supplies weapon stages (Hollow Hunt), codes.",
+    "zh": "特训物资武器关卡（虚狩）、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "tamahagane-3",
+   "name": {
+    "en": "Tamahagane III",
+    "zh": "玉钢 III"
+   },
+   "kind": "weapon",
+   "rar": null,
+   "use": {
+    "en": "Weapon EXP +5,000.",
+    "zh": "武器经验 +5,000。"
+   },
+   "from": {
+    "en": "Training Supplies weapon stages (Hollow Hunt), codes.",
+    "zh": "特训物资武器关卡（虚狩）、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "tamahagane-4",
+   "name": {
+    "en": "Tamahagane IV",
+    "zh": "玉钢 IV"
+   },
+   "kind": "weapon",
+   "rar": null,
+   "use": {
+    "en": "Weapon EXP +10,000.",
+    "zh": "武器经验 +10,000。"
+   },
+   "from": {
+    "en": "Higher Training Supplies weapon stages (Hollow Hunt), codes.",
+    "zh": "高难度特训物资武器关卡（虚狩）、兑换码。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "hammer-slash",
+   "name": {
+    "en": "Smith Hammer · Slash",
+    "zh": "锻造锤·斩"
+   },
+   "kind": "weapon",
+   "rar": "I–III",
+   "use": {
+    "en": "Weapon cap of Slash characters (every 10 levels). Other guides call it Slash Weapon Seal.",
+    "zh": "斩属性角色的武器突破（每10级）。也有攻略称作斩之武器印。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Court Guard Practice stages).",
+    "zh": "特训物资（开服攻略称护廷修炼关卡）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html"
+   ]
+  },
+  {
+   "id": "hammer-thrust",
+   "name": {
+    "en": "Smith Hammer · Thrust",
+    "zh": "锻造锤·突"
+   },
+   "kind": "weapon",
+   "rar": "I–III",
+   "use": {
+    "en": "Weapon cap of Thrust characters. Gin's guide lists it as Thrust Weapon Seal I–III.",
+    "zh": "突属性角色的武器突破。市丸银的攻略写作突之武器印 I–III。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Court Guard Practice).",
+    "zh": "特训物资（开服攻略：护廷修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html"
+   ]
+  },
+  {
+   "id": "hammer-spirit",
+   "name": {
+    "en": "Smith Hammer · Spirit",
+    "zh": "锻造锤·灵"
+   },
+   "kind": "weapon",
+   "rar": "I–III",
+   "use": {
+    "en": "Weapon cap of Spirit characters. Aizen's guide lists it as Spirit Weapon Seal I–III.",
+    "zh": "灵属性角色的武器突破。蓝染的攻略写作灵之武器印 I–III。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Court Guard Practice).",
+    "zh": "特训物资（开服攻略：护廷修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-aizen-sosuke-build-guide.html"
+   ]
+  },
+  {
+   "id": "hammer-strike",
+   "name": {
+    "en": "Smith Hammer · Strike",
+    "zh": "锻造锤·打"
+   },
+   "kind": "weapon",
+   "rar": "I–III",
+   "use": {
+    "en": "Weapon cap of Strike characters.",
+    "zh": "打属性角色的武器突破。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Court Guard Practice).",
+    "zh": "特训物资（开服攻略：护廷修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "essence-slash",
+   "name": {
+    "en": "Slash Essence",
+    "zh": "斩之精华"
+   },
+   "kind": "ascend",
+   "rar": "I–III",
+   "use": {
+    "en": "Character level cap of Slash characters (every 10 levels).",
+    "zh": "斩属性角色的等级突破（每10级）。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Karakura Defense stages).",
+    "zh": "特训物资（开服攻略称空座町防卫战关卡）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "essence-thrust",
+   "name": {
+    "en": "Thrust Essence",
+    "zh": "突之精华"
+   },
+   "kind": "ascend",
+   "rar": "I–III",
+   "use": {
+    "en": "Character level cap of Thrust characters.",
+    "zh": "突属性角色的等级突破。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Karakura Defense).",
+    "zh": "特训物资（开服攻略：空座町防卫战）。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html",
+    "https://www.lootbar.com/blog/en/gin-character-guide-in-bleach-soul-resonance.html"
+   ]
+  },
+  {
+   "id": "essence-spirit",
+   "name": {
+    "en": "Spirit Essence",
+    "zh": "灵之精华"
+   },
+   "kind": "ascend",
+   "rar": "I–III",
+   "use": {
+    "en": "Character level cap of Spirit characters. One guide writes Spiritual Power Essence.",
+    "zh": "灵属性角色的等级突破。有攻略写作 Spiritual Power Essence。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Karakura Defense).",
+    "zh": "特训物资（开服攻略：空座町防卫战）。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-aizen-sosuke-build-guide.html"
+   ]
+  },
+  {
+   "id": "essence-strike",
+   "name": {
+    "en": "Strike Essence",
+    "zh": "打之精华"
+   },
+   "kind": "ascend",
+   "rar": "I–III",
+   "use": {
+    "en": "Character level cap of Strike characters.",
+    "zh": "打属性角色的等级突破。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Karakura Defense).",
+    "zh": "特训物资（开服攻略：空座町防卫战）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "book-slash",
+   "name": {
+    "en": "Art of Slash",
+    "zh": "斩术"
+   },
+   "kind": "skill",
+   "rar": "I–III",
+   "use": {
+    "en": "Active skill levels of Slash characters. Some guides say Slash Skill Scroll.",
+    "zh": "斩属性角色的主动技能升级。部分攻略称作斩之技能卷轴。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Academy Training stages).",
+    "zh": "特训物资（开服攻略称学院修炼关卡）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-leveling-guide.html"
+   ]
+  },
+  {
+   "id": "book-thrust",
+   "name": {
+    "en": "Art of Thrust",
+    "zh": "突术"
+   },
+   "kind": "skill",
+   "rar": "I–III",
+   "use": {
+    "en": "Active skill levels of Thrust characters. Gin's guide writes Thrust Skill Scroll I–III.",
+    "zh": "突属性角色的主动技能升级。市丸银的攻略写作突之技能卷轴 I–III。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Academy Training).",
+    "zh": "特训物资（开服攻略：学院修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html"
+   ]
+  },
+  {
+   "id": "book-spirit",
+   "name": {
+    "en": "Art of Spirit",
+    "zh": "灵术"
+   },
+   "kind": "skill",
+   "rar": "I–III",
+   "use": {
+    "en": "Active skill levels of Spirit characters. Aizen's guide calls it a Spirit scroll.",
+    "zh": "灵属性角色的主动技能升级。蓝染的攻略称作灵之卷轴。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Academy Training).",
+    "zh": "特训物资（开服攻略：学院修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-aizen-sosuke-build-guide.html"
+   ]
+  },
+  {
+   "id": "book-strike",
+   "name": {
+    "en": "Art of Strike",
+    "zh": "打术"
+   },
+   "kind": "skill",
+   "rar": "I–III",
+   "use": {
+    "en": "Active skill levels of Strike characters.",
+    "zh": "打属性角色的主动技能升级。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Academy Training).",
+    "zh": "特训物资（开服攻略：学院修炼）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "mark-assault",
+   "name": {
+    "en": "Assault Mark",
+    "zh": "强攻印记"
+   },
+   "kind": "skill",
+   "rar": null,
+   "use": {
+    "en": "Passive skills of Assault characters. Gin's guide calls it a Seal.",
+    "zh": "强攻角色的被动技能升级。市丸银的攻略称作印章（Seal）。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Hollow Elimination stages).",
+    "zh": "特训物资（开服攻略称讨虚关卡）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html"
+   ]
+  },
+  {
+   "id": "mark-tactic",
+   "name": {
+    "en": "Tactic Mark",
+    "zh": "战术印记"
+   },
+   "kind": "skill",
+   "rar": null,
+   "use": {
+    "en": "Passive skills of Tactic characters. Aizen's guide writes Tactical Seal.",
+    "zh": "战术角色的被动技能升级。蓝染的攻略写作 Tactical Seal。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Hollow Elimination).",
+    "zh": "特训物资（开服攻略：讨虚）。"
+   },
+   "days": null,
+   "conf": "guide",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-bankai-build-guide-en.html",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-aizen-sosuke-build-guide.html"
+   ]
+  },
+  {
+   "id": "mark-support",
+   "name": {
+    "en": "Support Mark",
+    "zh": "支援印记"
+   },
+   "kind": "skill",
+   "rar": null,
+   "use": {
+    "en": "Passive skills of Support characters.",
+    "zh": "支援角色的被动技能升级。"
+   },
+   "from": {
+    "en": "Training Supplies (launch guide: Hollow Elimination).",
+    "zh": "特训物资（开服攻略：讨虚）。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  },
+  {
+   "id": "dupe-ascension",
+   "name": {
+    "en": "Duplicate (Boundary Ascension)",
+    "zh": "重复角色（界限突破）"
+   },
+   "kind": "ascend",
+   "rar": null,
+   "use": {
+    "en": "A copy you already own turns into that character's own item for Boundary Ascension I–VI.",
+    "zh": "重复获得的角色会转为该角色专属道具，用于界限突破 I–VI。"
+   },
+   "from": {
+    "en": "Banners and selectors only. Exact item name not confirmed.",
+    "zh": "只能从卡池和自选券获得。道具准确名称未确认。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html"
+   ]
+  },
+  {
+   "id": "corridor-key",
+   "name": {
+    "en": "Corridor Key",
+    "zh": "回廊之匙"
+   },
+   "kind": "stamp",
+   "rar": null,
+   "use": {
+    "en": "Entry to the Stamp Corridor, where core stamps drop.",
+    "zh": "进入刻印回廊的钥匙，核心刻印在此掉落。"
+   },
+   "from": {
+    "en": "Event and login rewards (big batches at anniversaries); also sold in paid packs.",
+    "zh": "活动与登录奖励（周年庆大量发放），也有付费礼包出售。"
+   },
+   "days": null,
+   "conf": "official",
+   "sources": [
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.pocketgamer.com/bleach-soul-resonance/half-year-anniversary/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-leveling-guide.html"
+   ]
+  },
+  {
+   "id": "set-shard",
+   "name": {
+    "en": "Set stamp crafting shard",
+    "zh": "套组刻印合成碎片"
+   },
+   "kind": "stamp",
+   "rar": null,
+   "use": {
+    "en": "Crafts set stamp pieces with random sub stats.",
+    "zh": "合成套组刻印，副属性随机。"
+   },
+   "from": {
+    "en": "Battle Rewind (since mid-2026). Carried over from our stamps guide, not re-checked.",
+    "zh": "历战回溯（2026年中起）。沿用本应用刻印攻略，未重新核实。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://www.taptap.cn/moment/750427015550603020"
+   ]
+  },
+  {
+   "id": "kan",
+   "name": {
+    "en": "Kan",
+    "zh": "环"
+   },
+   "kind": "currency",
+   "rar": null,
+   "use": {
+    "en": "Coin currency spent on upgrades. Exact costs not found.",
+    "zh": "养成用的金币。具体消耗未查到。"
+   },
+   "from": {
+    "en": "Training Supplies coin stages, codes, events.",
+    "zh": "特训物资金币关卡、兑换码、活动。"
+   },
+   "days": null,
+   "conf": "community",
+   "sources": [
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-leveling-guide.html",
+    "https://www.pocketgamer.com/bleach-soul-resonance/codes"
+   ]
+  }
+ ],
+ "byType": {
+  "Slash": {
+   "essence": "essence-slash",
+   "hammer": "hammer-slash",
+   "book": "book-slash"
+  },
+  "Thrust": {
+   "essence": "essence-thrust",
+   "hammer": "hammer-thrust",
+   "book": "book-thrust"
+  },
+  "Spirit": {
+   "essence": "essence-spirit",
+   "hammer": "hammer-spirit",
+   "book": "book-spirit"
+  },
+  "Strike": {
+   "essence": "essence-strike",
+   "hammer": "hammer-strike",
+   "book": "book-strike"
+  }
+ },
+ "byRole": {
+  "Assault": {
+   "mark": "mark-assault"
+  },
+  "Tactic": {
+   "mark": "mark-tactic"
+  },
+  "Support": {
+   "mark": "mark-support"
+  }
+ },
+ "costs": {
+  "charLevel": null,
+  "weaponLevel": null,
+  "skill": null,
+  "ascend": {
+   "what": {
+    "en": "Totals one site lists to build an SSR to Lv80 and Lv90 (caps, weapon and skills). Gin and Aizen show the same numbers.",
+    "zh": "某攻略站列出的SSR角色养到80级、90级的材料总量（含突破、武器、技能）。市丸银与蓝染数字相同。"
+   },
+   "keys": "essence / hammer / book = the character's byType items; mark = its byRole item. Tiers I–III. book counts are written 'N x5' in the source; 'times' holds that 5 (meaning unclear, maybe per skill).",
+   "rows": [
+    {
+     "to": 80,
+     "essence": {
+      "I": 18,
+      "II": 30,
+      "III": 6
+     },
+     "hammer": {
+      "I": 18,
+      "II": 30,
+      "III": 6
+     },
+     "book": {
+      "I": 14,
+      "II": 11,
+      "III": 12,
+      "times": 5
+     },
+     "mark": 56
+    },
+    {
+     "to": 90,
+     "essence": {
+      "I": 18,
+      "II": 30,
+      "III": 13
+     },
+     "hammer": {
+      "I": 18,
+      "II": 30,
+      "III": 13
+     },
+     "book": {
+      "I": 14,
+      "II": 11,
+      "III": 22,
+      "times": 5
+     },
+     "mark": 72
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-aizen-sosuke-build-guide.html",
+    "https://www.lootbar.com/blog/en/gin-character-guide-in-bleach-soul-resonance.html"
+   ]
+  },
+  "weaponCap": {
+   "what": {
+    "en": "Weapons need a cap item every 10 levels; max weapon level was 100 at launch (one guide).",
+    "zh": "武器每10级需要突破材料；开服时武器最高100级（单一攻略）。"
+   },
+   "conf": "community",
+   "sources": [
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ]
+  }
+ }
+}

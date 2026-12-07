@@ -225,13 +225,13 @@
      "body": {
       "en": [
        "- Using auto on bosses. Auto does not perfect dodge or counter; play bosses by hand.",
-       "- Mixing damage types. Same-type teams get team passives; match the type the stage recommends.",
+       "- Mixing damage types. Type buffs in kits only help matching allies, and mono-type modes cut other types’ damage. Match the stage’s type.",
        "- Never switching. Swapping out right after a counter or skill can trigger follow-up attacks.",
        "- Running without a Tactic unit. Only Tactic units have a Battlefield Skill."
       ],
       "zh": [
        "- Boss战开自动。自动不会完美闪避和封灭，Boss请手动打。",
-       "- 混搭属性。同属性队伍有团队被动，并尽量对上关卡推荐属性。",
+       "- 混搭属性。角色技能里的属性增益只对同属性队友生效，单属性玩法还会削弱其他属性的伤害。尽量对上关卡推荐属性。",
        "- 从不切人。封灭或放技能后立刻切人，可触发后台追击。",
        "- 队伍里没有战术角色。只有战术角色拥有战场技。"
       ]
@@ -243,7 +243,8 @@
     "https://vortexgaming.io/en/postdetail/599409",
     "https://anigacha.com/bleach-soul-resonance/new-player/",
     "https://gamingonphone.com/guides/bleach-soul-resonance-the-complete-combat-system-guide-and-tips",
-    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/core-team-building-guide.html"
    ],
    "checked": "2026-12-04"
   },
@@ -785,27 +786,49 @@
     "zh": "养成材料与刷取地点"
    },
    "summary": {
-    "en": "What each upgrade needs, where it drops, and a daily stamina plan.",
-    "zh": "各项养成需要什么、在哪刷，以及每日体力规划。"
+    "en": "What each upgrade needs, where it drops, rough totals, and a daily stamina plan.",
+    "zh": "各项养成需要什么、在哪刷、大致总量，以及每日体力规划。"
    },
    "sections": [
     {
      "h": {
-      "en": "Character EXP",
-      "zh": "角色经验"
+      "en": "Where things drop",
+      "zh": "材料在哪刷"
      },
      "body": {
       "en": [
-       "Insight books level characters:",
-       "- Member's 500, Seat Officer's 3,000, Captain's 10,000, Head Captain's 20,000 EXP.",
-       "- Farm EXP stages unlocked by the story; dailies and events give many more.",
-       "- The cap every 10 levels needs Essences of the character's type (Karakura Defense stages)."
+       "Almost every upgrade material comes from the stamina stages in Training Supplies.",
+       "- CN splits them into Basic Materials (EXP, weapon EXP, Kan) and an ascension group (caps, skills).",
+       "- Launch guides name the stages: Patrol of the World, Hollow Hunt, Karakura Defense, Court Guard Practice, Academy Training, Hollow Elimination.",
+       "- Land of Trials is a different menu: Realm of Mutation (set stamps) and Stamp Corridor (core stamps).",
+       "Tip: tap a missing item on the upgrade screen to jump to its stage."
       ],
       "zh": [
-       "心得（经验书）用于提升角色等级：",
-       "- 队员 500、席官 3,000、队长 10,000、总队长 20,000 经验。",
-       "- 在主线解锁的经验关卡刷，日常和活动也会大量发放。",
-       "- 每10级的上限突破需要对应属性的精华（空座町防卫战关卡）。"
+       "几乎所有养成材料都来自特训物资里消耗体力的关卡。",
+       "- 国服分为「基础材料」（经验、武器经验、环）和「养成解放」（突破、技能）两类。",
+       "- 开服攻略给出的关卡名：Patrol of the World、虚狩、空座町防卫战、护廷修炼、学院修炼、讨虚。",
+       "- 试炼之地是另一个入口：异变之境（套组刻印）和刻印回廊（核心刻印）。",
+       "技巧：在养成界面点击缺少的材料，可直接跳到掉落关卡。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Character level and caps",
+      "zh": "角色等级与突破"
+     },
+     "body": {
+      "en": [
+       "Insight books give EXP: Member's 500, Seat Officer's 3,000, Captain's 10,000, Head Captain's 20,000.",
+       "- Every 10 levels the cap needs Essences of the character's type (Slash, Thrust, Spirit, Strike), tiers I–III.",
+       "- One site lists, per SSR to Lv80: Essence I ×18, II ×30, III ×6. To Lv90: III rises to ×13.",
+       "- Spend EXP on your core three first."
+      ],
+      "zh": [
+       "心得提供经验：队员的心得500、席官3,000、队长10,000、总队长20,000。",
+       "- 每10级突破需要对应属性（斩、突、灵、打）的精华，分 I–III 级。",
+       "- 有攻略站列出：每个SSR养到80级需精华 I×18、II×30、III×6；到90级 III 增至×13。",
+       "- 经验优先给核心三人。"
       ]
      }
     },
@@ -816,58 +839,60 @@
      },
      "body": {
       "en": [
-       "Tamahagane I–IV give 500 / 2,000 / 5,000 / 10,000 weapon EXP.",
-       "- Farm Hollow Hunt stages.",
-       "- Weapon caps also need Smith Hammers from Court Guard Practice (launch-era guide).",
-       "- Weapon level is one of the biggest stat gains. Level your main damage dealer's weapon early."
+       "Tamahagane I–IV give 500 / 2,000 / 5,000 / 10,000 weapon EXP (Hollow Hunt stages).",
+       "- Every 10 weapon levels needs a type-matched cap item: Smith Hammer, also called Weapon Seal. Launch stage: Court Guard Practice.",
+       "- Same counts as Essences in the Lv80/Lv90 totals above.",
+       "- Max weapon level was 100 at launch. Weapon level is a big stat gain, so level your main DPS's first."
       ],
       "zh": [
-       "玉钢 I–IV 分别提供500 / 2,000 / 5,000 / 10,000 武器经验。",
-       "- 在虚狩关卡刷取。",
-       "- 武器突破还需要锻造锤，在护廷修炼关卡获得（开服时期攻略）。",
-       "- 武器等级带来的属性提升很大，主力输出的武器优先升。"
+       "玉钢 I–IV 分别提供500 / 2,000 / 5,000 / 10,000 武器经验（虚狩关卡）。",
+       "- 武器每10级突破需要同属性的突破道具：锻造锤，也有攻略称作武器印。开服关卡：护廷修炼。",
+       "- 在上面80/90级总量里，数量与精华相同。",
+       "- 开服时武器最高100级。武器等级加成很大，主力输出的武器先升。"
       ]
      }
     },
     {
      "h": {
-      "en": "Skills",
-      "zh": "技能"
+      "en": "Skills and passives",
+      "zh": "技能与被动"
      },
      "body": {
       "en": [
-       "Names differ between guides:",
-       "- Active skills: type books such as Art of Slash, from Academy Training.",
-       "- Passives: role Marks (Assault, Tactic, Support), from Hollow Elimination.",
-       "- Other guides say Land of Trials and Training Supplies. Trust the item's source button.",
-       "Ultimates gain the most per level; raise your main damage dealer's first.",
-       "Liberation books: we found no reliable source. Check the in-game item text."
+       "- Active skills: type books, e.g. Art of Slash (other guides: Slash Skill Scroll), tiers I–III. Launch stage: Academy Training.",
+       "- Passives: role Marks (Assault, Tactic, Support; some guides say Seals). Launch stage: Hollow Elimination.",
+       "- One site's Lv80 total: Marks ×56; Lv90: ×72.",
+       "Ultimates gain the most per level, so raise your main DPS's ultimate first.",
+       "Check the role on the item: one guide lists Tactic Marks for an Assault unit."
       ],
       "zh": [
-       "各攻略叫法不一：",
-       "- 主动技能：按属性区分的技能书（如斩术），在学院修炼关卡获得。",
-       "- 被动技能：按定位区分的印记（强攻、战术、支援），在讨虚关卡获得。",
-       "- 也有攻略说在试炼之地、特训物资获得。以道具的获取途径为准。",
+       "- 主动技能：按属性的技能书，如斩术（也有攻略称斩之技能卷轴），分 I–III 级。开服关卡：学院修炼。",
+       "- 被动技能：按定位的印记（强攻、战术、支援；也有攻略称印章）。开服关卡：讨虚。",
+       "- 有攻略站列出：养到80级需印记×56，90级×72。",
        "必杀技每级提升最大，主力输出的必杀技先升。",
-       "「Liberation」类书籍：没找到可靠来源，请以游戏内道具说明为准。"
+       "以道具上的定位为准：有攻略给强攻角色写的是战术印记。"
       ]
      }
     },
     {
      "h": {
-      "en": "Coins and duplicates",
-      "zh": "金币与重复角色"
+      "en": "Duplicates, stamps and Kan",
+      "zh": "重复角色、刻印与环"
      },
      "body": {
       "en": [
-       "Kan is the coin currency. Codes and events hand it out.",
-       "- Duplicates feed Boundary Ascension I–VI. I, II, IV and VI add passives; III and V add +2 to several skills.",
-       "- In the upgrade screen, tap a missing item's icon to jump to where it drops."
+       "- Duplicates turn into that character's item for Boundary Ascension I–VI.",
+       "- Weapon stamps rise W1–W5 by fusing duplicates; no stamp EXP item found.",
+       "- Corridor Keys open the Stamp Corridor. Events and anniversaries hand out big batches.",
+       "- Set stamp shards craft set pieces (Battle Rewind drops them).",
+       "- Kan: coin from Training Supplies, codes and events."
       ],
       "zh": [
-       "环是金币类货币，兑换码和活动都会发放。",
-       "- 重复角色用于界限突破 I–VI：I、II、IV、VI 解锁被动，III、V 让多个技能+2级。",
-       "- 在养成界面点击缺少的材料图标，可直接跳到掉落关卡。"
+       "- 重复角色会转为该角色专属道具，用于界限突破 I–VI。",
+       "- 武器刻印靠重复刻印升到 W1–W5；没找到刻印经验道具。",
+       "- 回廊之匙用于进入刻印回廊，活动和周年庆会大量发放。",
+       "- 套组刻印碎片可合成套组刻印（历战回溯掉落）。",
+       "- 环：金币，来自特训物资、兑换码和活动。"
       ]
      }
     },
@@ -878,20 +903,18 @@
      },
      "body": {
       "en": [
-       "- 1. Do daily missions first; they give the best return.",
-       "- 2. Spend on whatever your core three are stuck on: EXP, Tamahagane or skill books.",
-       "- 3. During double-drop events, spend there first (CN: first 3 Realm and first 5 Training Supplies clears a day).",
-       "- 4. Never let stamina sit at the cap.",
-       "- 5. Use the quick-clear (sweep) option on stages you have beaten.",
-       "The monthly card adds 60 stamina a day. Regen is disputed: 1 per 12 min (global, unverified) vs 1 per 6 min (CN guide)."
+       "- 1. Daily missions first; best return.",
+       "- 2. Spend stamina on whatever your core three are stuck on.",
+       "- 3. Double-drop events: Supplies Delivery (Training Supplies) and Fated Meeting (Realm of Mutation). CN: a run uses 2 drop counts for double rewards.",
+       "- 4. Never let stamina sit at the cap. Sweep cleared stages.",
+       "Monthly card: +60 stamina a day. Regen (1 per 12 or 6 min) and the reset hour are still unconfirmed."
       ],
       "zh": [
        "- 1. 先做日常任务，收益最高。",
-       "- 2. 核心三人缺什么就刷什么：经验、玉钢或技能书。",
-       "- 3. 有双倍掉落活动时优先刷（国服：每天前3次异变之境、前5次特训物资翻倍）。",
-       "- 4. 别让体力停在上限。",
-       "- 5. 已通关的关卡用扫荡快速完成。",
-       "月卡每天额外给60体力。恢复速度存疑：国际服称每12分钟1点（未核实），国服攻略称每6分钟1点。"
+       "- 2. 核心三人缺什么就刷什么。",
+       "- 3. 双倍活动：物资派送（特训物资）、邂逅之刻（异变之境）。国服：每次挑战消耗2次掉落次数，奖励翻倍。",
+       "- 4. 别让体力停在上限，已通关的关卡用扫荡。",
+       "月卡每天+60体力。恢复速度（每12或6分钟1点）和每日刷新时刻仍未确认。"
       ]
      }
     }
@@ -899,9 +922,9 @@
    "conf": "community",
    "sources": [
     "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-level-up-guide-en.html",
-    "https://gamingonphone.com/guides/bleach-soul-resonance-guide-tips-to-increase-your-power-quickly/",
-    "https://www.gacha.gg/bleach-soul-resonance/mechanics",
-    "https://www.taptap.cn/moment/750427015550603020"
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/",
+    "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html",
+    "https://www.taptap.cn/moment/804009599341430569"
    ],
    "checked": "2026-12-04"
   },
@@ -1058,6 +1081,980 @@
    "checked": "2026-12-04"
   },
   {
+   "id": "mode-frenzy",
+   "tag": "modes",
+   "title": {
+    "en": "Frenzy Feast",
+    "zh": "激斗盛宴"
+   },
+   "summary": {
+    "en": "Weekly boss score attack with a fixed type per boss. Bring that type, play by hand, collect the weekly Jade.",
+    "zh": "每周Boss积分挑战，每个Boss指定属性。带对应属性、手动打，领每周灵玉。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "A weekly score attack against a set of bosses. The faster and cleaner the kill, the higher the score.",
+       "- Score tiers unlock the weekly rewards, Jade included.",
+       "- Each boss asks for one damage type. Other types deal heavily reduced damage here.",
+       "- Also written Frenzied Feast, Frenzy Fight or Battle Feast."
+      ],
+      "zh": [
+       "每周对一组Boss打分。击杀越快、打得越干净，分数越高。",
+       "- 达到分数档位即可领取每周奖励，包括灵玉。",
+       "- 每个Boss指定一种属性，其他属性在这里伤害会被大幅削减。",
+       "- 英文也写作 Frenzied Feast、Frenzy Fight 或 Battle Feast。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to unlock",
+      "zh": "如何解锁"
+     },
+     "body": {
+      "en": [
+       "Opens with account level. One beginner guide says you face 3 bosses from account level 65; lower levels see fewer.",
+       "- The exact unlock level is not confirmed."
+      ],
+      "zh": [
+       "随账号等级开放。有新手攻略称账号65级起可挑战3个Boss，等级低时数量更少。",
+       "- 具体解锁等级未确认。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "Weekly Jade by score tier, one of the steadiest free Jade sources.",
+       "- Launch-era figure: up to 450 Jade a week plus about 120 per boss from missions. Not re-confirmed for today.",
+       "- Half-anniversary (CN 15 May 2026) added a limited mode, 决战虚夜宫 (Las Noches showdown, our translation). Guides say it had server-wide rankings."
+      ],
+      "zh": [
+       "按分数档位每周发灵玉，是最稳定的免费灵玉来源之一。",
+       "- 开服时数据：每周最多450灵玉，另有每个Boss约120灵玉的任务奖励。目前数值未重新核实。",
+       "- 半周年（国服2026年5月15日）加入限时模式「决战虚夜宫」，攻略称设有全服排名。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset",
+      "zh": "刷新"
+     },
+     "body": {
+      "en": [
+       "Resets weekly; the bosses and their types rotate.",
+       "- CN added Sweep in June 2026. If you see a Sweep button, use it on bosses you have already cleared.",
+       "- Exact reset day and hour: check the timer in the mode."
+      ],
+      "zh": [
+       "每周刷新，Boss及其指定属性会轮换。",
+       "- 国服2026年6月加入扫荡。看到扫荡按钮时，已通关的Boss可直接扫荡。",
+       "- 具体刷新日期和时刻以模式内倒计时为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "高分技巧"
+     },
+     "body": {
+      "en": [
+       "- Play by hand. Perfect dodges and counters drain the boss's Spiritual Pressure; guides say manual play ranks higher.",
+       "- Hold your Ultimate and burst for the break window.",
+       "- Build two or three teams of different types so every weekly boss is covered.",
+       "- Do it early in the week, not in the last hour."
+      ],
+      "zh": [
+       "- 手动打。完美闪避和封灭能削减Boss灵压，攻略称手动打排名更高。",
+       "- 必杀技和爆发留到破防窗口。",
+       "- 养两到三支不同属性的队伍，保证每周Boss都能应对。",
+       "- 周初就打，别拖到最后一小时。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Which teams",
+      "zh": "用什么队"
+     },
+     "body": {
+      "en": [
+       "Mono-type: all three units should match the boss's type.",
+       "- Best shape: one Assault, one Tactic, one Support of that type (see Team building).",
+       "- Kits that buff a type (e.g. Byakuya's +30% Slash field skill) only pay off here if the whole team shares it."
+      ],
+      "zh": [
+       "单属性：三人都要和Boss指定属性一致。",
+       "- 最佳结构：同属性的强攻、战术、支援各一（见配队指南）。",
+       "- 增幅某属性的技能（如白哉战场技斩伤+30%）只有全队同属性时才能吃满。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Bringing an off-type unit. It does very little damage in this mode.",
+       "- Running it on auto. Auto won't perfect dodge or counter.",
+       "- Leaving it to the last day and missing the weekly Jade."
+      ],
+      "zh": [
+       "- 带了不对属性的角色，在此模式几乎打不出伤害。",
+       "- 开自动打。自动不会完美闪避，也不会封灭。",
+       "- 拖到最后一天才打，错过每周灵玉。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/core-team-building-guide.html",
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.taptap.cn/moment/810987798126397168",
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-beginners-guide/"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-rewind",
+   "tag": "modes",
+   "title": {
+    "en": "Battle Rewind",
+    "zh": "历战回溯"
+   },
+   "summary": {
+    "en": "Weekly rematches with story bosses. Drops stamps, stamp materials and set crafting shards.",
+    "zh": "每周重战剧情Boss，掉落刻印、刻印材料和套组刻印合成碎片。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "A weekly boss challenge against bosses from the story. At launch they were Kisuke Urahara and Sōsuke Aizen.",
+       "- Several difficulty levels; higher ones pay more."
+      ],
+      "zh": [
+       "每周的Boss挑战，对手来自剧情。开服时为浦原喜助和蓝染惣右介。",
+       "- 分多个难度，难度越高奖励越多。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "- Stamps and stamp upgrade materials.",
+       "- Set stamp crafting shards: added on CN in June 2026 and now on global.",
+       "- Shards let you craft set pieces instead of relying only on Realm of Mutation drops."
+      ],
+      "zh": [
+       "- 刻印及刻印养成材料。",
+       "- 套组刻印合成碎片：国服2026年6月加入，国际服现已同步。",
+       "- 有了碎片就能合成套组刻印，不必全靠异变之境掉落。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset and schedule",
+      "zh": "刷新与时间"
+     },
+     "body": {
+      "en": [
+       "Weekly. Launch-era guides said harder levels open later in the week, so clear it near the week's end.",
+       "- Which bosses are up now and the exact open days are not confirmed. Check the mode's timer."
+      ],
+      "zh": [
+       "每周刷新。开服时期攻略称高难度在周内后期开放，建议临近周末再打。",
+       "- 当前Boss与具体开放日未确认，请看模式内倒计时。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- Some Bonds give +10% damage in this mode. Field the paired units when you have them.",
+       "- Play by hand: counter purple attacks and save burst for the break.",
+       "- Use a team that matches the boss's recommended type."
+      ],
+      "zh": [
+       "- 部分羁绊在此模式提供+10%伤害，有对应角色时一起上场。",
+       "- 手动打：紫光攻击要封灭，爆发留到破防。",
+       "- 用与Boss推荐属性一致的队伍。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Skipping it. The crafting shards are a steady source of set stamps.",
+       "- Clearing it on day 1 when the top level isn't open yet (launch-era rule; check yours)."
+      ],
+      "zh": [
+       "- 不打。合成碎片是套组刻印的稳定来源。",
+       "- 周一就打完，结果最高难度还没开放（开服时期规则，请以你的版本为准）。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.taptap.cn/moment/810987798126397168"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-ua",
+   "tag": "modes",
+   "title": {
+    "en": "Unknown Adventure",
+    "zh": "未知冒险"
+   },
+   "summary": {
+    "en": "Roguelike runs: pick nodes, stack Secrets, beat the boss. Seasons, an adventure level and its own shop.",
+    "zh": "肉鸽式闯关：选节点、叠秘闻、打Boss。有赛季、冒险等级和专属商店。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "A roguelike mode, often compared to Honkai: Star Rail's Simulated Universe.",
+       "- Each run you choose nodes on a map and pick Secrets: buffs that shape the run.",
+       "- Secrets come in themed groups; CN added 10th Division Secrets in June 2026.",
+       "- A Swift mode exists for quicker runs."
+      ],
+      "zh": [
+       "肉鸽类玩法，常被拿来和《崩坏：星穹铁道》的模拟宇宙比较。",
+       "- 每次闯关在地图上选择节点，并挑选秘闻（影响本局的增益）。",
+       "- 秘闻按主题分组，国服2026年6月新增十番队秘闻。",
+       "- 另有迅疾模式，用于快速通关。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "- Adventure level rewards: runs raise your level, and each level pays out.",
+       "- Currency for the Unknown Adventure exchange shop.",
+       "- CN raised the level cap in May 2026 and to 100 in Dec 2026, with matching new rewards."
+      ],
+      "zh": [
+       "- 冒险等级奖励：闯关提升等级，每级都有奖励。",
+       "- 未知冒险兑换商店的代币。",
+       "- 国服2026年5月提高了等级上限，12月提升至100级，并配套新增奖励。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Season and reset",
+      "zh": "赛季与刷新"
+     },
+     "body": {
+      "en": [
+       "Global: a new season comes in anniversary phase 2 (December 2026): new bosses, your own setup, a points leaderboard.",
+       "- Exact global dates are not announced.",
+       "- CN opened a Showdown (决战) mode on 2 Dec 2026.",
+       "- A launch guide said rewards reset weekly. Not confirmed for the new season; follow the in-mode timer."
+      ],
+      "zh": [
+       "国际服：周年第二阶段（2026年12月）开启新赛季：新Boss、自由搭配、积分排行榜。",
+       "- 国际服具体日期未公布。",
+       "- 国服已于2026年12月2日开放「决战」模式。",
+       "- 开服攻略称奖励每周刷新，新赛季是否如此未确认，以模式内倒计时为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- Choose Secrets yourself on runs that count. The game gives you the pick for a reason.",
+       "- Swift mode has a Full Auto option (CN May 2026) that picks Secrets and nodes at random. Fine for farming levels, weak for leaderboard runs.",
+       "- The new season ranks you on points and lets you build your own setup. Plan it around your best-built team."
+      ],
+      "zh": [
+       "- 重要的局自己挑秘闻，别交给随机。",
+       "- 迅疾模式有「完全自动」（国服2026年5月），会随机选秘闻和节点。刷等级可以，冲排行榜不行。",
+       "- 新赛季按积分排名，可自由搭配。围绕你练度最高的队伍来规划。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Which teams",
+      "zh": "用什么队"
+     },
+     "body": {
+      "en": [
+       "No source ranks teams or characters for this mode separately yet.",
+       "- Use your strongest built team, ideally Assault + Tactic + Support of one type.",
+       "- Treat general tier lists as a rough guide only; they were not made for this mode."
+      ],
+      "zh": [
+       "目前还没有攻略单独为此模式给出队伍或角色排名。",
+       "- 用你练度最高的队伍，最好是同属性的强攻＋战术＋支援。",
+       "- 通用强度榜只能粗略参考，它们并非针对此模式。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Forgetting the exchange shop before a season ends.",
+       "- Using Full Auto for leaderboard score.",
+       "- Ignoring adventure level rewards; they are free resources."
+      ],
+      "zh": [
+       "- 赛季结束前忘了去兑换商店。",
+       "- 冲排行榜分数时用完全自动。",
+       "- 忽略冒险等级奖励，这些都是白送的资源。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns",
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.taptap.cn/moment/810987798126397168",
+    "https://news.17173.com/content/11242026/190601146.shtml"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-guild",
+   "tag": "modes",
+   "title": {
+    "en": "Guild Challenge (guild boss)",
+    "zh": "公会BOSS（公会挑战）"
+   },
+   "summary": {
+    "en": "A guild damage race against bosses split into floors. Feeds the guild shop.",
+    "zh": "公会成员对分层Boss打伤害，收益用于公会商店。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "Guild members deal damage to a guild boss. It is split into floors (Challenge I, II, III...).",
+       "- New floors arrive with updates. CN had floor VI by early 2026; its boss is a Fused Menos.",
+       "- A good way to track how much your damage has grown."
+      ],
+      "zh": [
+       "公会成员共同对公会Boss造成伤害，按层划分（挑战I、II、III……）。",
+       "- 新层会随版本加入。国服2026年初已开放第VI层，Boss为大虚融合体。",
+       "- 很适合用来观察自己的伤害成长。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to unlock",
+      "zh": "如何解锁"
+     },
+     "body": {
+      "en": [
+       "Join a guild. The account level for guilds is not confirmed.",
+       "- Pick an active guild. Players note active guilds clear the current floors quickly."
+      ],
+      "zh": [
+       "加入公会即可。公会开放所需账号等级未确认。",
+       "- 选活跃的公会。玩家反映活跃公会能很快打完当前所有层。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "- Guild activity feeds the guild shop. Buy Guild Ectoplasm every restock.",
+       "- Exact reward amounts: check the guild screen. Players have asked for better guild rewards, so they may change."
+      ],
+      "zh": [
+       "- 公会活动支撑公会商店，每次刷新都买公会灵质。",
+       "- 具体奖励数量以公会界面为准。玩家一直呼吁提高公会奖励，之后可能调整。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset",
+      "zh": "刷新"
+     },
+     "body": {
+      "en": [
+       "Not confirmed. Players talk about weekly attempts and monthly guild progress, but no source states the cycle.",
+       "- Check the timer on the guild boss screen."
+      ],
+      "zh": [
+       "未确认。玩家提到每周次数和每月公会进度，但没有来源明确给出周期。",
+       "- 请看公会Boss界面的倒计时。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- Use your best team of the type the floor recommends.",
+       "- Fused Menos (floor VI): CN's May 2026 patch stopped it splitting into upper and lower halves, so it is one target now.",
+       "- Break first, then burst. Damage races reward clean break windows."
+      ],
+      "zh": [
+       "- 用该层推荐属性中你最强的队伍。",
+       "- 大虚融合体（第VI层）：国服2026年5月起不再分成上下半身，现在只有一个目标。",
+       "- 先破防再爆发，伤害竞赛靠干净的破防窗口。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Staying in a dead guild. You miss both shop currency and floor clears.",
+       "- Skipping the guild shop restock."
+      ],
+      "zh": [
+       "- 待在不活跃的公会，商店代币和层数奖励都会错过。",
+       "- 公会商店刷新后忘了买。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.taptap.cn/moment/750427015550603020",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/half-anniversary-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-coop",
+   "tag": "modes",
+   "title": {
+    "en": "Cooperative Campaign",
+    "zh": "协战征伐"
+   },
+   "summary": {
+    "en": "Team up against a rotating boss. Weekly rewards; a 3-minute timer and auto battle on CN.",
+    "zh": "组队挑战轮换Boss，有每周奖励；国服有3分钟时限和自动战斗。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "A co-op boss fight with other players. The boss rotates each period.",
+       "- CN bosses have included Yammy and a White Sand Guardian.",
+       "- Players say the rotation repeats often and ask for more bosses."
+      ],
+      "zh": [
+       "与其他玩家组队打Boss，Boss按期轮换。",
+       "- 国服出现过牙密、白沙守护者等Boss。",
+       "- 玩家反映轮换重复较多，希望加入更多Boss。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "Weekly rewards including Jade. Amounts differ between guides; check the reward list in the mode."
+      ],
+      "zh": [
+       "每周奖励含灵玉。各攻略给出的数量不一，以模式内奖励列表为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset",
+      "zh": "刷新"
+     },
+     "body": {
+      "en": [
+       "Rewards reset weekly; the boss changes with each period.",
+       "- Since CN's Dec 2025 update, each fight has a 3-minute limit."
+      ],
+      "zh": [
+       "奖励每周刷新，Boss随每期更换。",
+       "- 国服2025年12月更新后，每场限时3分钟。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- The 3-minute timer means damage matters. Bring your strongest team, not a filler.",
+       "- Counters on purple attacks break the boss faster for everyone.",
+       "- Auto battle exists (CN Dec 2025) but loses counters. Use it only on bosses you outclass."
+      ],
+      "zh": [
+       "- 3分钟时限下伤害很关键，带最强的队伍，别凑数。",
+       "- 紫光攻击封灭，能让大家更快破防。",
+       "- 有自动战斗（国服2025年12月），但不会封灭，只在碾压Boss时使用。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Going in under-built and running out the timer for the whole group.",
+       "- Forgetting it before the weekly reset."
+      ],
+      "zh": [
+       "- 练度不够就进场，拖到超时连累全队。",
+       "- 每周刷新前忘了打。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.taptap.cn/moment/750427015550603020",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/half-anniversary-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-stamps",
+   "tag": "modes",
+   "title": {
+    "en": "Realm of Mutation and Stamp Corridor",
+    "zh": "异变之境与刻印回廊"
+   },
+   "summary": {
+    "en": "The two stamp farms: set stamps from the Realm, core stamps from the Corridor.",
+    "zh": "两大刻印产地：异变之境出套组刻印，刻印回廊出核心刻印。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What they are",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "- Realm of Mutation: stages that drop set stamps (3-piece sets).",
+       "- Stamp Corridor: runs that cost Corridor Keys and drop core stamps.",
+       "Both open early; 5★ set pieces start dropping around account level 45."
+      ],
+      "zh": [
+       "- 异变之境：掉落套组刻印（三件一套）的关卡。",
+       "- 刻印回廊：消耗回廊之匙，掉落核心刻印。",
+       "两者开放较早；约45级起异变之境开始掉5星套组。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Realm of Mutation",
+      "zh": "异变之境"
+     },
+     "body": {
+      "en": [
+       "- 2 free runs a day (global).",
+       "- Multi-run: up to 3x per clear (CN, June 2026).",
+       "- A stage where you pick one set to raise its drop chance (CN, Dec 2025). Use it once you know your target set."
+      ],
+      "zh": [
+       "- 国际服每天2次免费。",
+       "- 多倍挑战：每次最多3倍（国服2026年6月）。",
+       "- 「未定奇境」关卡可自选一个套组提高出现概率（国服2025年12月）。确定目标套装后就刷这里。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Stamp Corridor",
+      "zh": "刻印回廊"
+     },
+     "body": {
+      "en": [
+       "- Each run costs a Corridor Key. Keys come from events and rewards (the half-anniversary gave 10).",
+       "- Pity bar: when it fills, your next run is a guaranteed Hidden Path, the bonus route.",
+       "- Some event units' core stamps can be found here (CN noted Ulquiorra's)."
+      ],
+      "zh": [
+       "- 每次挑战消耗1把回廊之匙，钥匙来自活动和各类奖励（半周年送了10把）。",
+       "- 保底进度：进度满后，下一次必定进入隐秘之径（奖励路线）。",
+       "- 部分角色的核心刻印可在此获得（国服公告提到乌尔奇奥拉）。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset and events",
+      "zh": "刷新与活动"
+     },
+     "body": {
+      "en": [
+       "Realm free runs reset daily.",
+       "- Double-drop events (CN name 邂逅之刻) double Realm rewards, e.g. the first 3 clears a day, for about 7 days.",
+       "- CN ran one from 2 Dec 2026. Global date not announced."
+      ],
+      "zh": [
+       "异变之境的免费次数每日刷新。",
+       "- 双倍活动「邂逅之刻」期间异变之境奖励翻倍（如每天前3次），约持续7天。",
+       "- 国服于2026年12月2日开启一轮，国际服日期未公布。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- Use both free Realm runs every day, even before level 45.",
+       "- Save stamina for double-drop weeks and spend it here then.",
+       "- Farm one set for one unit, your main Assault, before spreading out.",
+       "- Don't spend Corridor Keys randomly; watch the pity bar."
+      ],
+      "zh": [
+       "- 每天用掉异变之境的2次免费，45级前也一样。",
+       "- 把体力留到双倍周，集中在这里花。",
+       "- 先给主力强攻刷齐一套，再分给其他人。",
+       "- 回廊之匙别乱用，留意保底进度。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Grinding low-rarity sets before level 45.",
+       "- Ignoring Battle Rewind shards, the other way to get set pieces."
+      ],
+      "zh": [
+       "- 45级前狂刷低稀有度套装。",
+       "- 忽视历战回溯的合成碎片，那是获取套组刻印的另一条路。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://www.taptap.cn/moment/750427015550603020",
+    "https://www.taptap.cn/moment/810987798126397168",
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://news.17173.com/content/11242026/190601146.shtml"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-tower",
+   "tag": "modes",
+   "title": {
+    "en": "Trial Tower",
+    "zh": "试炼之塔"
+   },
+   "summary": {
+    "en": "Climb floors with a fixed type per floor. First clears pay summon tickets. Needs several mono-type teams.",
+    "zh": "逐层挑战，每层指定属性，首通送抽取券。需要多支单属性队。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What it is",
+      "zh": "玩法简介"
+     },
+     "body": {
+      "en": [
+       "A floor-by-floor challenge. Each floor sets a type; off-type units deal heavily reduced damage.",
+       "- The CN notice calls it 历练之塔. New floors come with updates."
+      ],
+      "zh": [
+       "逐层挑战。每层指定一种属性，非指定属性的伤害会被大幅削减。",
+       "- 国服公告写作「历练之塔」，新层随版本更新加入。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rewards",
+      "zh": "奖励"
+     },
+     "body": {
+      "en": [
+       "- Guides list summon tickets as the main reward.",
+       "- Exact rewards per floor are not documented; check the floor's reward preview."
+      ],
+      "zh": [
+       "- 攻略称主要奖励是抽取券。",
+       "- 每层具体奖励没有资料，以该层的奖励预览为准。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset and new floors",
+      "zh": "刷新与新层"
+     },
+     "body": {
+      "en": [
+       "Whether cleared floors reset is not confirmed.",
+       "- CN added a limited Endless Trial mode on 29 May 2026.",
+       "- How often new floors arrive is not confirmed. A rumoured 5 floors every 3 months was a player wish, not news."
+      ],
+      "zh": [
+       "已通关的层是否会重置，尚未确认。",
+       "- 国服于2026年5月29日加入限时模式「无尽历练」。",
+       "- 新层更新频率未确认。所谓每3个月5层只是玩家期望，不是官方消息。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "打法要点"
+     },
+     "body": {
+      "en": [
+       "- Read the floor's type first and bring three units of it.",
+       "- Build two or three mono-type teams over time; one team can't clear every floor.",
+       "- Stuck? Come back after a weapon or skill upgrade rather than retrying."
+      ],
+      "zh": [
+       "- 先看该层指定属性，带三名同属性角色。",
+       "- 逐步养出两到三支单属性队，一支队打不完所有层。",
+       "- 卡关了就先去升武器或技能，别硬磨。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Forcing a floor with your best off-type team. The damage cut makes it an uphill fight.",
+       "- Forgetting new floors after an update; their tickets are free pulls."
+      ],
+      "zh": [
+       "- 用最强但属性不对的队硬打，伤害被大幅削减，很难赢。",
+       "- 版本更新后忘了打新层，那些抽取券等于白送的抽卡。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/core-team-building-guide.html",
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/half-anniversary-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "mode-daily",
+   "tag": "modes",
+   "title": {
+    "en": "Daily stages and Training Room",
+    "zh": "每日关卡与个人修行"
+   },
+   "summary": {
+    "en": "Training Room for free Jade, then stamina into Supply Run, Hollow Hunt and EXP stages.",
+    "zh": "先做个人修行领灵玉，再把体力花在特训物资、虚狩和经验关卡。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "What's daily",
+      "zh": "每日内容"
+     },
+     "body": {
+      "en": [
+       "- Training Room (Personal Training): about a minute per character; pays free Jade.",
+       "- Supply Run (Training Supplies): stamina stages for EXP books and materials.",
+       "- Hollow Hunt: Tamahagane for weapon EXP.",
+       "- Karakura Defense: Essences for level caps."
+      ],
+      "zh": [
+       "- 个人修行：每个角色约1分钟，送灵玉。",
+       "- 特训物资：消耗体力，产出经验书和养成材料。",
+       "- 虚狩：产出玉钢，用于武器经验。",
+       "- 空座町防卫战：产出突破用的精华。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Reset",
+      "zh": "刷新"
+     },
+     "body": {
+      "en": [
+       "Daily, on server time (UTC-2).",
+       "- The exact hour is not confirmed. The anniversary event runs from 05:00 to 04:59 server time (07:00 UTC), a hint that the daily reset is at 05:00."
+      ],
+      "zh": [
+       "每日刷新，按服务器时间（UTC-2）。",
+       "- 具体时刻未确认。周年活动的起止时间是服务器时间05:00至04:59（UTC 07:00），推测每日刷新在05:00。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Stamina",
+      "zh": "体力"
+     },
+     "body": {
+      "en": [
+       "- Regen rate is disputed: 1 per 12 min (global guide, unverified) vs 1 per 6 min (CN guide).",
+       "- The monthly card adds 60 a day.",
+       "- At the cap it stops regenerating. Spend before it fills."
+      ],
+      "zh": [
+       "- 恢复速度存疑：国际服攻略称每12分钟1点（未核实），国服攻略称每6分钟1点。",
+       "- 月卡每天额外给60体力。",
+       "- 体力满了就不再恢复，满之前花掉。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Double-drop events",
+      "zh": "双倍活动"
+     },
+     "body": {
+      "en": [
+       "- Supply events (CN 物资派送) double the first clears each day, e.g. the first 5 Supply Run clears (CN, Dec 2025).",
+       "- Some versions double basic material and ascension stages instead.",
+       "- Plan big upgrades for these weeks."
+      ],
+      "zh": [
+       "- 「物资派送」期间每天前几次通关奖励翻倍，如特训物资前5次（国服2025年12月）。",
+       "- 有些版本改为基础材料和养成解放关卡翻倍。",
+       "- 大规模养成尽量安排在这些周。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "How to do well",
+      "zh": "高效做法"
+     },
+     "body": {
+      "en": [
+       "- Training Room first: it costs no stamina.",
+       "- Spend stamina on whatever your core three are stuck on.",
+       "- Sweep stages you have cleared."
+      ],
+      "zh": [
+       "- 先做个人修行，不耗体力。",
+       "- 核心三人缺什么就用体力刷什么。",
+       "- 已通关的关卡直接扫荡。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Mistakes",
+      "zh": "常见错误"
+     },
+     "body": {
+      "en": [
+       "- Skipping Training Room: it's the easiest Jade in the game.",
+       "- Letting stamina sit at the cap overnight.",
+       "- Farming EXP for units outside your main team."
+      ],
+      "zh": [
+       "- 不做个人修行，这是最省事的灵玉。",
+       "- 体力满着放一整晚。",
+       "- 给主力队以外的角色刷经验。"
+      ]
+     }
+    }
+   ],
+   "conf": "community",
+   "sources": [
+    "https://www.taptap.cn/moment/750427015550603020",
+    "https://www.taptap.cn/moment/804009599341430569",
+    "https://www.animenewsnetwork.com/press-release/2026-11-20/bleach-soul-resonance-celebrates-its-first-anniversary/.243898"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
    "id": "combat",
    "tag": "combat",
    "title": {
@@ -1078,14 +2075,14 @@
       "en": [
        "Five types: Slash, Thrust, Spirit, Strike, Finesse (Finesse arrived in Aug 2026).",
        "- Use the type the stage or boss recommends; it hits harder.",
-       "- Same-type teams trigger team passives.",
-       "- Disputed: one wiki claims Slash > Thrust > Spirit > Slash. Other guides say off-type has no penalty."
+       "- There is no team-wide type bonus. Same-type teams pay off through skills that boost one type (e.g. Inner Hollow Ichigo +40% Slash).",
+       "- In mono-type modes (Trial Tower, Frenzy Feast) other types do far less damage. A Slash > Thrust > Spirit wheel appears only on unofficial sites."
       ],
       "zh": [
        "五种属性：斩、突、灵、打、技（技属性于2026年8月加入）。",
        "- 尽量用关卡或Boss推荐的属性，伤害更高。",
-       "- 同属性队伍可触发团队被动。",
-       "- 存疑：有站点称存在 斩>突>灵>斩 的克制环，其他攻略则说异属性没有惩罚。"
+       "- 没有全队通用的同属性加成。同属性队伍的收益来自角色技能对某一属性的增益（如内在的虚一护斩属性+40%）。",
+       "- 在单属性玩法（试炼之塔、激斗盛宴）中，非指定属性的伤害会大打折扣。斩>突>灵的克制环只见于非官方站点。"
       ]
      }
     },
@@ -1193,7 +2190,168 @@
     "https://gamingonphone.com/guides/bleach-soul-resonance-the-complete-combat-system-guide-and-tips",
     "https://anigacha.com/bleach-soul-resonance/characters/yachiru-kusajishi",
     "https://www.gacha.gg/bleach-soul-resonance/mechanics",
-    "https://www.233leyuan.com/post-detail/1962622531565934297"
+    "https://www.233leyuan.com/post-detail/1962622531565934297",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/core-team-building-guide.html"
+   ],
+   "checked": "2026-12-04"
+  },
+  {
+   "id": "team-building",
+   "tag": "combat",
+   "title": {
+    "en": "Team building",
+    "zh": "配队指南"
+   },
+   "summary": {
+    "en": "Three units, one on field. One Assault, Tactic and Support of the boss's type is the standard. What is rule vs opinion.",
+    "zh": "三人一队、一人在场。按Boss属性配强攻、战术、支援各一是标准做法。区分规则与经验。"
+   },
+   "sections": [
+    {
+     "h": {
+      "en": "Team size and switching",
+      "zh": "人数与切人"
+     },
+     "body": {
+      "en": [
+       "Official: you take three characters into a fight. One is on the field; the other two wait and can be swapped in.",
+       "- The Assault (main DPS) stays on field most of the time.",
+       "- Others swap in for a skill or buff, then out. Off-field effects keep running.",
+       "- The Tactic's Battlefield Skill works from off-field."
+      ],
+      "zh": [
+       "官方规则：每场战斗带三名角色，一人在场，另外两人待命可随时切换。",
+       "- 强攻（主C）大部分时间在场。",
+       "- 其他人切进来放技能或增益再切走，场外效果持续生效。",
+       "- 战术角色的战场技在场外即可生效。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Roles: one of each?",
+      "zh": "定位：必须各一吗？"
+     },
+     "body": {
+      "en": [
+       "Official roles: Assault, Tactic, Support. Guides call them main DPS, off-field/secondary DPS and support.",
+       "- No game rule forces one of each. You can field any three.",
+       "- Guide consensus: one of each works best. Every recommended team we found uses that shape.",
+       "- Why: only Tactics have a Battlefield Skill, and Supports bring the buffs and heals."
+      ],
+      "zh": [
+       "官方定位：强攻、战术、支援。攻略中常称为主C、副C（场外输出）和辅助。",
+       "- 游戏并不强制各带一名，任意三人都能上场。",
+       "- 攻略共识：三种定位各一最好，我们找到的推荐队伍全是这个结构。",
+       "- 原因：只有战术有战场技，支援负责增益和治疗。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Sharing a type",
+      "zh": "同属性有什么用"
+     },
+     "body": {
+      "en": [
+       "No source shows a built-in type resonance or set bonus for matching types.",
+       "- The payoff comes from kits that buff one type: Byakuya's field skill +30% Slash DMG, Inner Hollow Ichigo +40% Slash, Tōsen +30% Thrust.",
+       "- Others scale with type allies: Kensei Bankai cuts cooldowns per Strike ally; Soi Fon lowers enemy Strike RES.",
+       "- An off-type teammate wastes those buffs."
+      ],
+      "zh": [
+       "没有来源显示存在同属性共鸣或内置的同属性加成。",
+       "- 收益来自增幅单一属性的技能：白哉战场技斩伤+30%，内在的虚一护斩伤+40%，东仙要突伤+30%。",
+       "- 也有按同属性队友生效的：六车拳西·卍解按打属性队友数量缩短冷却；碎蜂降低敌人打属性抗性。",
+       "- 带不同属性的队友就吃不到这些增益。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Enemy types and resistances",
+      "zh": "敌人属性与抗性"
+     },
+     "body": {
+      "en": [
+       "Stages and bosses recommend a type. Use it.",
+       "- In mono-type modes (Trial Tower, Frenzy Feast) enemies have very high damage reduction against other types.",
+       "- A type wheel (Slash > Thrust > Spirit > Slash) and a ±50% weakness figure appear only on unofficial sites. Not confirmed."
+      ],
+      "zh": [
+       "关卡和Boss会给出推荐属性，照着带。",
+       "- 单属性玩法（试炼之塔、激斗盛宴）中，敌人对非指定属性有极高减伤。",
+       "- 克制环（斩>突>灵>斩）和±50%弱点伤害只出现在非官方站点，未经证实。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Bonds",
+      "zh": "羁绊"
+     },
+     "body": {
+      "en": [
+       "Bonds are bonuses between specific characters (e.g. Nelliel and Ichigo).",
+       "- Some give +10% damage in Battle Rewind.",
+       "- Full Bond effects are not documented in guides. Treat them as a tiebreaker, not a reason to change type."
+      ],
+      "zh": [
+       "羁绊是特定角色之间的额外加成（如妮莉艾露与一护）。",
+       "- 部分羁绊在历战回溯中提供+10%伤害。",
+       "- 攻略中没有完整的羁绊效果表。仅作为同等条件下的加分项，不要为此换属性。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Picking a team for a boss",
+      "zh": "为Boss选队"
+     },
+     "body": {
+      "en": [
+       "- 1. Check the boss's recommended type.",
+       "- 2. Take your best Assault of that type.",
+       "- 3. Add a Tactic of that type for the Battlefield Skill.",
+       "- 4. Add a Support of that type.",
+       "- 5. Story and open stages are forgiving: guide budget teams mix types (e.g. Rukia + Stark + Orihime). Mono-type modes are not.",
+       "- 6. Guides suit Bleed (damage over time) teams to long, high-HP fights; timed fights need burst."
+      ],
+      "zh": [
+       "- 1. 查看Boss推荐属性。",
+       "- 2. 选该属性中你最强的强攻。",
+       "- 3. 加一名同属性战术，提供战场技。",
+       "- 4. 加一名同属性支援。",
+       "- 5. 主线和不限属性的关卡比较宽松：攻略的平民队会混搭属性（如露琪亚＋史塔克＋井上织姬）。单属性玩法不行。",
+       "- 6. 攻略认为流血（持续伤害）队适合高血量的长线战斗；限时战斗更需要爆发。"
+      ]
+     }
+    },
+    {
+     "h": {
+      "en": "Rule or opinion?",
+      "zh": "规则还是经验？"
+     },
+     "body": {
+      "en": [
+       "Official: 3-unit teams, the three roles, Battlefield Skill on Tactics, recommended types.",
+       "Guides agree: one of each role; same-type teams; 2–3 mono teams for late game.",
+       "Not confirmed: type wheel, fixed weakness %, full Bond list."
+      ],
+      "zh": [
+       "官方：三人队伍、三种定位、战术拥有战场技、关卡推荐属性。",
+       "攻略共识：定位各一、同属性组队、后期养2–3支单属性队。",
+       "未证实：属性克制环、固定弱点百分比、完整羁绊表。"
+      ]
+     }
+    }
+   ],
+   "conf": "guide",
+   "sources": [
+    "https://gamingonphone.com/guides/bleach-soul-resonance-team-composition-guide-and-tips",
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/core-team-building-guide.html",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://www.233leyuan.com/post-detail/2067646111600422912"
    ],
    "checked": "2026-12-04"
   }

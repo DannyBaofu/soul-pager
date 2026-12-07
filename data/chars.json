@@ -50,8 +50,8 @@
      "zh": "核心刻印用他的专属「Full Hollowfication」I、II、III（分别强化战技、普攻、必杀伤害），攻略推荐的套装同样是「Full Hollowfication」。"
     },
     "stats": {
-     "en": "HP% first: every 25 Max HP (up to 18,000) gives a Hollowfication Level that turns into ATK. One HP% roll slightly beats one crit roll. Keep ATK% only without a double HP% roll.",
-     "zh": "优先生命%：最大生命（18000以内）每25点给1级虚化等级，并转化为攻击力。单条生命%略优于单条暴击。没有双生命%词条时才保留攻击%。"
+     "en": "HP% first: every 25 Max HP (up to 18,000) adds a Hollowfication Level that becomes ATK. Then Ult Charge Rate to about 140% at B0 (B1 covers it). Crit Rate gains value with more dupes and stamps.",
+     "zh": "优先生命%：最大生命（18000以内）每25点给1级虚化等级并转为攻击力。其次充能效率，0界限约需140%（界限1后基本不用堆）。界限和刻印越高，暴击率越值钱。"
     }
    },
    "partners": [
@@ -76,14 +76,22 @@
      "zh": "没有浦原喜助 · 卍解？可用浦原喜助代替，零氪版本常用草鹿八千流。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-full-hollowfication",
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-full-hollowfication",
     "https://anigacha.com/bleach-soul-resonance/weapon-stamps/",
     "https://anigacha.com/bleach-soul-resonance/teams/"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Swap him in from the back row and he auto-casts by priority: at 4 Void Points he fires his enhanced Ultimate (Cero of Destruction); at full Spiritual Pressure he uses his enhanced skill and switches state.",
+    "zh": "从后排切他上场时会按优先级自动出招：攒满4点「虚无」时直接放强化必杀技「破灭虚闪」；灵压满时放当前形态的强化技能并切换形态。"
+   },
+   "dupes": {
+    "en": "Key levels: B1 (+50% Ult Charge Rate, so you can stop stacking it), B2 (enhanced Cero ignores 35% DEF) and B6 (extra damage). B3 and B5 only add skill levels. Already strong at B0 for F2P.",
+    "zh": "关键界限：界限1（充能效率+50%，之后不必再堆充能）、界限2（强化虚闪无视35%防御）、界限6（额外增伤）。界限3、5只加技能等级。零氪0界限也已很强。"
+   }
   },
   {
    "id": "ichigo-dz",
@@ -129,12 +137,12 @@
      "zh": "专武「Vessel of the King's Power」：专属SSR武器刻印（50%属性档），现有攻略未给出具体提升幅度。"
     },
     "sets": {
-     "en": "One team guide uses the Duty Borne set; no second source yet.",
-     "zh": "有组队攻略推荐「Duty Borne」套装，暂无第二来源印证。"
+     "en": "Duty Borne set (AniGacha's build and team pages). Core stamp: Beat You to Protect Everything.",
+     "zh": "套装「Duty Borne」（AniGacha角色页与组队页均推荐）。核心刻印：「Beat You to Protect Everything」。"
     },
     "stats": {
-     "en": "Guides differ: Crit Rate > Crit DMG > Ult Charge > ATK% in one; another ranks Ailment DMG with crit and ATK%. Crit and ATK% appear in both.",
-     "zh": "攻略有分歧：一说暴击率>暴击伤害>充能>攻击%；另一说异常伤害与暴击、攻击%同为高优先。两者都看重暴击和攻击%。"
+     "en": "AniGacha targets: Crit Rate 70%+, Crit DMG 120%+, ATK 4,000+, Ailment DMG Bonus 120%+. Another guide ranks Ult Charge above ATK%.",
+     "zh": "AniGacha目标：暴击率70%以上、暴击伤害120%以上、攻击4000以上、异常伤害加成120%以上。另一份攻略把充能效率排在攻击%之前。"
     }
    },
    "partners": [
@@ -156,9 +164,27 @@
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-dual-zangetsu",
     "https://www.gacha.gg/bleach-soul-resonance/characters/ichigo-kurosaki-dual-zangetsu",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/"
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/",
+    "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-dual-zangetsu",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Let Mayuri open the damage window, then fill both blades' Spiritual Pressure and fire his Ultimate (cross Getsuga, 8 Breach Mark stacks). Nelliel holds the window open between his rotations.",
+    "zh": "先让涅茧利打开爆发窗口，再攒满双刀灵压放必杀技（十字月牙，叠8层「Breach Mark」）。妮莉艾露负责在他两轮输出之间维持窗口。"
+   },
+   "dupes": {
+    "en": "AniGacha marks B1 as the key copy: +20% Thrust DMG and his Charge stack cap rises to 6. B3 and B5 add skill levels. No source ranks the other levels yet.",
+    "zh": "AniGacha把界限1列为关键：突属性伤害+20%，蓄能层数上限提升到6层。界限3、5增加技能等级，其余界限暂无来源给出排序。"
+   },
+   "subs": [
+    "tosen",
+    "rangiku"
+   ],
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "ichigo-ih",
@@ -208,8 +234,8 @@
      "zh": "专属SSR核心刻印为「The Way to Use Bankai」。套装推荐暂无共识。"
     },
     "stats": {
-     "en": "Ult Charge Rate first; aim for 120%+ so the Battlefield Skill comes back often. CN players running him on-field aim for about 45% Crit Rate and 110% charge at B0.",
-     "zh": "首要充能效率，目标120%以上，让战场技更快转好。国服把他当主C用时，0命约需45%暴击率和110%充能。"
+     "en": "Ult Charge Rate first; aim for 120%+ so the Battlefield Skill comes back often. CN players running him on-field aim for about 45% Crit Rate and 110% charge with B0 plus one copy of his signature stamp.",
+     "zh": "首要充能效率，目标120%以上，让战场技更快转好。国服把他当主C用时，0命+1专武刻印时约需45%暴击率和110%充能。"
     }
    },
    "partners": [
@@ -235,14 +261,26 @@
      "zh": "国服常见手法：先让支援位上增益，再开他的战场技；技能打空会断掉循环。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-kurosaki-inner-hollow",
     "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-inner-hollow",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://www.233leyuan.com/post-detail/2066667296843325440"
+    "https://www.233leyuan.com/post-detail/2066667296843325440",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "His Technique alone fills enough Spiritual Pressure for his counter, so skip Basic Attack filler. Let supports buff first, then fire his Battlefield Skill right before your DPS bursts.",
+    "zh": "单靠战技就能攒够灵压触发反击，不必穿插普攻。先让辅助上增益，再在主C爆发前放他的战场技。"
+   },
+   "dupes": {
+    "en": "AniGacha's key levels: B1 (+30% Battlefield Skill DMG) and B2 (+50% Special Attack DMG). A later level makes Getsuga Tensho fire extra Bala shots (2,100% ATK, 2.5 s cooldown).",
+    "zh": "AniGacha的关键界限：界限1（战场技伤害+30%）、界限2（特殊攻击伤害+50%）。更高界限让月牙天冲额外发射虚弹（2100%攻击，冷却2.5秒）。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "ichigo-bk",
@@ -328,9 +366,19 @@
     "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-bankai-build-guide-en.html",
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ichigo-bankai",
     "https://mobi.gg/en/tips/bleach-soul-resonance-ichigo-kurosaki-bankai-build/",
-    "https://cg.163.com/static/content/692ab2f63c76f6428d003430"
+    "https://cg.163.com/static/content/692ab2f63c76f6428d003430",
+    "https://www.9game.cn/jjdm/11541578.html",
+    "https://www.taptap.cn/moment/744943357255486655"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "skills": {
+    "en": "Passives first: they carry his stats. Then Basic Attack and Technique (guides split on which first; his damage comes from follow-ups), then Ultimate. Counter last.",
+    "zh": "先点被动，属性主要靠它们。然后是普攻和战技（攻略对先后有分歧，他的伤害主要来自分支追击），再到必杀技，封灭最后。"
+   },
+   "play": {
+    "en": "Technique to launch, Basic Attacks to fill Spiritual Pressure, then the full-pressure Technique slam. Pop Hollowfication (Ultimate) to reset cooldowns and cast both Techniques again.",
+    "zh": "战技挑飞 → 普攻攒灵压 → 灵压满后放战技砸地。随后开必杀技「虚化」刷新冷却，再连放两次战技。"
+   }
   },
   {
    "id": "ichigo-sk",
@@ -388,14 +436,29 @@
      "zh": "AniGacha的平民队把他和朽木露琪亚、嘉蒂丝放在一起（嘉蒂丝可从周年限定自选中领取）。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list"
+    "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list",
+    "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-shikai"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "stamps": {
+    "signature": {
+     "en": "“Sword in Hand”: his own 25%-tier weapon stamp, boosting Collapse Strike and Spiritual Pressure Burst. Sundering Slash is the shared backup.",
+     "zh": "专武「Sword in Hand」：专属武器刻印（25%属性档），强化「Collapse Strike」和「Spiritual Pressure Burst」。通用替代为「Sundering Slash」。"
+    },
+    "sets": {
+     "en": "Beast Tyrant set. Core stamps: Spiritual Power Surge (his exclusive; more damage during Spiritual Power Release) + Proof of Worthiness.",
+     "zh": "套装「Beast Tyrant」。核心刻印：专属「Spiritual Power Surge」（灵力解放期间增伤）+「Proof of Worthiness」。"
+    },
+    "stats": {
+     "en": "Minimum targets: 60% Crit Rate and 120% Crit DMG. ATK or Slash DMG Bonus as the main stat on piece I.",
+     "zh": "最低目标：暴击率60%、暴击伤害120%。I号位主词条选攻击或斩属性伤害加成。"
+    }
+   }
   },
   {
    "id": "ichigo-in",
@@ -448,14 +511,30 @@
      "zh": "AniGacha有让他搭配浦原喜助·卍解和八千流的平民方案，但任何SSR斩属性强攻都比他强。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://mobi.gg/en/tips/bleach-soul-resonance-tier-list/"
+    "https://mobi.gg/en/tips/bleach-soul-resonance-tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/characters/ichigo-kurosaki-initial",
+    "https://anigacha.com/bleach-soul-resonance/core-stamps/"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "stamps": {
+    "signature": {
+     "en": "“Unyielding Will”: his own 25%-tier weapon stamp. After a Technique, hold Basic Attack for a special attack that costs no Spiritual Pressure. Sundering Slash is the backup.",
+     "zh": "专武「Unyielding Will」：专属武器刻印（25%属性档）。放完战技后长按普攻，可打出不消耗灵压的特殊攻击。替代为「Sundering Slash」。"
+    },
+    "sets": {
+     "en": "Rising Black Moon set. His exclusive core stamp is Soul Reaper Power (ATK, DEF, HP and +6.4% Slash DMG).",
+     "zh": "套装「Rising Black Moon」。专属核心刻印为「Soul Reaper Power」（攻击、防御、生命及斩属性伤害+6.4%）。"
+    },
+    "stats": {
+     "en": "Minimum targets: 60% Crit Rate and 120% Crit DMG.",
+     "zh": "最低目标：暴击率60%、暴击伤害120%。"
+    }
+   }
   },
   {
    "id": "kisuke-bk",
@@ -501,8 +580,12 @@
      "zh": "专武「Bankai Beyond Intel」：专属SSR武器刻印（50%档），提供全队增伤和全伤害加成，支援位装备时效果更强。"
     },
     "stats": {
-     "en": "Build ATK so his team Slash bonus switches on. Guides don't agree on the rest of the substat order.",
-     "zh": "先堆攻击力，确保全队斩属性增伤被动生效。其余副词条顺序各攻略说法不一。"
+     "en": "ATK first (about 5,600) so his team Slash bonus switches on. Then Ult Charge Rate 140%+, Crit DMG 100%+, and Crit Rate (about 50% at B0, 20% from B1).",
+     "zh": "优先攻击（约5600），确保全队斩属性增伤生效。其次充能效率140%以上、暴击伤害100%以上，暴击率0界限约50%、界限1起约20%。"
+    },
+    "sets": {
+     "en": "Always Prepared set. Core stamps: Transform Whatever I Touch + It's My Turn Now.",
+     "zh": "套装「Always Prepared」。核心刻印：「Transform Whatever I Touch」+「It's My Turn Now」。"
     }
    },
    "partners": [
@@ -534,7 +617,15 @@
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://anigacha.com/news/bleach-soul-resonance-bankai-kisuke-urahara-november-4/"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Open with his Technique to stack Mod Marks, swap straight to your Slash DPS while the buff runs, come back for his enhanced Special Attack, then use his Ultimate.",
+    "zh": "先放战技叠「Mod印记」，随即切斩属性主C趁增益输出，再切回他放强化特殊攻击，最后开必杀技。"
+   },
+   "dupes": {
+    "en": "B1: team +10% Slash DMG from the start of battle. B2: enemies lose 15% DEF while Mod Enhancement is up; guides call B2 the best place to stop. B3 and B5 add skill levels.",
+    "zh": "界限1：开场全队斩属性伤害+10%。界限2：「Mod Enhancement」期间敌人防御-15%，攻略认为停在界限2性价比最高。界限3、5增加技能等级。"
+   }
   },
   {
    "id": "kisuke",
@@ -578,6 +669,14 @@
     "signature": {
      "en": "“Sorry I'm Late”: exclusive SSR weapon stamp (50% tier). A cheaper 25%-tier stamp, “Full Volley”, is also tied to him.",
      "zh": "专武「Sorry I'm Late」：专属SSR武器刻印（50%档）。另有一张25%档的「Full Volley」也与他绑定。"
+    },
+    "sets": {
+     "en": "Hidden Wisdom set. Core stamps: Scheme Under Hat + It's My Turn Now.",
+     "zh": "套装「Hidden Wisdom」。核心刻印：「Scheme Under Hat」+「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Main stats: ATK, Slash DMG Bonus and Ult Charge Rate; Crit DMG and Crit Rate on substats. Targets: about 140% Ult Charge, 200% Crit DMG, 3,000 ATK.",
+     "zh": "主词条：攻击、斩属性伤害加成、充能效率；副词条堆暴击伤害和暴击率。目标约充能140%、暴伤200%、攻击3000。"
     }
    },
    "partners": [
@@ -598,14 +697,26 @@
      "zh": "攻击增益不限属性，大多数缺支援的队伍都能放他。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://allthings.how/bleach-soul-resonance-tier-list-june-2026-v1-0-2/",
     "https://gamingonphone.com/guides/bleach-soul-resonance-character-tier-list-guide-tips/",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://www.9game.cn/jjdm/11535435.html",
+    "https://www.9game.cn/jjdm/11548574.html",
+    "https://www.taptap.cn/moment/744943357255486655",
+    "https://anigacha.com/bleach-soul-resonance/characters/kisuke-urahara"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "skills": {
+    "en": "Ultimate > Basic Attack > Technique > Counter > Dodge (CN guide). His Basic Attack has follow-ups, so unlike most supports it is worth levelling.",
+    "zh": "必杀技 > 普攻 > 战技 > 封灭 > 闪避（国服攻略）。他的普攻带分支攻击，所以和多数辅助不同，普攻值得升级。"
+   },
+   "play": {
+    "en": "Basic Attacks to build Spiritual Pressure, drop his decoy after a dodge to hold enemies, hold Basic Attack to pull them together, then Ultimate for the team Crit buff and swap to your DPS.",
+    "zh": "普攻攒灵压，闪避后放义骸控场，长按普攻聚怪，再开必杀技给全队加暴击，随后切主C输出。"
+   }
   },
   {
    "id": "kensei",
@@ -651,8 +762,12 @@
      "zh": "专武「Don't Get Cocky」：专属SSR武器刻印（50%档）。按暴击伤害提升自身攻击，队友触发风压爆裂时获得增益；突破后+20%暴击率。"
     },
     "stats": {
-     "en": "ATK first; aim for 4,500+ since his bonus hits scale on his ATK.",
-     "zh": "优先攻击力，目标4500以上，追加伤害按他的攻击力计算。"
+     "en": "ATK first, 4,500+, since his bonus hits scale on his ATK. Then Crit DMG (150%+ is strong) and Crit Rate (80%+).",
+     "zh": "优先攻击力，4500以上，追加伤害按他的攻击计算。其次暴击伤害（150%以上很强）和暴击率（80%以上）。"
+    },
+    "sets": {
+     "en": "Blastwave Gust set. Core stamps: Pathetic Foes (+8% Strike DMG) + You're Not Worthy.",
+     "zh": "套装「Blastwave Gust」。核心刻印：「Pathetic Foes」（打属性伤害+8%）+「You're Not Worthy」。"
     }
    },
    "partners": [
@@ -678,14 +793,26 @@
      "zh": "平民打队：狛村左阵 + 茶渡泰虎 + 六车拳西 · 卍解。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/characters/kensei-muguruma",
     "https://www.gacha.gg/bleach-soul-resonance/characters/kensei-muguruma-bankai",
     "https://bloxodes.com/wiki/bleach-soul-resonance/weapon-stamps",
-    "https://anigacha.com/bleach-soul-resonance/teams/"
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Use his Technique twice to build Wind Pressure, then swap to your Strike DPS; each Strike hit pops a stack. His Ultimate cuts teammates' cooldowns, so he gets better with more team Ult Charge.",
+    "zh": "连用两次战技叠「风压」，再切打属性主C，每次打属性命中消耗一层。必杀技缩短队友冷却，全队充能越高他越强。"
+   },
+   "dupes": {
+    "en": "No guide names a must-have level yet. Notable levels: team +15% Strike DMG for 25 s when his Ultimate cuts cooldowns, +50% Special Attack DMG, and +50% Crit DMG after a Special Attack.",
+    "zh": "暂无攻略指出必拿界限。值得注意的界限：必杀技缩短冷却时全队打属性伤害+15%（25秒）、特殊攻击伤害+50%、特殊攻击后暴击伤害+50%。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "candice",
@@ -762,14 +889,28 @@
      "zh": "前期可用朽木露琪亚 + 黑崎一护 · 始解 + 嘉蒂丝过渡，等凑齐技属性核心再换。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/candice",
     "https://anigacha.com/bleach-soul-resonance/characters/candice-catnipp",
     "https://bloxodes.com/wiki/bleach-soul-resonance/core-stamps",
-    "https://anigacha.com/bleach-soul-resonance/teams/"
+    "https://anigacha.com/bleach-soul-resonance/teams/",
+    "https://news.17173.com/content/09212026/191726774.shtml",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "In normal form, build Charge Up with her skills; once in Vollständig, spend it on chained Techniques and finish with her Ultimate. Guides call her a low-upkeep support.",
+    "zh": "普通形态用技能积攒「蓄电」；进入完圣体后消耗它连放战技，最后以必杀技收尾。攻略认为她是操作负担很低的辅助。"
+   },
+   "dupes": {
+    "en": "Aim for B1: +10% Max HP, which feeds all her HP-scaled team buffs. B4 is the other key level: it strengthens her core passive, Schrift T.",
+    "zh": "目标界限1：最大生命+10%，直接放大她按生命计算的团队增益。另一个关键是界限4：强化核心被动「Schrift T」。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "uryu-v",
@@ -847,9 +988,22 @@
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/uryu-ishida-vollstandig",
     "https://anigacha.com/bleach-soul-resonance/characters/uryu-ishida-vollstandig",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://anigacha.com/blog/bleach-soul-resonance-vollstandig-uryu-finesse-confirmed/"
+    "https://anigacha.com/blog/bleach-soul-resonance-vollstandig-uryu-finesse-confirmed/",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Open with Stardust, re-enter Vollständig each rotation, then swap out: he needs only about 10 s on field per minute, which leaves Bambietta more field time.",
+    "zh": "开场放「Stardust」，每轮重新进入完圣体后就切走：每分钟只需在场约10秒，把更多站场时间留给邦比爱塔。"
+   },
+   "dupes": {
+    "en": "B1 (Technique cooldown -5 s, +25% all DMG) and B2 (Crit Rate stacks while off-field; his Battlefield Skill cuts Finesse RES by 10% for 35 s) are the usual stopping points. B6 adds +30% Battlefield Skill DMG.",
+    "zh": "界限1（战技冷却-5秒、全伤害+25%）和界限2（后台叠暴击率；战场技使敌人技属性抗性-10%，持续35秒）是多数人的停点。界限6战场技伤害+30%。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "bambietta",
@@ -931,9 +1085,14 @@
     "https://anigacha.com/bleach-soul-resonance/characters/bambietta-basterbine",
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/bambietta",
     "https://www.ldplayer.net/blog/bleach-soul-resonance-bambietta-build.html",
-    "https://gamemarket.gg/news/bleach-soul-resonance/bleach-soul-resonance-total-devastation-event-guide"
+    "https://gamemarket.gg/news/bleach-soul-resonance/bleach-soul-resonance-total-devastation-event-guide",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Let Uryū (or Kisuke) set up the buff window, swap her in through her Entry Skill for +25% ATK, then keep fast Basic Attacks going to stack Explosion and spend the window on her Vollständig burst.",
+    "zh": "先让石田雨龙 · 完圣体（或浦原喜助）铺好增益窗口，再用登场技切她上场吃+25%攻击，持续快速普攻叠「爆炸」，在窗口内打出完圣体爆发。"
+   }
   },
   {
    "id": "ulq-r",
@@ -1014,9 +1173,18 @@
     "https://www.hideoutgacha.com/games/bleach-soul-resonance/character-information/ulquiorra-resurreccion",
     "https://anigacha.com/bleach-soul-resonance/characters/ulquiorra-resurreccion",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://www.233leyuan.com/post-detail/2066611881832554496"
+    "https://www.233leyuan.com/post-detail/2066611881832554496",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Keep Reishi Rain up to spread Void, and line up his Annihilation loop with Aizen's Battlefield Skill windows.",
+    "zh": "保持「Reishi Rain」覆盖以扩散「虚无」，并让他的「Annihilation」循环对上蓝染惣右介的战场技窗口。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "grimm-r",
@@ -1097,9 +1265,22 @@
     "https://anigacha.com/bleach-soul-resonance/characters/grimmjow-resurreccion",
     "https://bloxodes.com/wiki/bleach-soul-resonance/weapon-stamps",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://www.233leyuan.com/post-detail/2067298874459594752"
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://www.ldplayer.net/weblog/bleach-soul-resonance-grimmjow-build-guide.html",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "skills": {
+    "en": "Ultimate (Desgarrón) first: it is his main burst. Then the Techniques that spend his hunt stacks, then Rush and Pounce. Counter and Dodge last.",
+    "zh": "先升必杀技「Desgarrón」：主要爆发来源。然后是消耗狩猎层数的战技，再到疾驰和扑击，封灭和闪避最后。"
+   },
+   "play": {
+    "en": "Build stacks in Rush (counters and perfect dodges add more), Pounce to cash them in for the 10 s Crit DMG buff, and fire Desgarrón inside it. Let Soi Fon cut Strike RES first.",
+    "zh": "在疾驰中叠层（封灭和完美闪避也能加层），用扑击兑现，获得10秒暴伤增益并在其中放出「Desgarrón」。先让碎蜂降低打属性抗性。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "szayel",
@@ -1180,9 +1361,17 @@
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/characters/szayelaporro-granz",
     "https://www.gacha.gg/bleach-soul-resonance/characters/szayelaporro-granz",
-    "https://www.233leyuan.com/post-detail/2067298874459594752"
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Basic Attacks and counters spawn Fracciones; detonate them with his special attack for the team Intel Control buffs, then swap to your Spirit DPS. Save his Ultimate for a safe gap.",
+    "zh": "用普攻和封灭召唤从属官，再用特殊攻击引爆，为全队提供「情报掌控」增益，然后切灵属性主C。必杀技留到安全空档再放。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "mayuri",
@@ -1264,9 +1453,18 @@
     "https://anigacha.com/bleach-soul-resonance/characters/mayuri-kurotsuchi",
     "https://vortexgaming.io/en/postdetail/711714",
     "https://www.oslink.io/tw/blog/guide/mayuri-kurotsuchi-build-guide.html",
-    "https://www.233leyuan.com/post-detail/2067298874459594752"
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Open each rotation with Mayuri: his Ultimate lays the poison pool and team buffs. Stack Poison, then swap to your Thrust DPS (Dual Zangetsu Ichigo or Gin).",
+    "zh": "每轮先上涅茧利：必杀技铺下毒池并给全队增益。叠满中毒后切突属性主C（黑崎一护 · 双刀斩月或市丸银）。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "soifon",
@@ -1347,9 +1545,17 @@
     "https://anigacha.com/bleach-soul-resonance/characters/soi-fon",
     "https://vortexgaming.io/en/postdetail/737259",
     "https://vortexgaming.io/en/postdetail/730266",
-    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html"
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Swap her in, use her Technique or Ultimate to lower enemy Strike RES and build Deathmark, then swap to Grimmjow. With Mayuri, use his Ultimate before her burst.",
+    "zh": "切碎蜂上场，用战技或必杀技降低敌人打属性抗性并叠「死印」，然后切葛力姆乔输出。搭配涅茧利时先放涅茧利必杀技再让她爆发。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "nelliel",
@@ -1429,9 +1635,18 @@
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/characters/nelliel",
     "https://vortexgaming.io/en/postdetail/687617",
-    "https://vortexgaming.io/en/postdetail/684876"
+    "https://vortexgaming.io/en/postdetail/684876",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Use her Battlefield Skill, then swap within 8 s of its final hit: the teammate coming in counterattacks automatically. Stay close so enemies don't slip out of her combos.",
+    "zh": "放出战场技后，在最后一击的8秒内切人：上场的队友会自动触发反击。贴近敌人，避免目标脱离连招范围。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "aizen",
@@ -1472,8 +1687,8 @@
     }
    },
    "dupes": {
-    "en": "B1 is the practical minimum: he starts in Complete Suppression and regains skill energy after Battlefield Skills, so his Ultimate fills much faster. B4 adds DEF penetration; B6 doubles Crit Rate on skill use.",
-    "zh": "界限1是实用底线：开场即进入完全镇压，释放战场技能后返还技能能量，大招充得更快。界限4追加无视防御，界限6释放技能时暴击率翻倍。"
+    "en": "B1 is the practical minimum: he starts in Complete Suppression and regains skill energy after Battlefield Skills. CN guides also rate B3 (stronger passive). B4 adds DEF pen; B6 doubles Crit Rate on skill use.",
+    "zh": "界限1是实用底线：开场即进入完全镇压，释放战场技后返还技能能量。国服攻略也认为界限3（被动增伤更高）性价比高。界限4追加无视防御，界限6释放技能时暴击率翻倍。"
    },
    "stamps": {
     "signature": {
@@ -1512,9 +1727,19 @@
     "https://anigacha.com/bleach-soul-resonance/characters/sosuke-aizen",
     "https://lootbar.gg/blog/en/aizen-build-guide-in-bleach-soul-resonance.html",
     "https://vortexgaming.io/en/postdetail/621349",
-    "https://www.233leyuan.com/post-detail/2067298874459594752"
+    "https://www.233leyuan.com/post-detail/2067298874459594752",
+    "https://cg.163.com/static/content/69491a296abdcf453d88c7e5",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Build Suppression with hits and counters until Complete Suppression, then fire his Battlefield Skill in sync with Ulquiorra's Annihilation loop.",
+    "zh": "用攻击和封灭积累「镇压」直至「完全镇压」，再配合乌尔奇奥拉 · 归刃的「Annihilation」循环放战场技。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "kenpachi",
@@ -1573,8 +1798,8 @@
     }
    },
    "skills": {
-    "en": "Ultimate > Technique > Basic Attack (one guide).",
-    "zh": "大招 > 战技 > 普攻（单一攻略）。"
+    "en": "Ultimate > Technique > Basic Attack. Also level his secondary passives: they were buffed.",
+    "zh": "必杀技 > 战技 > 普攻。次要被动也值得升级，它们获得过加强。"
    },
    "partners": [
     "kisuke-bk",
@@ -1599,9 +1824,18 @@
     "https://anigacha.com/bleach-soul-resonance/characters/kenpachi-zaraki",
     "https://vortexgaming.io/en/postdetail/666020",
     "https://vortexgaming.io/en/postdetail/664576",
-    "https://www.ldplayer.net/weblog/bleach-soul-resonance-kisuke-urahara-bankai-guide.html"
+    "https://www.ldplayer.net/weblog/bleach-soul-resonance-kisuke-urahara-bankai-guide.html",
+    "https://www.hideoutgacha.com/games/bleach-soul-resonance/team-rotations",
+    "https://x.com/BleachSRgame/status/2121286977668755497"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Let Kisuke Bankai and Inner Hollow Ichigo set up their buffs, then swap to Kenpachi: build Frenzy with hits and counters, spend it on heavy special attacks, and finish his Ultimate before the buffs end.",
+    "zh": "先让浦原喜助 · 卍解和黑崎一护 · 内在的虚铺好增益，再切更木剑八：用攻击和封灭积累「狂热」，以重型特殊攻击打出，并在增益结束前打完必杀技。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "toshiro",
@@ -1684,9 +1918,18 @@
    "sources": [
     "https://mobi.gg/en/tips/bleach-soul-resonance-toshiro-build/",
     "https://anigacha.com/bleach-soul-resonance/characters/toshiro-hitsugaya",
-    "https://www.ldplayer.net/blog/bleach-soul-resonance-toshiro-build-guide.html"
+    "https://www.ldplayer.net/blog/bleach-soul-resonance-toshiro-build-guide.html",
+    "https://anigacha.com/bleach-soul-resonance/anniversary/",
+    "https://www.invenglobal.com/articles/28906/bleach-soul-resonance-marks-first-anniversary-with-full-hollowfication-ichigo-and-limited-banner-reruns"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Enter Bankai, build Ice Blossoms with his Bankai basic attacks, then fire the Ultimate to spend them before Bankai ends.",
+    "zh": "开卍解后用卍解普攻叠冰花，在卍解结束前放必杀技把冰花一次打出。"
+   },
+   "reruns": [
+    "2026-11-20"
+   ]
   },
   {
    "id": "gin",
@@ -1760,6 +2003,10 @@
     {
      "en": "Gear-hungry with a complex rotation: build him only if you commit to Thrust.",
      "zh": "吃装备、循环复杂：确定主玩突系再培养。"
+    },
+    {
+     "en": "Chinese stamp testers note he is one of the few units that wants Ailment DMG on every stamp instead of Crit.",
+     "zh": "国服刻印测算帖指出，他是少数需要刻印全堆异常伤害、而不是先堆暴击的角色。"
     }
    ],
    "conf": "community",
@@ -1767,9 +2014,15 @@
     "https://anigacha.com/bleach-soul-resonance/characters/gin-ichimaru",
     "https://www.oslink.io/blog/guide/bleach-soul-resonance-gin-ichimaru-build-guide.html",
     "https://lootbar.gg/blog/en/gin-character-guide-in-bleach-soul-resonance.html",
-    "https://vortexgaming.io/en/postdetail/718917"
+    "https://vortexgaming.io/en/postdetail/718917",
+    "https://www.lootbar.com/blog/en/gin-character-guide-in-bleach-soul-resonance.html",
+    "https://www.233leyuan.com/post-detail/2067298892603990016"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Teammates' hits fill Impale while he waits off-field. Swap him in when Impale bursts at 100 and spend the Technique Points on his powered-up Technique.",
+    "zh": "他在后台时，队友的攻击也会累积穿刺值。穿刺满100爆发后换他上场，用获得的技能点打出强化战技。"
+   }
   },
   {
    "id": "yoruichi",
@@ -1792,7 +2045,7 @@
    "rar": "SSR",
    "role": "Assault",
    "type": "Strike",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T1",
     "boss": "T1",
@@ -1823,8 +2076,8 @@
      "zh": "套装「Midnight Specter」。核心刻印：专属「Raging Thunder」（入场满大招，瞬哄延长5秒）+「Gather Up! Thirteen Court Guard Squads」。"
     },
     "stats": {
-     "en": "Main stats Strike DMG Bonus, Crit DMG and ATK% (pieces I–III). Substats: Crit Rate, Crit DMG, ATK%, Ultimate Charge Rate.",
-     "zh": "主属性依次选打系增伤、暴击伤害、攻击百分比（I–III号位）。副属性：暴击率、暴击伤害、攻击百分比、大招充能效率。"
+     "en": "Main stats Strike DMG Bonus, Crit DMG, ATK% (pieces I–III). Substats: Crit Rate, Crit DMG, ATK%, Ultimate Charge. Targets: 40% Crit Rate, 150% Crit DMG, 4,000 ATK.",
+     "zh": "主属性依次选打系增伤、暴击伤害、攻击百分比（I–III号位）；副属性：暴击率、暴击伤害、攻击百分比、充能效率。目标：暴击率40%、暴伤150%、攻击4000。"
     }
    },
    "partners": [
@@ -1844,14 +2097,20 @@
      "zh": "与碎蜂同队：降打系抗性加上两人的联动，能明显提高她的伤害。"
     }
    ],
-   "conf": "community",
+   "conf": "guide",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/characters/yoruichi-shihoin",
     "https://www.lootbar.com/blog/en/bleach-soul-resonance-soi-fon-build-guide.html",
     "https://vortexgaming.io/en/postdetail/730422",
-    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://www.233leyuan.com/post-detail/2004749658452231909",
+    "https://www.9game.cn/jjdm/11439473.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "A field carry: chain Flash Step, Hakuda combos and Anken to build Thunder Seal, keep the combo alive with dodge-counters, then use her Ultimate to enter Shunko and burst.",
+    "zh": "她适合站场：用瞬步、白打连击和暗剑叠雷印，靠闪避反击维持连击，再放必杀技进入瞬哄爆发。"
+   }
   },
   {
    "id": "byakuya",
@@ -1874,7 +2133,7 @@
    "rar": "SSR",
    "role": "Tactic",
    "type": "Slash",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T3",
     "boss": "T3",
@@ -1902,15 +2161,41 @@
     {
      "en": "Chinese players report much higher Slash-team damage after swapping him for Inner Hollow Ichigo.",
      "zh": "国服玩家反馈，斩队把他换成一护·内在的虚后伤害大幅提升。"
+    },
+    {
+     "en": "His follow-ups trigger off teammates' Technique branch attacks, so pair him with carries who use their Technique often.",
+     "zh": "他的追击要靠队友频繁打出战技分支攻击来触发，适合搭配常放战技的主C。"
     }
    ],
    "conf": "guide",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://www.233leyuan.com/post-detail/2066423044670091264"
+    "https://www.233leyuan.com/post-detail/2066423044670091264",
+    "https://anigacha.com/bleach-soul-resonance/characters/byakuya-kuchiki",
+    "https://www.taptap.cn/moment/744943357255486655",
+    "https://bloxodes.com/wiki/bleach-soul-resonance/weapon-stamps",
+    "https://www.233leyuan.com/post-detail/1967701078361688838"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "A Tactic, not a field carry: open with his Technique, then Senbonzakura for area damage, Flash Step behind the target, fire his Battlefield Skill and Ultimate into Bankai.",
+    "zh": "他是战术位，不适合站场：先放战技，接千本樱打范围伤害，瞬步绕后，再放战场技，开必杀技进入卍解。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Shukei Hakuteiken (his own, 50% weapon boost): +2 Battlefield Skill Energy per Technique and higher stack caps. Sundering Slash is the general backup.",
+     "zh": "专武「Shukei Hakuteiken」（武器属性加成50%）：每次放战技额外获得2点战场技能量，并提高叠层上限。通用替代为「Sundering Slash」。"
+    },
+    "sets": {
+     "en": "Blooming Sakura set (AniGacha); one database suggests Crushing Force (+30% Battlefield Skill DMG). Core: All Turn to Dust (his exclusive) or It's My Turn Now.",
+     "zh": "套组「Blooming Sakura」（AniGacha）；另有资料站推荐「Crushing Force」（战场技伤害+30%）。核心刻印：专属「All Turn to Dust」或「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Targets: Ultimate Charge first, then 50% Crit Rate, 100% Crit DMG, 3,000 ATK.",
+     "zh": "目标：优先充能效率，其次暴击率50%、暴击伤害100%、攻击3000。"
+    }
+   }
   },
   {
    "id": "tosen",
@@ -1933,7 +2218,7 @@
    "rar": "SSR",
    "role": "Tactic",
    "type": "Thrust",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T2",
     "boss": "T2",
@@ -1961,17 +2246,42 @@
    "tips": [
     {
      "en": "Battlefield Skill: +30% Thrust DMG for the team for 10 s. Keep the whole team Thrust so it triggers often.",
-     "zh": "战场技能：全队突属性伤害+30%，持续10秒。全队尽量都用突属性，触发更频繁。"
+     "zh": "战场技：全队突属性伤害+30%，持续10秒。全队尽量都用突属性，触发更频繁。"
+    },
+    {
+     "en": "With no copies he can't keep Wounds up nonstop, so his damage clusters after Bankai. If you are short of Wounds, stay on field one more loop first.",
+     "zh": "0命时无法让伤痕常驻，输出集中在卍解之后。伤痕层数不够时，先多站场一轮再开大。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
     "https://www.mumuplayer.com/blog/bleach-soul-resonance-kaname-tosen-build-strategy-guide.html",
-    "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html"
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html",
+    "https://anigacha.com/bleach-soul-resonance/characters/kaname-tosen",
+    "https://www.taptap.cn/moment/745804014486029124",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Off-field Thrust sub-DPS: stack Wounds with his and the team's hits, then swap him in for his Ultimate (Bankai) burst. About 15 Wounds before the Ultimate gets the full bonus.",
+    "zh": "后台突系副C：用他和队友的攻击叠伤痕，再换他上场放必杀技（卍解）爆发。放必杀技前叠到约15层伤痕即可吃满增伤。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Unforgivable (his own, 50% weapon boost): his Suzumushi thrusts apply extra Wound stacks. Piercing Thrust is the general backup.",
+     "zh": "专武「Unforgivable」（武器属性加成50%）：铃虫突刺额外附加伤痕层数。通用替代为「Piercing Thrust」。"
+    },
+    "sets": {
+     "en": "Knight's Anthem set. Core: Way of Justice (his exclusive; enemies in his domain take more Thrust damage, more per Wound) or Complicated Mood.",
+     "zh": "套组「Knight's Anthem」。核心刻印：专属「Way of Justice」（领域内敌人受到的突系伤害提高，伤痕越多越高），或「Complicated Mood」。"
+    },
+    "stats": {
+     "en": "Targets: 30% Crit Rate, 100% Crit DMG, 3,500 ATK, 80% Ailment DMG Bonus.",
+     "zh": "目标：暴击率30%、暴击伤害100%、攻击3500、异常伤害加成80%。"
+    }
+   }
   },
   {
    "id": "komamura",
@@ -2025,14 +2335,33 @@
      "zh": "搭配夜一等出手快的打属性角色，场外攻击触发更频繁。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
     "https://www.ldshop.gg/blog/bleach-soul-resonance/bleach-soul-resonance-tier-list.html",
-    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/"
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/",
+    "https://anigacha.com/bleach-soul-resonance/characters/sajin-komamura"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Keep him off-field: his Battlefield Skill strikes when Strike allies finish a combo or use a Technique. Build Up stacks add extra hits to it; he starts with 2.",
+    "zh": "让他留在后台：打属性队友打完连段或放战技时，他的战场技会出手。蓄势层数会给战场技追加攻击次数，开场自带2层。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Dark Armor (his own, 50% weapon boost): adds a follow-up hit after his Technique and a Build Up stack. Power Strike is the general backup.",
+     "zh": "专武「Dark Armor」（武器属性加成50%）：战技后追加一击并获得1层蓄势。通用替代为「Power Strike」。"
+    },
+    "sets": {
+     "en": "Inner Fang set. Core stamps: Devoted Valor (his exclusive) or Back-to-Back Combat.",
+     "zh": "套组「Inner Fang」。核心刻印：专属「Devoted Valor」，或「Back-to-Back Combat」。"
+    },
+    "stats": {
+     "en": "Targets: 30% Crit Rate, 100% Crit DMG, 4,500 ATK, 140% Ultimate Charge. An HP build works if you want tougher shields.",
+     "zh": "目标：暴击率30%、暴击伤害100%、攻击4500、充能效率140%。想要护盾更厚也可以堆生命。"
+    }
+   }
   },
   {
    "id": "ikkaku",
@@ -2055,7 +2384,7 @@
    "rar": "SSR",
    "role": "Assault",
    "type": "Thrust",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T3",
     "boss": "T3",
@@ -2088,6 +2417,10 @@
     {
      "en": "His passive damage grows with nearby enemies, so he shines in wave stages.",
      "zh": "被动随身边敌人数量增伤，适合多波次关卡。"
+    },
+    {
+     "en": "One Boundary level adds 12% damage, doubled to 24% against Wounded enemies: another reason to run him with Tosen.",
+     "zh": "其中一级界限让他伤害+12%，对带伤痕的敌人翻倍至24%，这也是他适合搭配东仙要的原因。"
     }
    ],
    "conf": "guide",
@@ -2095,9 +2428,30 @@
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
     "https://www.233leyuan.com/post-detail/2049730558878818304",
-    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://anigacha.com/bleach-soul-resonance/characters/ikkaku-madarame",
+    "https://www.233leyuan.com/post-detail/2049738142738235392",
+    "https://www.mumuplayer.com/blog/bleach-soul-resonance-ikkaku-madarame-build.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Brawl up close: basic attacks build Spiritual Pressure, the Ultimate puts him in Bankai, and pressing it again before Bankai ends fires the big finisher.",
+    "zh": "贴身近战：普攻积攒灵压，必杀技进入卍解，卍解结束前再按一次放出收尾大招。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "When the Ryumon Turns Red (his own, 50% weapon boost): fills his Spiritual Pressure on entering Bankai. Guides rank it his top stamp.",
+     "zh": "专武「When the Ryumon Turns Red」（武器属性加成50%）：进入卍解时灵压直接回满。攻略认为是他最优先的刻印。"
+    },
+    "sets": {
+     "en": "Unyielding Light set. Core: Fight Till End (his exclusive; bonus in Bankai that grows as HP drops); Wailing Street is the backup.",
+     "zh": "套组「Unyielding Light」。核心刻印：专属「Fight Till End」（卍解后增伤，血量越低加成越高），替代为「Wailing Street」。"
+    },
+    "stats": {
+     "en": "Crit Rate first until crits are steady, then Crit DMG, then ATK. Targets: 60% Crit Rate, 120% Crit DMG, 4,000 ATK.",
+     "zh": "先堆暴击率到稳定暴击，再堆暴击伤害，最后攻击。目标：暴击率60%、暴击伤害120%、攻击4000。"
+    }
+   }
   },
   {
    "id": "stark",
@@ -2127,8 +2481,8 @@
     "ua": null
    },
    "summary": {
-    "en": "Upcoming SR+ Finesse DPS for close-to-mid range. Builds Spiritual Pressure with basic attacks and Technique; at 3 points his Technique is enhanced.",
-    "zh": "即将上线的SR+技系输出，偏近中距离。普攻和战技积累灵压，满3点后战技得到强化。"
+    "en": "Upcoming SR+ Finesse DPS for close-to-mid range. 3 Technique Points enhance his Technique; a full Spiritual Pressure gauge unlocks a branch attack.",
+    "zh": "即将上线的SR+技系输出，偏近中距离。战技点满3点强化战技；灵压槽满后可释放分支攻击。"
    },
    "pull": {
     "verdict": "good",
@@ -2141,7 +2495,12 @@
     "signature": {
      "en": "Time to Get Serious (his own, 50% weapon boost). Effect details not yet confirmed for global.",
      "zh": "专属武器刻印「Time to Get Serious」（武器属性加成50%）。国际服效果细节尚未确认。"
-    }
+    },
+    "sets": {
+     "en": "Core stamp: Testing Each Other (his exclusive; adds Finesse DMG Bonus). No guide names a best set stamp yet.",
+     "zh": "核心刻印：专属「Testing Each Other」（附带技系伤害加成）。最佳套组刻印暂无攻略给出。"
+    },
+    "stats": null
    },
    "partners": [
     "uryu-v",
@@ -2149,8 +2508,8 @@
    ],
    "tips": [
     {
-     "en": "Weave basic attacks and Technique to reach 3 Spiritual Pressure, then use the enhanced Technique.",
-     "zh": "普攻和战技穿插使用，攒满3点灵压后释放强化战技。"
+     "en": "Two separate gauges: Technique Points (3 = enhanced Technique) and Spiritual Pressure (full = branch attack that stores Cero charge). Don't mix them up.",
+     "zh": "有两种独立资源：战技点（满3点放强化战技）和灵压（满后放分支攻击，获得虚闪蓄能）。别把两者搞混。"
     },
     {
      "en": "Budget team: Rukia and Orihime can stand in for Vollständig Uryū and Candice.",
@@ -2161,9 +2520,15 @@
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/"
+    "https://anigacha.com/bleach-soul-resonance/weapon-stamps/",
+    "https://news.17173.com/content/11242026/190601146.shtml",
+    "https://anigacha.com/bleach-soul-resonance/core-stamps/"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Basic attacks and Technique fill Spiritual Pressure; when full, use his branch or switch-in attack to store Cero charge for an enhanced follow-up. At 3 Technique Points, fire the enhanced Technique.",
+    "zh": "普攻和战技积攒灵压，灵压满后释放分支攻击或入场技，获得「虚闪蓄能」以打出强化分支攻击。战技点攒满3点时释放强化战技。"
+   }
   },
   {
    "id": "ulq",
@@ -2221,9 +2586,28 @@
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://anigacha.com/bleach-soul-resonance/teams/",
-    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/characters/ulquiorra"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "dupes": {
+    "en": "B1: +15% Crit Rate and +20% Flash of Nihility damage. B2: +80% more on his Form of Void damage boost. B3: +2 skill levels. No guide says where to stop.",
+    "zh": "界限1：暴击率+15%，「虚无之闪」伤害+20%。界限2：「虚空形态」增伤再+80%。界限3：技能等级+2。暂无攻略指出该停在哪一级。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Amounts to Nothing (his own, 50% weapon boost): powers up his Cero Mark passive. Chanting Spirit is the general backup.",
+     "zh": "专武「Amounts to Nothing」（武器属性加成50%）：强化核心被动「虚闪印记」。通用替代为「Chanting Spirit」。"
+    },
+    "sets": {
+     "en": "Ready To Go set. Core stamp: Collapse of the World of the Living (his exclusive; adds Spirit DMG Bonus).",
+     "zh": "套组「Ready To Go」。核心刻印：专属「Collapse of the World of the Living」（附带灵系伤害加成）。"
+    },
+    "stats": {
+     "en": "Targets: 200% Ultimate Charge, 50% Crit Rate, 120% Crit DMG, 3,500 ATK.",
+     "zh": "目标：充能效率200%、暴击率50%、暴击伤害120%、攻击3500。"
+    }
+   }
   },
   {
    "id": "grimm",
@@ -2246,7 +2630,7 @@
    "rar": "SR+",
    "role": "Assault",
    "type": "Strike",
-   "rel": "",
+   "rel": "2026-05-15",
    "tiers": {
     "story": "T2",
     "boss": "T2",
@@ -2274,20 +2658,47 @@
    "tips": [
     {
      "en": "Technique, Ultimate and counters add Destruction Marks; in his Ultimate form, perfect dodges stack extra Strike DMG.",
-     "zh": "技能、必杀技和反击会挂破坏印记；必杀形态下完美闪避可叠加打属性增伤。"
+     "zh": "战技、必杀技和封灭会挂破坏印记；必杀形态下完美闪避可叠加打属性增伤。"
     },
     {
      "en": "Soi Fon is his best partner: she lowers enemy Strike RES.",
      "zh": "碎蜂是他最好的搭档，能降低敌人打属性抗性。"
+    },
+    {
+     "en": "Counter uses up Reserve points, so don't counter carelessly in his rotation.",
+     "zh": "封灭会消耗储备点数，循环中别随手封灭。"
     }
    ],
-   "conf": "community",
+   "conf": "guide",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html"
+    "https://www.ldshop.gg/blog/bleach-soul-resonance/grimmjow-build-guide.html",
+    "https://anigacha.com/bleach-soul-resonance/characters/grimmjow"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Mark enemies with his Technique, detonate the marks to build Reserve (up to 5), then use the Ultimate for Form of Destruction; keep perfect-dodging there for +20% Strike DMG.",
+    "zh": "用战技给敌人挂破坏印记，引爆印记积攒储备（最多5点），再放必杀技进入破坏形态；在形态中持续完美闪避，保持打系伤害+20%。"
+   },
+   "dupes": {
+    "en": "B2 is the key copy: his Ultimate and Form of Destruction ignore 60% DEF (about +25% damage), and free players could reach it via events. B4 adds +50% to those; B6 is a bonus.",
+    "zh": "界限2是关键：必杀技和破坏形态无视60%防御（约+25%伤害），零氪可通过活动拿到。界限4再+50%相关伤害；界限6锦上添花。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "At Long Last (his own, 50% weapon boost): bonus damage when Destruction Marks detonate and cooldown cuts on hit. Power Strike is the general backup.",
+     "zh": "专武「At Long Last」（武器属性加成50%）：引爆破坏印记时增伤，命中时缩短冷却。通用替代为「Power Strike」。"
+    },
+    "sets": {
+     "en": "Ready To Go set. Core stamps: The Path of Instinct + I've Noticed You for a While (+50% Ultimate and Form of Destruction damage).",
+     "zh": "套组「Ready To Go」。核心刻印：「The Path of Instinct」+「I've Noticed You for a While」（必杀技与破坏形态强化普攻伤害+50%）。"
+    },
+    "stats": {
+     "en": "Targets: 200% Ultimate Charge, 50% Crit Rate, 120% Crit DMG, 3,500 ATK. Ultimate Charge matters most: his passive turns it into Strike DMG.",
+     "zh": "目标：充能效率200%、暴击率50%、暴击伤害120%、攻击3500。充能效率最重要：他的被动会把它转化为打系增伤。"
+    }
+   }
   },
   {
    "id": "rukia",
@@ -2310,7 +2721,7 @@
    "rar": "SR",
    "role": "Tactic",
    "type": "Spirit",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T3",
     "boss": "T3",
@@ -2347,9 +2758,34 @@
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/",
     "https://www.gamsgo.com/blog/bleach-soul-resonance-character-tier-list",
-    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/characters/rukia-kuchiki",
+    "https://www.mumuplayer.com/blog/bleach-soul-resonance-rukia-kuchiki-build-guide.html",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "skills": {
+    "en": "Battlefield Skill (Pure Snow) first: it is her team buff. Ultimate next for the Freeze. Technique last.",
+    "zh": "先升战场技：全队增伤靠它。其次必杀技，负责冰冻控制。战技最后升。"
+   },
+   "play": {
+    "en": "Keep her in the back so her Battlefield Skill boosts the team; swap in to Ultimate when enemies bunch up for a long Freeze, then swap back to your carry.",
+    "zh": "让她留在后台，靠战场技给全队增伤；敌人聚在一起时换她上场放必杀技长时间冰冻，再换回主C。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Blade of Pure White (her own, 25% weapon boost): extra ice spikes on her Breaking Ice attack.",
+     "zh": "专武「Blade of Pure White」（武器属性加成25%）：「破冰」额外生成冰刺。"
+    },
+    "sets": {
+     "en": "Blooming Sakura set. Core stamps: Enshrouded in Blizzard (her exclusive; Ultimate Freeze lasts 4 s longer) + Back-to-Back Combat.",
+     "zh": "套组「Blooming Sakura」。核心刻印：专属「Enshrouded in Blizzard」（必杀技冰冻延长4秒）+「Back-to-Back Combat」。"
+    },
+    "stats": {
+     "en": "Targets: 50% Crit Rate, 100% Crit DMG, 2,500 ATK, 140% Ultimate Charge.",
+     "zh": "目标：暴击率50%、暴击伤害100%、攻击2500、充能效率140%。"
+    }
+   }
   },
   {
    "id": "orihime",
@@ -2372,7 +2808,7 @@
    "rar": "SR",
    "role": "Support",
    "type": "Spirit",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T3",
     "boss": "T3",
@@ -2403,13 +2839,33 @@
      "zh": "AniGacha的平民史塔克队用她搭配露琪亚当支援。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/"
+    "https://progameguides.com/bleach-soul-resonance/bleach-soul-resonance-best-teams-guide/",
+    "https://anigacha.com/bleach-soul-resonance/characters/orihime-inoue",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-tier-list-en.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Swap in for her Technique when you need a shield, and use her Ultimate when the team is hurt; with her core stamp it also leaves an 8 s healing zone.",
+    "zh": "需要护盾时换她上场放战技；队伍掉血时放必杀技，带上核心刻印还会留下8秒治疗领域。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Rikka's Defense (her own, 25% weapon boost): bigger Technique shield that hits back at attackers. Intellectual is the backup.",
+     "zh": "专武「Rikka's Defense」（武器属性加成25%）：战技护盾更厚，并反击攻击者。替代为「Intellectual」。"
+    },
+    "sets": {
+     "en": "Hidden Wisdom set. Core stamps: Kotodama Power (her exclusive; Ultimate adds a shield and an 8 s healing zone) or It's My Turn Now.",
+     "zh": "套组「Hidden Wisdom」。核心刻印：专属「Kotodama Power」（必杀技附带护盾和8秒治疗领域），或「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Max HP% and about 150% Ultimate Charge.",
+     "zh": "生命百分比，充能效率约150%。"
+    }
+   }
   },
   {
    "id": "uryu",
@@ -2432,7 +2888,7 @@
    "rar": "SR",
    "role": "Tactic",
    "type": "Thrust",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T3",
     "boss": "T3",
@@ -2463,13 +2919,29 @@
      "zh": "别给他用稀有材料，他只是过渡的战术位。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://anigacha.com/bleach-soul-resonance/characters/uryu-ishida"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "dupes": {
+    "en": "Higher Boundary levels add Thrust RES shred that helps the whole Thrust team. No guide names a level to aim for.",
+    "zh": "较高的界限会附带降低敌人突系抗性，对整支突队都有帮助。暂无攻略给出目标等级。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Ransotengai (his own): more Battlefield Skill damage, extra against enemies under 50% HP.",
+     "zh": "专武「Ransotengai」：提升战场技伤害，对生命低于50%的敌人再额外提升。"
+    },
+    "sets": {
+     "en": "Inner Fang set. Core stamps: Sacred Flash + Back-to-Back Combat.",
+     "zh": "套组「Inner Fang」。核心刻印：「Sacred Flash」+「Back-to-Back Combat」。"
+    },
+    "stats": null
+   }
   },
   {
    "id": "chad",
@@ -2492,7 +2964,7 @@
    "rar": "SR",
    "role": "Assault",
    "type": "Strike",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T4",
     "boss": "T4",
@@ -2523,13 +2995,33 @@
      "zh": "AniGacha的平民打队用他搭配狛村左阵和六车拳西·卍解（拳西可从周年限定自选中领取）。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
-    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/characters/yasutora-sado-chad",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "After his Ultimate, his core stamp refills Spiritual Pressure and boosts Strike DMG for 12 s: chain straight into his special attacks in that window.",
+    "zh": "放完必杀技后，核心刻印会回满灵压并提升打系伤害12秒，趁这段时间连续打出特殊攻击。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Oathbound Fists (his own, 25% weapon boost): builds Fortitude (up to 10 stacks) when he takes damage or spends HP. Power Strike is the backup.",
+     "zh": "专武「Oathbound Fists」（武器属性加成25%）：受到伤害或消耗生命时叠加坚毅（最多10层）。替代为「Power Strike」。"
+    },
+    "sets": {
+     "en": "Midnight Specter set. Core stamps: Meaning of the Fist (his exclusive) or It's My Turn Now.",
+     "zh": "套组「Midnight Specter」。核心刻印：专属「Meaning of the Fist」，或「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Targets: 120% Ultimate Charge, 60% Crit Rate, 120% Crit DMG, 3,000 ATK.",
+     "zh": "目标：充能效率120%、暴击率60%、暴击伤害120%、攻击3000。"
+    }
+   }
   },
   {
    "id": "renji",
@@ -2552,7 +3044,7 @@
    "rar": "SR",
    "role": "Assault",
    "type": "Thrust",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T4",
     "boss": "T4",
@@ -2581,13 +3073,28 @@
      "zh": "只用来清前期多波次关卡，别给他用稀有材料。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html",
+    "https://anigacha.com/bleach-soul-resonance/characters/renji-abarai"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "stamps": {
+    "signature": {
+     "en": "Vice-Like Bite (his own, 25% weapon boost): refills Spiritual Pressure when it drops below 50% (once per 40 s). Piercing Thrust is the backup.",
+     "zh": "专武「Vice-Like Bite」（武器属性加成25%）：灵压低于50%时直接回满（每40秒一次）。替代为「Piercing Thrust」。"
+    },
+    "sets": {
+     "en": "Unyielding Light set. Core stamp: Prey's Ahead (his exclusive; stronger Ultimate).",
+     "zh": "套组「Unyielding Light」。核心刻印：专属「Prey's Ahead」（强化必杀技）。"
+    },
+    "stats": {
+     "en": "Targets: 70% Crit Rate, 120% Crit DMG, 3,800 ATK.",
+     "zh": "目标：暴击率70%、暴击伤害120%、攻击3800。"
+    }
+   }
   },
   {
    "id": "rangiku",
@@ -2639,14 +3146,29 @@
      "zh": "攻略把市丸银+东仙要+松本乱菊称为突队三件套。后期可把她换成涅茧利。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://www.ldshop.gg/blog/bleach-soul-resonance/new-bankai-gin-full-kit-revealed.html",
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters",
+    "https://anigacha.com/bleach-soul-resonance/characters/rangiku-matsumoto"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "stamps": {
+    "signature": {
+     "en": "Haineko Leap (her own, 25% weapon boost): each Ash Blade hit adds Thrust DMG, up to 10 stacks.",
+     "zh": "专武「Haineko Leap」（武器属性加成25%）：灰刃每次命中提升突系伤害，最多10层。"
+    },
+    "sets": {
+     "en": "Mocking Visage set. Core stamps: It's My Turn Now + You're Not Worthy.",
+     "zh": "套组「Mocking Visage」。核心刻印：「It's My Turn Now」+「You're Not Worthy」。"
+    },
+    "stats": {
+     "en": "Targets: 200% Ailment DMG Bonus, 130% Ultimate Charge.",
+     "zh": "目标：异常伤害加成200%、充能效率130%。"
+    }
+   }
   },
   {
    "id": "yachiru",
@@ -2708,9 +3230,36 @@
     "https://anigacha.com/bleach-soul-resonance/characters/yachiru-kusajishi",
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://lootbar.gg/blog/en/bleach-soul-resonance-yachiru-build-guide-best-strength-build-and-strategy.html",
-    "https://www.taptap.cn/moment/741039861321958250"
+    "https://www.taptap.cn/moment/741039861321958250",
+    "https://www.mumuplayer.com/blog/bleach-soul-resonance-yachiru-build-guide.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "skills": {
+    "en": "Dodge first (a perfect dodge freezes time), then Time to Spectate, then Ultimate, then passives.",
+    "zh": "先升闪避（完美闪避可冻结时间），再升「Time to Spectate」，然后必杀技，最后被动。"
+   },
+   "play": {
+    "en": "Use Time to Spectate, then swap out to keep her Spectator state; while spectating she buffs the on-field ally, and with her core stamp her Ultimate no longer swaps her in.",
+    "zh": "放出「Time to Spectate」后立刻换人，保持观战状态；观战时她给在场队友增益，带上核心刻印后放必杀技也不会被换上场。"
+   },
+   "dupes": {
+    "en": "Copies add +30% Ultimate Charge and +12% ATK for the on-field ally while she spectates; B3 and B5 only add skill levels.",
+    "zh": "界限提供充能效率+30%，以及观战时在场队友攻击+12%；界限3和界限5只提升技能等级。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Enough Talk! (her own, 25% weapon boost). Spreading Toxin is the backup.",
+     "zh": "专武「Enough Talk!」（武器属性加成25%）。替代为「Spreading Toxin」。"
+    },
+    "sets": {
+     "en": "Hidden Wisdom set. Core: Over Here! (her exclusive; her Ultimate while spectating gives the team Crit Rate for 15 s). Backup: Repentance Cell's Figure.",
+     "zh": "套组「Hidden Wisdom」。核心刻印：专属「Over Here!」（观战时放必杀技，全队暴击率提升15秒）；替代为「Repentance Cell's Figure」。"
+    },
+    "stats": {
+     "en": "Pieces I–III: HP%, ATK%, Ultimate Charge. Aim for about 180% Ultimate Charge.",
+     "zh": "I–III号位：生命百分比、攻击百分比、充能效率。充能效率目标约180%。"
+    }
+   }
   },
   {
    "id": "momo",
@@ -2765,14 +3314,37 @@
      "zh": "开局先放技能布下束缚、叠洞察，再换主C进场。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/teams/",
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://mobi.gg/en/tips/bleach-soul-resonance-toshiro-build/",
-    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters",
+    "https://anigacha.com/bleach-soul-resonance/characters/momo-hinamori"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "play": {
+    "en": "Open with her Technique to snare enemies and stack Insight, fire her Ultimate, then swap in your Spirit carry while the buffs last.",
+    "zh": "开局先放战技束缚敌人、叠洞察，再放必杀技，然后趁增益还在换灵系主C上场。"
+   },
+   "dupes": {
+    "en": "B1 raises her Insight cap to 6. A later level saves her from a fatal hit once every 180 s (heals 50% HP, +3 Insight). Others add skill levels.",
+    "zh": "界限1把洞察上限提到6层。之后有一级让她受到致命伤时回复50%生命并获得3层洞察（每180秒一次）。其余主要提升技能等级。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Blazing Blossoms (her own): she gains double Insight stacks. Intellectual is the backup.",
+     "zh": "专武「Blazing Blossoms」：获得的洞察层数翻倍。替代为「Intellectual」。"
+    },
+    "sets": {
+     "en": "Hidden Wisdom set. Core: Blazing Tobiume (her exclusive; on Ultimate the team gains Crit Rate equal to her Insight stacks for 15 s) or It's My Turn Now.",
+     "zh": "套组「Hidden Wisdom」。核心刻印：专属「Blazing Tobiume」（放必杀技时全队获得等同洞察层数的暴击率，持续15秒），或「It's My Turn Now」。"
+    },
+    "stats": {
+     "en": "Aim for about 150% Ultimate Charge.",
+     "zh": "充能效率目标约150%。"
+    }
+   }
   },
   {
    "id": "nemu",
@@ -2795,7 +3367,7 @@
    "rar": "SR",
    "role": "Support",
    "type": "Strike",
-   "rel": "",
+   "rel": "2025-11-21",
    "tiers": {
     "story": "T4",
     "boss": "T4",
@@ -2824,13 +3396,33 @@
      "zh": "只是打队的过渡，拿到拳西（周年限定自选）前用一用。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
     "https://axeetech.com/bleach-soul-resonance-tier-list/",
-    "https://bloxodes.com/wiki/bleach-soul-resonance/characters"
+    "https://bloxodes.com/wiki/bleach-soul-resonance/characters",
+    "https://anigacha.com/bleach-soul-resonance/characters/nemu-kurotsuchi",
+    "https://www.bluestacks.com/blog/game-guides/bleach-soul-resonance/bsrc-best-characters-teams-en.html"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "dupes": {
+    "en": "B6 makes her start fights with Full-Body Overdrive ready. Guides name no other key level; don't chase copies of a bottom-tier unit.",
+    "zh": "界限6让她开场就能使用全身超载。攻略没有提到其他关键等级；垫底角色不必追界限。"
+   },
+   "stamps": {
+    "signature": {
+     "en": "Technique Fusion (her own, per AniGacha's stamp list).",
+     "zh": "专武「Technique Fusion」（据AniGacha刻印资料）。"
+    },
+    "sets": {
+     "en": "Hidden Wisdom set. Core stamp: Body as Weapon (her exclusive; boosts Full-Body Overdrive).",
+     "zh": "套组「Hidden Wisdom」。核心刻印：专属「Body as Weapon」（强化全身超载）。"
+    },
+    "stats": {
+     "en": "Targets: about 180% Ultimate Charge, 2,500 ATK.",
+     "zh": "目标：充能效率约180%、攻击2500。"
+    }
+   }
   },
   {
    "id": "ururu",
@@ -2881,13 +3473,28 @@
      "zh": "没有冬狮郎或乌尔奇奥拉时，可在前期灵属性关卡用；别投入稀有材料。"
     }
    ],
-   "conf": "guide",
+   "conf": "community",
    "sources": [
     "https://bloxodes.com/wiki/bleach-soul-resonance/characters",
     "https://anigacha.com/bleach-soul-resonance/tier-list/",
-    "https://axeetech.com/bleach-soul-resonance-tier-list/"
+    "https://axeetech.com/bleach-soul-resonance-tier-list/",
+    "https://anigacha.com/bleach-soul-resonance/characters/ururu-tsumugiya"
    ],
-   "checked": "2026-12-04"
+   "checked": "2026-12-04",
+   "stamps": {
+    "signature": {
+     "en": "Full Volley (her own). Chanting Spirit is the general backup.",
+     "zh": "专武「Full Volley」。通用替代为「Chanting Spirit」。"
+    },
+    "sets": {
+     "en": "World Conquest set. Core: I'll Do My Best (her exclusive; stronger Ultimate, Spiritual Pressure Reserve stacks) or Gather Up! Thirteen Court Guard Squads.",
+     "zh": "套组「World Conquest」。核心刻印：专属「I'll Do My Best」（强化必杀技并获得灵压储备层数），或「Gather Up! Thirteen Court Guard Squads」。"
+    },
+    "stats": {
+     "en": "Targets: 60% Crit Rate, 120% Crit DMG.",
+     "zh": "目标：暴击率60%、暴击伤害120%。"
+    }
+   }
   }
  ],
  "teams": [
