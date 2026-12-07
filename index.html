@@ -194,15 +194,53 @@ html[lang=zh-CN] .blk h4{text-transform:none;letter-spacing:.02em}
 .tm .uc .av{width:52px;height:52px}
 .tm .uc span{font-size:13px;line-height:1.2;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 /* team builder */
-.tbs{display:grid;gap:4px;justify-items:stretch;text-align:center}
-.tbs>.lbl{display:inline-flex;align-items:center;justify-content:center;gap:4px;font-weight:600}
-.tbs .lk{color:var(--red)}
-.tm .tbs .uc{width:100%}
-.tbr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-top:1px solid var(--line)}
-.tbr .sri{border-top:0}
-.tbr.on .sri b{color:var(--red)}
-.tbr.off{opacity:.55}
-.tbr .chip{min-height:36px;padding:0 10px;font-size:13px}
+/* Rate teams */
+.tm.lab .uc{width:100%}
+.tm.lab .ls0{border-style:dashed;color:var(--mut);background:transparent}
+.tm .uc .av.add{display:grid;place-items:center;font-size:28px;font-weight:300;line-height:1;background:var(--p2);color:var(--mut)}
+.tm .uc small{display:inline-flex;align-items:center;gap:5px}
+.score{display:flex;align-items:center;gap:14px;margin-top:14px}
+.gr{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:9px;background:var(--p2);font:900 15px/1 "Zen Kaku Gothic New",Inter,sans-serif;flex:none}
+.gr.big{min-width:64px;height:64px;border-radius:18px;font-size:36px}
+.gr.g-S{background:var(--red);color:#fff}
+.gr.g-A{background:#5a2620;color:var(--redtx)}
+.gr.g-D{color:var(--mut)}
+.sn{font:900 34px/1 "Zen Kaku Gothic New",Inter,sans-serif}
+.sn small{font-size:15px;color:var(--mut);margin-left:2px}
+.bars{display:grid;gap:8px;margin-top:14px}
+.bar{display:grid;grid-template-columns:76px minmax(0,1fr) 50px;align-items:center;gap:10px;font-size:13px}
+.bar>span{color:var(--mut)}
+.bar>i{display:block;height:8px;border-radius:4px;background:var(--p2);overflow:hidden}
+.bar>i>i{display:block;height:100%;border-radius:4px;background:var(--ink)}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.bar b small{color:var(--mut);font-weight:500}
+.notes{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px;font-size:14px}
+.notes li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;align-items:start}
+.notes i{font-style:normal;font-weight:800;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;margin-top:1px}
+.notes .ok i{background:var(--okbg);color:var(--oktx)}
+.notes .wn i{background:#3a2a10;color:var(--amb)}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.ltr{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:10px 0;min-height:56px}
+.lst>.ltr:first-child,.lst>.lsv:first-child .ltr{border-top:0;padding-top:0}
+.lt b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.3}
+.ltr>.av{width:40px;height:40px}
+.tm .uc small.vr{margin-top:-4px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.lt small{display:block;font-size:13px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ls{display:inline-flex;align-items:center;gap:6px}
+.ls>b{font:900 18px/1 "Zen Kaku Gothic New",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.ltr.sw .ls>b{color:var(--oktx)}
+.lsv{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px}
+.lsv+.lsv{border-top:1px solid var(--line)}
+.lsv .ltr{border-top:0}
+.pkr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;border-top:1px solid var(--line)}
+.pkr .sri{border-top:0}
+.pkr .sri>span:last-child{display:block}
+.pkr .sri b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pkr .sri b+span{white-space:nowrap}
+.pkr.off{opacity:.55}
+.pkr .chip{min-height:36px;padding:0 10px;font-size:13px}
+.how summary{cursor:pointer;font-weight:600;min-height:28px}
+.how ul{margin:10px 0 0}
 .ct{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
 .ct th,.ct td{padding:8px 6px 8px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top}
 .ct thead th{border-top:0;color:var(--mut);font-size:12px;font-weight:600}
@@ -348,7 +386,7 @@ const int=(v,lo,hi,d)=>{const n=Math.floor(+v);return isFinite(n)?Math.max(lo,Ma
 
 /* ---------- your data, on this phone only ---------- */
 const fresh=()=>({v:1,lang:LANG0,resetHour:5,wday:1,done:[],doneDay:'',wdone:[],wkey:'',mdone:[],mkey:'',lists:{d:null,w:null,m:null},used:[],
-  jade:0,tickets:0,pity:0,spity:0,income:0,card:false,stamp:false,target:'',until:'',exp:{mode:'char',need:0,b:[0,0,0,0],w:[0,0,0,0]},mode:'story',tb:{type:'',lock:{},lack:[]}});
+  jade:0,tickets:0,pity:0,spity:0,income:0,card:false,stamp:false,target:'',until:'',exp:{mode:'char',need:0,b:[0,0,0,0],w:[0,0,0,0]},mode:'story',lab:{team:['','',''],mono:false,saved:[],lack:[]}});
 const NUMK=new Set(['resetHour','wday','jade','tickets','pity','spity','income']);
 /* saved data passes through here, so a bad or old copy (including the earlier tracker version) can never break the page */
 function cleanState(j){
@@ -369,13 +407,15 @@ function cleanState(j){
   if(typeof j.target==='string'&&/^[a-z0-9-]{1,40}$/i.test(j.target))o.target=j.target;
   o.until=typeof j.until==='string'&&DATE.test(j.until)?j.until:'';
   if(MODES.includes(j.mode))o.mode=j.mode;
-  if(j.tb&&typeof j.tb==='object'){const t=j.tb,lk=t.lock&&typeof t.lock==='object'?t.lock:{};
-    o.tb={type:TYPES.includes(t.type)?t.type:'',lock:Object.fromEntries(ROLES.filter(r=>typeof lk[r]==='string'&&IDRE.test(lk[r])).map(r=>[r,lk[r]])),
-      lack:Array.isArray(t.lack)?[...new Set(t.lack.filter(x=>typeof x==='string'&&IDRE.test(x)))].slice(0,120):[]}}
+  /* Rate teams: three slots, the single-type switch, up to 20 saved teams, and characters marked as not owned (the old builder kept these under tb) */
+  const okId=x=>typeof x==='string'&&IDRE.test(x),lb=j.lab&&typeof j.lab==='object'?j.lab:{},ids1=a=>Array.isArray(a)?[...new Set(a.filter(okId))].slice(0,120):[];
+  const tm=Array.isArray(lb.team)?lb.team:[];o.lab.team=[0,1,2].map(i=>okId(tm[i])&&tm.indexOf(tm[i])===i?tm[i]:'');o.lab.mono=lb.mono===true;
+  o.lab.saved=(Array.isArray(lb.saved)?lb.saved:[]).filter(x=>x&&Array.isArray(x.u)&&x.u.length===3&&x.u.every(okId)&&new Set(x.u).size===3).slice(0,20).map(x=>({u:x.u.slice(),at:typeof x.at==='string'&&DATE.test(x.at)?x.at:''}));
+  o.lab.lack=Array.isArray(lb.lack)?ids1(lb.lack):ids1(j.tb&&typeof j.tb==='object'?j.tb.lack:null);
   return o;
 }
 let S=fresh();
-const UI={tab:'today',sheet:null,cv:'tiers',ft:'',fr:'',q:'',tm:'all',guide:null,gloss:false,mats:false,mq:'',mk:'',gq:'',gk:'',sq:'',unit:null,ustack:[],banner:null,slot:'',allNews:false,copied:'',copyFail:'',arm:false,ck:'d',ckEdit:'d',gy:0};
+const UI={tab:'today',sheet:null,cv:'tiers',ft:'',fr:'',q:'',tm:'all',guide:null,gloss:false,mats:false,mq:'',mk:'',gq:'',gk:'',sq:'',unit:null,ustack:[],banner:null,ps:0,pq:'',lt:'',lw:'',lmsg:'',labIn:null,allNews:false,copied:'',copyFail:'',arm:false,ck:'d',ckEdit:'d',gy:0};
 try{const j=JSON.parse(localStorage.getItem(LKEY)||'null');if(j&&j.v===1)S=cleanState(j)}catch(e){}
 try{const x=localStorage.getItem(LKEY+'-tab');UI.tab={home:'today',news:'today',roster:'chars'}[x]||(['today','chars','guides','tools'].includes(x)?x:'today')}catch(e){}
 try{const x=localStorage.getItem(LKEY+'-ck');if(x==='d'||x==='w'||x==='m')UI.ck=x}catch(e){}
@@ -444,7 +484,7 @@ function cleanChars(j){
       rar:RARS.includes(c.rar)?c.rar:'',role:ROLES.includes(c.role)?c.role:'',type:TYPES.includes(c.type)?c.type:'',rel:chk(c.rel),
       tiers:{story:tierv(t.story),boss:tierv(t.boss),ua:tierv(t.ua)},summary:L2(c.summary),
       pull:Object.hasOwn(PULLV,p.verdict)?{verdict:p.verdict,why:L2(p.why)}:null,
-      dupes:L2(c.dupes),stamps:{signature:L2(st.signature),sets:L2(st.sets),stats:L2(st.stats)},skills:L2(c.skills),play:L2(c.play),
+      dupes:L2(c.dupes),stamps:{signature:L2(st.signature),sets:L2(st.sets),stats:L2(st.stats)},skills:L2(c.skills),play:L2(c.play),boost:TYPES.includes(c.boost)?c.boost:'',
       reruns:(Array.isArray(c.reruns)?c.reruns:[]).map(chk).filter(Boolean).sort().slice(-6),
       partners:ids(c.partners,6),subs:ids(c.subs,6),tips:L2s(c.tips,5),conf:cf(c.conf),sources:urls(c.sources,10),checked:chk(c.checked)});
   }
@@ -630,7 +670,70 @@ const ZH=Object.assign(Object.create(null),{
 "Weapon cap item I / II / III":"武器突破材料 I / II / III",
 "Skill book I / II / III":"技能书 I / II / III",
 "Role Mark":"定位印记",
-"The source writes skill books as “×5” without saying why; it may mean per skill.":"来源把技能书写成“×5”但没有说明原因，可能是指每个技能。"
+"The source writes skill books as “×5” without saying why; it may mean per skill.":"来源把技能书写成“×5”但没有说明原因，可能是指每个技能。",
+"Rate teams":"配队评分",
+"Rate teams with {n}":"用{n}配队评分",
+"Best teams with {n}":"{n}的最佳配队",
+"A guide team: {t}.":"攻略推荐配队：{t}。",
+"{a} and {b} share a guide team.":"{a}和{b}同在一个攻略配队里。",
+"{a} boosts {t} allies: {b}.":"{a}能强化{t}属性队友：{b}。",
+"{a} boosts {t} allies, but no one here is {t}.":"{a}能强化{t}属性队友，但队里没有{t}属性角色。",
+"One of each role: damage, Battlefield Skill and support.":"三种定位齐全：输出、战场技和辅助。",
+"No Assault: no main damage dealer.":"没有强攻：缺少主力输出。",
+"No Tactic: nobody brings a Battlefield Skill.":"没有战术：没人提供战场技。",
+"No Support: nobody to heal or buff.":"没有支援：没人治疗或加成。",
+"All three are {t}: ready for single-type modes.":"三人都是{t}属性：可直接打单属性玩法。",
+"Single-type mode: {n} is off-type here and counts at 30%.":"单属性玩法：{n}属性不符，只按30%计算。",
+"Mixed types: fine for Story, weak in Trial Tower and Frenzy Feast.":"属性混搭：主线没问题，试炼之塔和激斗盛宴会吃亏。",
+"{n} is not ranked in {m}.":"{n}在{m}榜上没有排名。",
+"{n} is {t} in {m}.":"{n}在{m}榜上是{t}。",
+"{n} is not out yet (arrives {d}).":"{n}还没上线（{d}上线）。",
+"You marked {n} as not owned.":"你标记了没有{n}。",
+"Add":"添加",
+"Slot {n}":"第{n}位",
+"Pick {n} more to get a rating.":"再选{n}人即可评分。",
+"Tap a slot to pick a character, or fill all three with the best team.":"点空位选择角色，或一键填入最佳配队。",
+"Best fits for slot {n}":"第{n}位最合适的人选",
+"Rule-of-thumb rating, not a damage calculation.":"经验评分，不是伤害计算。",
+"Single-type mode":"单属性玩法",
+"Power":"强度",
+"Roles":"定位",
+"Type":"属性",
+"Synergy":"配合",
+"Try instead":"可以换成",
+"Swap {a} → {b}":"{a} → {b}",
+"Your team":"你的配队",
+"For Trial Tower and Frenzy Feast: characters off the main type count at 30%.":"用于试炼之塔和激斗盛宴：主属性以外的角色只按30%计算。",
+"Fill empty":"补满空位",
+"Saved":"已保存",
+"Clear":"清空",
+"Link copied":"链接已复制",
+"Could not copy":"复制失败",
+"Copy a link to this team":"复制这个配队的链接",
+"Best teams":"最佳配队",
+"With {n}":"含{n}",
+"Not enough {t} characters for a full team yet.":"{t}属性角色还凑不齐一队。",
+"No teams to rate yet.":"暂时没有可评分的配队。",
+"Tap a team to rate it above.":"点一个配队，在上方查看评分。",
+"Leaves out {n} characters you marked as not owned.":"已排除你标记没有的{n}个角色。",
+"Characters not out yet are left out.":"未上线的角色不计入。",
+"My teams":"我的配队",
+"Delete":"删除",
+"How the score works":"评分怎么算",
+"Power (45): each character’s tier in the chosen mode. T0 15, T1 12, T2 9, T3 6, T4 3, not ranked 5.":"强度（45）：每个角色在所选玩法的梯度。T0 15、T1 12、T2 9、T3 6、T4 3，未排名 5。",
+"Roles (15): one Assault, one Tactic and one Support score full.":"定位（15）：强攻、战术、支援各一人得满分。",
+"Type (15): all one type 15, two sharing 8.":"属性（15）：三人同属性 15，两人同属性 8。",
+"Synergy (25): guide partners +6 a pair, a guide team +12, +3 for each ally a type booster helps.":"配合（25）：攻略推荐搭档每对 +6，攻略配队 +12，属性加成角色每强化一名队友 +3。",
+"The game has no team-wide type bonus. Type points stand for type buffs in kits and for single-type modes.":"游戏本身没有全队同属性加成。属性分代表角色技能里的属性增益和单属性玩法。",
+"Take {n} out of this slot":"把{n}移出这个位置",
+"Sorted by the team score each one gives.":"按加入后的配队评分排序。",
+"Sorted by tier in {m}. Pick another slot first to sort by team score.":"按{m}梯度排序。先选好其他位置，就能按配队评分排序。",
+"Marked as not owned":"标记为没有",
+"Don't have":"没有",
+"Sorted by the best full-team score each one can reach.":"按选上后最高能达到的配队评分排序。",
+"Leaves out characters you marked as not owned ({n}).":"已排除你标记没有的角色（{n}个）。",
+"Grades: S 95+, A 85+, B 72+, C 58+, D below. Guide meta teams score S, budget teams B or C.":"评级：S 95+、A 85+、B 72+、C 58+，以下为 D。攻略的强势配队是 S，平民配队是 B 或 C。",
+"Scored for {m}.":"按{m}评分。"
 });
 
 
@@ -749,11 +852,11 @@ const hay=u=>[u.id,u.name.en,u.name.zh,u.short.en,u.short.zh,u.vr.en,u.vr.zh].jo
 const tile=u=>`<div class="u" style="--t:${tc(u.type)}"><button class="ub" data-act="unit" data-v="${u.id}"><span class="art">${pic(u.id)}</span><span class="cap"><b>${esc(uNick(u))}</b><span>${esc(uVr(u)||u.rar)}</span></span></button><i class="tdot"></i>${soon(u)?`<span class="nb">${tl('Soon')}</span>`:''}</div>`;
 function vChars(){
   if(!D.chars)return `<p class="mut">${loadingMsg('chars')}</p>`;
-  const top=`<div class="seg top2">${segU('cv',[['tiers',tl('Tier list')],['teams',tl('Teams')],['build',tl('Builder')]],UI.cv)}</div>`;
+  const top=`<div class="seg top2">${segU('cv',[['tiers',tl('Tier list')],['teams',tl('Teams')],['build',tl('Rate teams')]],UI.cv)}</div>`;
   if(UI.cv==='teams')return top+vTeams();
   const ms=modesShown(),cm=curMode(),same=MODES.filter(m=>m!==cm&&!ms.includes(m)&&U.some(u=>u.tiers[m])),none=MODES.filter(m=>!U.some(u=>u.tiers[m]));
   const modeSeg=ms.length>1?`<div class="seg top2" role="group" aria-label="${tl('Game mode')}">${segS('mode',ms.map(m=>[m,tl(MODEL[m])]),cm)}</div>`:'';
-  if(UI.cv==='build')return top+modeSeg+vBuild();
+  if(UI.cv==='build')return top+modeSeg+vLab();
   const note=(same.length?tl('One list for {a}: guides rank them the same.',{a:[cm,...same].map(m=>tl(MODEL[m])).join(tl(' and '))})+(zh()?'':' '):'')+(none.length?tl('No tier list ranks {a} yet.',{a:none.map(m=>tl(MODEL[m])).join(tl(' and '))}):'');
   return top+modeSeg+
   (note?`<p class="sm mut" style="margin:-2px 0 12px">${note}</p>`:'')+`
@@ -783,68 +886,6 @@ function vTeams(){
   return `<div class="chips">${[['all',tl('All')],...ms.map(m=>[m,tl(MODEL[m])])].map(([v,l])=>`<button class="chip" data-act="tm" data-v="${v}" aria-pressed="${f===v}">${l}</button>`).join('')}</div>
   ${list.length?list.map(teamCard).join(''):`<p class="mut">${tl('No teams for this mode yet.')}</p>`}`;
 }
-/* ---------- team builder: a rule of thumb from tier lists and guide pairings, not a damage simulation ----------
-   One Assault + one Tactic + one Support. Score = tier of each pick, +25 if it has the chosen type,
-   and for each pair: +8 if a guide names them as partners, +6 if they share a guide team, +10 if they share a type (when no type is chosen). */
-const TSC={T0:50,T1:40,T2:30,T3:20,T4:10},RSC={SSR:2,'SR+':1};
-const tierOf=u=>u.tiers[curMode()]||u.tiers.story;
-const oneSc=(u,type)=>(TSC[tierOf(u)]||12)+(RSC[u.rar]||0)+(type&&u.type===type?25:0);
-const paired=(a,b)=>a.partners.includes(b.id)||b.partners.includes(a.id);
-const inTeam=(a,b)=>!!D.chars&&D.chars.teams.some(t=>t.units.includes(a.id)&&t.units.includes(b.id));
-const pairSc=(a,b,type)=>(paired(a,b)?8:0)+(inTeam(a,b)?6:0)+(!type&&a.type&&a.type===b.type?10:0);
-const tbOk=u=>!S.tb.lack.includes(u.id)&&!soon(u);
-const tbLock=r=>{const u=byId[S.tb.lock[r]];return u&&u.role===r?u:null};
-function tbBest(){
-  const type=S.tb.type,c=ROLES.map(r=>{const l=tbLock(r),a=l?[l]:U.filter(u=>u.role===r&&tbOk(u));return a.length?a:[null]});
-  let best=[null,null,null],bs=-1;
-  for(const a of c[0])for(const t of c[1])for(const s of c[2]){
-    const m=[a,t,s].filter(Boolean);let sc=m.reduce((x,u)=>x+oneSc(u,type),0);
-    for(let i=0;i<m.length;i++)for(let j=i+1;j<m.length;j++)sc+=pairSc(m[i],m[j],type);
-    if(sc>bs){bs=sc;best=[a,t,s]}
-  }
-  return best;
-}
-function tbNotes(team){
-  const m=team.filter(Boolean),out=[];if(m.length<2)return out;
-  const ts=[...new Set(m.map(u=>u.type).filter(Boolean))];
-  out.push(ts.length===1?tl('All {t}: one damage type.',{t:tl(ts[0])}):tl('Mixed types: {t}.',{t:ts.map(t=>tl(t)).join(tl(', '))}));
-  const pr=[];for(let i=0;i<m.length;i++)for(let j=i+1;j<m.length;j++)if(paired(m[i],m[j]))pr.push([m[i],m[j]]);
-  if(m.length===3&&pr.length===3)out.push(tl('Guides pair all three with each other.'));
-  else pr.forEach(([a,b])=>out.push(tl('Guides pair {a} with {b}.',{a:uFull(a),b:uFull(b)})));
-  const rk=m.map(u=>TIERS.indexOf(tierOf(u))).filter(i=>i>=0);
-  if(rk.length)out.push(tl('Average tier {t}.',{t:'T'+Math.round(rk.reduce((a,b)=>a+b,0)/rk.length)}));
-  return out;
-}
-function vBuild(){
-  const team=tbBest(),type=S.tb.type,m=team.filter(Boolean);
-  const gt=D.chars.teams.map(t=>[t,m.filter(u=>t.units.includes(u.id)).length]).filter(([,n])=>n>=2).sort((a,b)=>b[1]-a[1])[0];
-  const nl=S.tb.lack.length,locked=ROLES.some(tbLock);
-  return `<div class="chips">${[['',tl('Any type')],...TYPES.map(t=>[t,tl(t)])].map(([v,l])=>`<button class="chip" data-act="tbt" data-v="${v}" aria-pressed="${type===v}">${v?`<i class="dot" style="--t:${tc(v)}"></i>`:''}${l}</button>`).join('')}</div>
-  <section class="card"><div class="tm">${ROLES.map((r,i)=>{const u=team[i],lk=!!(u&&tbLock(r));
-    return `<div class="tbs"><span class="lbl">${tl(r)}${lk?' '+IC.lock:''}</span>${u?`<button class="uc" data-act="slot" data-v="${r}" aria-label="${esc(tl(lk?'Change {r}: {n}, locked':'Change {r}: now {n}',{r:tl(r),n:uFull(u)}))}">${av(u)}<span>${esc(uNick(u))}</span><small>${tierOf(u)||'–'}${uVr(u)?' · '+esc(uVr(u)):''}</small></button>`
-      :`<button class="uc" data-act="slot" data-v="${r}"><span class="av"></span><span>${tl('Nobody')}</span><small>${tl('Tap to pick')}</small></button>`}</div>`}).join('')}</div>
-    <p class="sm mut" style="margin:6px 0 0;text-align:center">${tl('Tap a slot to swap or lock a character.')}</p>
-    ${m.length>1?`<ul class="bl sm">${tbNotes(team).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
-    ${gt?`<button class="lnk" data-act="team" data-v="${gt[0].mode}" style="padding:0">${tl(gt[1]===3?'Same as the guide team “{n}”':'Close to the guide team “{n}”',{n:esc(tx(gt[0].name))})}</button>`:''}
-    ${locked||type?`<div class="ckf"><button class="lnk" data-act="tbreset">${tl('Start over')}</button></div>`:''}
-  </section>
-  <p class="sm mut">${tl('For Trial Tower and Frenzy Feast, pick a type: other types do far less damage there.')}${zh()?'':' '}${tl('A rule of thumb from community tier lists and guide pairings, not a damage simulation.')}${nl?' '+tl('Leaving out {n} you don’t have.',{n:nl})+` <button class="lnk" data-act="tbclear" style="padding:0;min-height:0">${tl('Show them again')}</button>`:''}</p>`;
-}
-function slotSheet(){
-  const r=UI.slot,i=ROLES.indexOf(r);if(i<0)return ['',''];
-  const team=tbBest(),cur=team[i],o=team.filter((x,j)=>x&&j!==i),type=S.tb.type,lk=tbLock(r);
-  const sc=u=>oneSc(u,type)+o.reduce((x,y)=>x+pairSc(u,y,type),0);
-  const all=U.filter(u=>u.role===r).sort((a,b)=>sc(b)-sc(a)||uName(a).localeCompare(uName(b)));
-  const why=u=>[tierOf(u)||tl('Not ranked'),u.type?tl(u.type):'',...o.filter(y=>paired(u,y)).map(y=>tl('pairs with {n}',{n:uFull(y)}))].filter(Boolean).join(' · ');
-  const row=u=>{const off=S.tb.lack.includes(u.id),sn=soon(u);
-    return `<div class="tbr${cur&&cur.id===u.id?' on':''}${off||sn?' off':''}"><button class="sri" data-act="tbuse" data-v="${u.id}">${av(u)}<span><b>${esc(uFull(u))}</b><span>${esc(why(u))}</span></span></button>
-      ${sn?`<span class="pill">${tl('Soon')}</span>`:`<button class="chip" data-act="tblack" data-v="${u.id}">${off?tl('I have it'):tl('Don’t have')}</button>`}</div>`};
-  return [tl('{r} slot',{r:tl(r)}),`<div class="stack">
-    ${cur?`<div class="row"><span class="sm mut">${lk?tl('Locked: {n}',{n:esc(uFull(cur))}):tl('Suggested: {n}',{n:esc(uFull(cur))})}</span>${lk?`<button class="btn sm2" data-act="tbunlock">${tl('Unlock')}</button>`:`<button class="btn sm2" data-act="tbuse" data-v="${cur.id}">${tl('Lock')}</button>`}</div>
-      <button class="lnk" data-act="unit" data-v="${cur.id}" style="padding:0;min-height:36px">${tl('See {n}’s build',{n:esc(uNick(cur))})}</button>`:''}
-    <p class="sm mut" style="margin:0">${tl('Best fit first, given the other two. Tap one to lock it in.')}</p>
-    <div>${all.filter(u=>tbOk(u)).map(row).join('')}${all.filter(u=>!tbOk(u)).map(row).join('')}</div></div>`];
-}
 function unitSheet(){
   const u=byId[UI.unit];if(!u)return ['',''];
   const rel=u.rel?tdate(u.rel):null,prev=UI.ustack.length?byId[UI.ustack[UI.ustack.length-1]]:null;
@@ -868,7 +909,7 @@ function unitSheet(){
     ${u.tips.length?`<div class="blk"><h4>${tl('Tips')}</h4><ul class="bl">${u.tips.map(t=>`<li>${esc(tx(t))}</li>`).join('')}</ul></div>`:''}
     ${tw.length?`<div class="blk"><h4>${tl('Teams')}</h4>${tw.map(t=>`<div class="lbl" style="margin-top:8px">${esc(tx(t.name))} · ${tl(MODEL[t.mode])}</div><div class="teamrow">${units(t.units).filter(x=>x.id!==u.id).map(x=>uchip(x,uVr(x)||(x.role?tl(x.role):''))).join('')}</div>`).join('')}</div>`:''}
     ${mats.length?`<div class="blk"><h4>${tl('Upgrade materials')}</h4><div class="kv">${mats.map(m=>`<div><span>${tl(MKINDS[m.kind])}</span><span class="mi"><b>${esc(tx(m.name))}</b>${has(m.from)?' · '+esc(tx(m.from)):''}</span></div>`).join('')}</div><button class="lnk" data-act="mat" data-v="" style="padding:0">${tl('All materials')}</button></div>`:''}
-    ${u.role?`<button class="btn wide" data-act="tbfrom" data-v="${u.id}">${tl('Build a team around {n}',{n:esc(uNick(u))})}</button>`:''}
+    ${labBlock(u)}
     ${guided?meta(u.conf,u.sources,u.checked):`<p class="mut sm" style="margin:0">${tl('Full build notes for this character are coming in a later update.')}</p>`}
   </div>`];
 }
@@ -936,6 +977,216 @@ function uGloss(){
   const q=UI.gq.trim().toLowerCase(),list=G.terms.filter(t=>(!UI.gk||t.kind===UI.gk)&&(!q||[t.en,t.zh,t.note.en,t.note.zh].join(' ').toLowerCase().includes(q)));
   el.innerHTML=list.length?list.map(t=>`<div class="gt"><b>${esc(t.en)}</b><span class="zh" lang="zh-CN">${esc(t.zh)}</span>${has(t.note)||t.conf==='community'||t.conf==='rumor'?`<p>${esc(tx(t.note))}${t.conf==='community'||t.conf==='rumor'?` <span class="cf c-community">${tl('CN name not confirmed')}</span>`:''}</p>`:''}</div>`).join(''):`<p class="mut" style="margin:0">${tl('No terms match.')}</p>`;
 }
+
+
+/* ---------- Rate teams: score any three, suggest better ones ----------
+   A rule-of-thumb score out of 100, built only from what the guide already holds:
+   tier in the chosen mode (45), role spread (15), shared type (15), and synergy (25) from guide partners,
+   guide teams and characters whose kit boosts allies of one type. It is not a damage calculation. */
+const TP={T0:15,T1:12,T2:9,T3:6,T4:3},TP0=5,OFF=.3;
+const GRADES=[[95,'S'],[85,'A'],[72,'B'],[58,'C'],[0,'D']];   // set so the guides' meta teams land on S and their budget teams on B or C
+const grade=s=>GRADES.find(([m])=>s>=m)[1];
+const paired=(a,b)=>a.partners.includes(b.id)||b.partners.includes(a.id);
+const guideTeams=()=>D.chars?D.chars.teams.filter(t=>t.units.length===3):[];
+/* guide teams indexed once per data load: pairs that share a team, and each exact trio */
+let GX={u:null,pairs:new Set(),trio:new Map()};
+function gx(){if(GX.u===U)return GX;const pairs=new Set(),trio=new Map();for(const t of guideTeams()){const k=t.units.slice().sort();trio.set(k.join(),t);for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)pairs.add(k[i]+'|'+k[j])}GX={u:U,pairs,trio};return GX}
+const inTeam=(a,b)=>gx().pairs.has(a.id<b.id?a.id+'|'+b.id:b.id+'|'+a.id);
+const guideTeam=us=>us.length===3?gx().trio.get(us.map(u=>u.id).sort().join())||null:null;
+const lacks=id=>S.lab.lack.includes(id);
+const pool=()=>U.filter(u=>u.role&&u.type&&!soon(u)&&!lacks(u.id));
+/* the type most of the team shares; a tie goes to whoever comes first */
+function mainType(us){const n={};for(const u of us)if(u.type)n[u.type]=(n[u.type]||0)+1;let t='',m=0;for(const u of us)if(n[u.type]>m){m=n[u.type];t=u.type}return [t,m]}
+function rate(us,mono=S.lab.mono,mode=curMode()){
+  const n=us.length,[mt,mc]=mainType(us);
+  const pw=us.reduce((s,u)=>s+(TP[u.tiers[mode]]||TP0)*(mono&&u.type!==mt?OFF:1),0);
+  const rs=new Set(us.map(u=>u.role).filter(Boolean)).size;
+  const roles=rs>=3?15:rs===2?8:rs?2:0,type=n>1&&mc===n?15:mc>=2?8:0;
+  const pairs=[],shared=[],boosts=[],gt=guideTeam(us);let syn=0;
+  for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){const a=us[i],b=us[j];if(paired(a,b)){syn+=6;pairs.push([a,b])}if(!gt&&inTeam(a,b)){syn+=3;shared.push([a,b])}}
+  if(gt)syn+=12;
+  for(const u of us)if(u.boost){const hit=us.filter(x=>x!==u&&x.type===u.boost);syn+=3*hit.length;boosts.push([u,hit])}
+  syn=Math.min(25,syn);
+  const parts={power:Math.round(pw),roles,type,syn},total=parts.power+roles+type+syn;
+  return {total,grade:grade(total),parts,pairs,shared,boosts,gt,mt,mc,us};
+}
+/* every three-character team from the pool, best first; kept until the data, mode, single-type switch or owned list changes */
+let RK={k:'',a:[],u:null};
+function ranked(){
+  const k=[curMode(),S.lab.mono,S.lab.lack.join()].join('|');if(RK.k===k&&RK.u===U)return RK.a;
+  const p=pool(),a=[],mo=S.lab.mono,md=curMode();
+  for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++)for(let l=j+1;l<p.length;l++){const us=[p[i],p[j],p[l]];a.push({us,ids:us.map(u=>u.id),s:rate(us,mo,md).total})}
+  a.sort((x,y)=>y.s-x.s);RK={k,a,u:U};return a;
+}
+/* teams that include one character (also one not out yet or not owned, to see what they would add) */
+function withRanked(id){
+  const u=byId[id];if(!u)return [];
+  const p=pool().filter(x=>x.id!==id),a=[],mo=S.lab.mono,md=curMode();
+  for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++){const us=[u,p[i],p[j]];a.push({us,ids:us.map(x=>x.id),s:rate(us,mo,md).total})}
+  return a.sort((x,y)=>y.s-x.s);
+}
+/* best first, but no two shown teams share two characters, so the list shows real choices */
+function variety(a,n,f){
+  const out=[];
+  for(const t of a){
+    if(f&&!f(t))continue;
+    if(out.some(o=>o.ids.filter(x=>t.ids.includes(x)).length>=2))continue;
+    out.push(t);if(out.length>=n)break;
+  }
+  return out;
+}
+const bestTeams=(type,id,n)=>variety(id?withRanked(id):ranked(),n,type?t=>t.us.every(u=>u.type===type):null);
+const team=()=>S.lab.team.map(id=>byId[id]).filter(Boolean);
+/* the best characters for the empty slots, keeping the ones already picked */
+function fillTeam(){
+  const t=S.lab.team,have=team(),empty=[0,1,2].filter(i=>!byId[t[i]]);if(!empty.length)return;
+  if(!have.length){const b=bestTeams('','',1)[0];if(b)S.lab.team=b.ids.slice();return}
+  const p=pool().filter(u=>!have.includes(u)),c=[];
+  if(empty.length===1)for(const x of p)c.push([x]);
+  else for(let i=0;i<p.length;i++)for(let j=i+1;j<p.length;j++)c.push([p[i],p[j]]);
+  const mo=S.lab.mono,md=curMode();let best=null,bs=-1;for(const x of c){const s=rate([...have,...x],mo,md).total;if(s>bs){bs=s;best=x}}
+  if(best)empty.forEach((i,k)=>{t[i]=best[k].id});
+}
+/* one change per slot that raises the score the most */
+function swaps(){
+  const t=team();if(t.length<3)return [];
+  const mo=S.lab.mono,md=curMode(),base=rate(t,mo,md).total,p=pool().filter(u=>!t.includes(u)),out=[];
+  t.forEach((u,i)=>{let b=null,bs=base;for(const x of p){const us=t.slice();us[i]=x;const s=rate(us,mo,md).total;if(s>bs){bs=s;b=x}}if(b&&bs-base>=3)out.push({i,from:u,to:b,gain:bs-base})});
+  return out.sort((a,b)=>b.gain-a.gain).slice(0,2);
+}
+/* who fits a slot best, for the picker and the hints: with two picked, the exact team score; with one, the best full team each choice can still reach */
+function fits(slot){
+  const others=S.lab.team.map(id=>byId[id]).filter((u,i)=>u&&i!==slot),mo=S.lab.mono,md=curMode();
+  const p=pool(),best=u=>{let b=0;for(const x of p)if(x!==u&&!others.includes(x)){const s=rate([others[0],u,x],mo,md).total;if(s>b)b=s}return b};
+  return U.filter(u=>!others.includes(u)).map(u=>({u,s:others.length===2?rate(others.concat(u),mo,md).total:others.length?best(u):(TP[u.tiers[md]]||TP0)}))
+    .sort((a,b)=>b.s-a.s||(a.u.tiers[md]||'T9').localeCompare(b.u.tiers[md]||'T9'));
+}
+
+/* ---------- words ---------- */
+const nm=u=>esc(uNick(u)),nmF=u=>esc(uFull(u));
+const nmT=(u,us)=>us.some(x=>x!==u&&uNick(x)===uNick(u))?nmF(u):nm(u);
+const andL=a=>a.join(tl(' and '));
+function notes(r){
+  const m=curMode(),ok=[],wn=[],us=r.us,roles=new Set(us.map(u=>u.role)),n=u=>nmT(u,us);
+  if(r.gt)ok.push(tl('A guide team: {t}.',{t:esc(tx(r.gt.name))}));
+  for(const [a,b] of r.pairs)ok.push(tl('Guides pair {a} with {b}.',{a:n(a),b:n(b)}));
+  for(const [a,b] of r.shared)if(!r.pairs.some(p=>p.includes(a)&&p.includes(b)))ok.push(tl('{a} and {b} share a guide team.',{a:n(a),b:n(b)}));
+  for(const [u,hit] of r.boosts){
+    if(hit.length)ok.push(tl('{a} boosts {t} allies: {b}.',{a:n(u),t:tl(u.boost),b:andL(hit.map(n))}));
+    else wn.push(tl('{a} boosts {t} allies, but no one here is {t}.',{a:n(u),t:tl(u.boost)}));
+  }
+  if(roles.size===3)ok.push(tl('One of each role: damage, Battlefield Skill and support.'));
+  if(!roles.has('Assault'))wn.push(tl('No Assault: no main damage dealer.'));
+  if(!roles.has('Tactic'))wn.push(tl('No Tactic: nobody brings a Battlefield Skill.'));
+  if(!roles.has('Support'))wn.push(tl('No Support: nobody to heal or buff.'));
+  if(r.mc===3)ok.push(tl('All three are {t}: ready for single-type modes.',{t:tl(r.mt)}));
+  else if(S.lab.mono){const off=us.filter(u=>u.type!==r.mt);wn.push(tl('Single-type mode: {n} is off-type here and counts at 30%.',{n:andL(off.map(n))}))}
+  else wn.push(tl('Mixed types: fine for Story, weak in Trial Tower and Frenzy Feast.'));
+  for(const u of us){
+    const t=u.tiers[m];
+    if(!t)wn.push(tl('{n} is not ranked in {m}.',{n:n(u),m:tl(MODEL[m])}));
+    else if(t==='T3'||t==='T4')wn.push(tl('{n} is {t} in {m}.',{n:n(u),t,m:tl(MODEL[m])}));
+    if(soon(u))wn.push(tl('{n} is not out yet (arrives {d}).',{n:n(u),d:fdate(tdate(u.rel))}));
+    if(lacks(u.id))wn.push(tl('You marked {n} as not owned.',{n:n(u)}));
+  }
+  return [ok,wn];
+}
+
+/* ---------- pieces ---------- */
+const gradeB=(g,big)=>`<span class="gr g-${g}${big?' big':''}">${g}</span>`;
+const tline=t=>{const r=rate(t.us),gt=r.gt;return `<button class="ltr" data-act="lload" data-v="${t.ids.join(',')}">${avs(t.us,3)}<span class="lt"><b>${t.us.map(u=>nmT(u,t.us)).join(tl(', '))}</b><small>${gt?esc(tx(gt.name)):t.us.map(u=>tl(u.role)).join(' · ')}</small></span><span class="ls"><b>${r.total}</b>${gradeB(r.grade)}</span></button>`};
+function slotBtn(i){
+  const u=byId[S.lab.team[i]];
+  if(!u)return `<button class="uc ls0" data-act="lpick" data-v="${i}"><span class="av add">+</span><span>${tl('Add')}</span><small>${tl('Slot {n}',{n:i+1})}</small></button>`;
+  return `<button class="uc" data-act="lpick" data-v="${i}" style="--t:${tc(u.type)}">${av(u)}<span>${nm(u)}</span>${uVr(u)?`<small class="vr">${esc(uVr(u))}</small>`:''}<small><i class="dot" style="--t:${tc(u.type)}"></i>${u.role?tl(u.role):''}</small></button>`;
+}
+function scoreHTML(){
+  const t=team();
+  if(t.length<3){
+    const slot=S.lab.team.findIndex(id=>!byId[id]),f=fits(slot).filter(x=>!soon(x.u)&&!lacks(x.u.id)).slice(0,4);
+    return `<p class="mut" style="margin:12px 0 0">${t.length?tl('Pick {n} more to get a rating.',{n:3-t.length}):tl('Tap a slot to pick a character, or fill all three with the best team.')}</p>
+    ${t.length?`<div class="lbl" style="margin-top:12px">${tl('Best fits for slot {n}',{n:slot+1})}</div><div class="teamrow">${f.map(x=>`<button class="uc" data-act="lset" data-v="${slot}:${x.u.id}">${av(x.u)}<span>${nm(x.u)}<small>${tl(x.u.role)} · ${x.u.tiers[curMode()]||'–'}</small></span></button>`).join('')}</div>`:''}`;
+  }
+  const r=rate(t),[ok,wn]=notes(r),sw=swaps(),P=r.parts;
+  const bar=(l,v,mx)=>`<div class="bar"><span>${l}</span><i><i style="width:${Math.round(v/mx*100)}%"></i></i><b>${v}<small>/${mx}</small></b></div>`;
+  return `<div class="score">${gradeB(r.grade,true)}<div><div class="sn"><b>${r.total}</b><small>/100</small></div><div class="sm mut">${tl('Scored for {m}.',{m:tl(MODEL[curMode()])+(S.lab.mono?' · '+tl('Single-type mode'):'')})}${zh()?'':' '}${tl('Rule-of-thumb rating, not a damage calculation.')}</div></div></div>
+  <div class="bars">${bar(tl('Power'),P.power,45)}${bar(tl('Roles'),P.roles,15)}${bar(tl('Type'),P.type,15)}${bar(tl('Synergy'),P.syn,25)}</div>
+  ${ok.length||wn.length?`<ul class="notes">${ok.map(x=>`<li class="ok"><i aria-hidden="true">✓</i>${x}</li>`).join('')}${wn.map(x=>`<li class="wn"><i aria-hidden="true">!</i>${x}</li>`).join('')}</ul>`:''}
+  ${sw.length?`<div class="lbl" style="margin-top:12px">${tl('Try instead')}</div>${sw.map(s=>`<button class="ltr sw" data-act="lset" data-v="${s.i}:${s.to.id}">${av(s.to)}<span class="lt"><b>${tl('Swap {a} → {b}',{a:nmF(s.from),b:nmF(s.to)})}</b><small>${tl(s.to.role)} · ${tl(s.to.type)} · ${s.to.tiers[curMode()]||tl('Not ranked')}</small></span><span class="ls"><b>+${s.gain}</b></span></button>`).join('')}`:''}`;
+}
+function vLab(){
+  if(UI.labIn){const a=UI.labIn.filter(id=>byId[id]);UI.labIn=null;if(a.length){S.lab.team=[0,1,2].map(i=>a[i]||'');persist()}try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+  const full=team().length===3,lw=byId[UI.lw]?UI.lw:'',lt=TYPES.includes(UI.lt)?UI.lt:'',bt=bestTeams(lt,lw,6);
+  const sv=S.lab.saved.map((x,k)=>({k,us:x.u.map(id=>byId[id])})).filter(x=>x.us.every(Boolean));
+  return `<section class="card">
+    <div class="row"><h3>${tl('Your team')}</h3><button class="chip" data-act="lmono" aria-pressed="${S.lab.mono}">${tl('Single-type mode')}</button></div>
+    ${S.lab.mono?`<p class="sm mut" style="margin:6px 0 0">${tl('For Trial Tower and Frenzy Feast: characters off the main type count at 30%.')}</p>`:''}
+    <div class="tm lab">${[0,1,2].map(slotBtn).join('')}</div>
+    ${scoreHTML()}
+    <div class="g3"><button class="btn sm2" data-act="lfill"${full?' disabled':''}>${tl('Fill empty')}</button><button class="btn sm2" data-act="lsave"${full?'':' disabled'}>${UI.lmsg==='saved'?tl('Saved'):tl('Save')}</button><button class="btn sm2" data-act="lclear"${team().length?'':' disabled'}>${tl('Clear')}</button></div>
+    ${full?`<button class="lnk" data-act="llink" style="padding:0">${UI.lmsg==='link'?tl('Link copied'):UI.lmsg==='nolink'?tl('Could not copy'):tl('Copy a link to this team')}</button>`:''}
+  </section>
+  ${sech(tl('Best teams'),lw?`<button class="pill" data-act="lwith" data-v="">${tl('With {n}',{n:nm(byId[lw])})} ✕</button>`:'')}
+  <div class="chips">${[['',tl('All')],...TYPES.map(t=>[t,tl(t)])].map(([v,l])=>`<button class="chip" data-act="ltype" data-v="${v}" aria-pressed="${lt===v}">${v?`<i class="dot" style="--t:${tc(v)}"></i>`:''}${l}</button>`).join('')}</div>
+  <section class="card lst">${bt.length?bt.map(tline).join(''):`<p class="mut" style="margin:0">${lt?tl('Not enough {t} characters for a full team yet.',{t:tl(lt)}):tl('No teams to rate yet.')}</p>`}
+    <p class="sm mut" style="margin:10px 0 0">${tl('Tap a team to rate it above.')}${zh()?'':' '}${S.lab.lack.length?tl('Leaves out characters you marked as not owned ({n}).',{n:S.lab.lack.length})+(zh()?'':' '):''}${tl('Characters not out yet are left out.')}</p></section>
+  ${sv.length?sech(tl('My teams'))+`<section class="card lst">${sv.map(x=>{const t={us:x.us,ids:x.us.map(u=>u.id)};return `<div class="lsv">${tline(t)}<button class="icon" data-act="ldel" data-v="${x.k}" aria-label="${tl('Delete')}">✕</button></div>`}).join('')}</section>`:''}
+  <details class="card how"><summary>${tl('How the score works')}</summary><ul class="bl sm">
+    <li>${tl('Power (45): each character’s tier in the chosen mode. T0 15, T1 12, T2 9, T3 6, T4 3, not ranked 5.')}</li>
+    <li>${tl('Roles (15): one Assault, one Tactic and one Support score full.')}</li>
+    <li>${tl('Type (15): all one type 15, two sharing 8.')}</li>
+    <li>${tl('Synergy (25): guide partners +6 a pair, a guide team +12, +3 for each ally a type booster helps.')}</li>
+    <li>${tl('Grades: S 95+, A 85+, B 72+, C 58+, D below. Guide meta teams score S, budget teams B or C.')}</li>
+    <li>${tl('The game has no team-wide type bonus. Type points stand for type buffs in kits and for single-type modes.')}</li></ul></details>`;
+}
+/* the slot picker */
+function pickSheet(){
+  const i=UI.ps,u=byId[S.lab.team[i]];
+  return [tl('Slot {n}',{n:i+1}),`<input class="search" id="pq" type="search" data-u="pq" value="${esc(UI.pq)}" placeholder="${tl('Search characters')}" aria-label="${tl('Search characters')}" autocomplete="off">
+    ${u?`<button class="btn wide sm2" data-act="lset" data-v="${i}:" style="margin-top:10px">${tl('Take {n} out of this slot',{n:nm(u)})}</button>`:''}
+    <div class="pk" id="pk"></div>`];
+}
+function uPick(){
+  const el=$('pk');if(!el)return;
+  const i=UI.ps,q=UI.pq.trim().toLowerCase(),others=S.lab.team.filter((id,k)=>k!==i&&byId[id]).length,m=curMode();
+  const f=fits(i).filter(x=>!q||hay(x.u).includes(q)),a=f.filter(x=>!lacks(x.u.id)),b=f.filter(x=>lacks(x.u.id));
+  const row=x=>{const u=x.u,l=lacks(u.id);return `<div class="pkr${l?' off':''}"><button class="sri" data-act="lset" data-v="${i}:${u.id}">${av(u)}<span><b>${nmF(u)}</b><span>${u.tiers[m]||'–'} · ${tl(u.role)} · ${tl(u.type)}${soon(u)?' · '+tl('Soon'):''}</span></span></button>${others?`<span class="ls"><b>${x.s}</b>${gradeB(grade(x.s))}</span>`:''}<button class="chip" data-act="llack" data-v="${u.id}" aria-pressed="${l}">${tl("Don't have")}</button></div>`};
+  el.innerHTML=(others?`<p class="sm mut" style="margin:10px 0 0">${others===2?tl('Sorted by the team score each one gives.'):tl('Sorted by the best full-team score each one can reach.')}</p>`:`<p class="sm mut" style="margin:10px 0 0">${tl('Sorted by tier in {m}. Pick another slot first to sort by team score.',{m:tl(MODEL[m])})}</p>`)
+    +(a.length?a.map(row).join(''):`<p class="mut">${tl('No characters match.')}</p>`)
+    +(b.length?`<div class="lbl" style="margin-top:14px">${tl('Marked as not owned')}</div>`+b.map(row).join(''):'');
+}
+/* the Rate teams button on a character */
+function labBlock(u){
+  if(!u.role||!u.type||!D.chars)return '';
+  const bt=bestTeams('',u.id,3);if(!bt.length)return '';
+  return `<div class="blk"><h4>${tl('Best teams with {n}',{n:nm(u)})}</h4><div class="lst">${bt.map(tline).join('')}</div>
+    <button class="btn wide" data-act="lwith" data-v="${u.id}" style="margin-top:10px">${tl('Rate teams with {n}',{n:nm(u)})}</button></div>`;
+}
+function labAct(a,v,b){
+  const L=S.lab;
+  if(a==='lpick'){UI.ps=Math.max(0,Math.min(2,+v||0));UI.pq='';openSheet('pick')}
+  else if(a==='lset'){const [i,id]=String(v).split(':'),k=+i;if(!(k>=0&&k<3))return true;
+    if(id&&byId[id]){const j=L.team.indexOf(id);if(j>=0&&j!==k)L.team[j]=L.team[k]||'';L.team[k]=id}else L.team[k]='';
+    persist();if(UI.sheet==='pick')closeSheet();renderView()}
+  else if(a==='llack'){const j=L.lack.indexOf(v);if(j>=0)L.lack.splice(j,1);else if(byId[v])L.lack.push(v);persist();uPick();renderView()}
+  else if(a==='lmono'){L.mono=!L.mono;persist();renderView()}
+  else if(a==='ltype'){UI.lt=v||'';renderView()}
+  else if(a==='lfill'){fillTeam();persist();renderView()}
+  else if(a==='lclear'){L.team=['','',''];persist();renderView()}
+  else if(a==='lsave'){const ids=L.team.slice();if(ids.some(id=>!byId[id]))return true;const key=ids.slice().sort().join();
+    L.saved=[{u:ids,at:ymd(new Date())},...L.saved.filter(x=>x.u.slice().sort().join()!==key)].slice(0,20);persist();flash('saved')}
+  else if(a==='ldel'){const k=+v;if(k>=0&&k<L.saved.length){L.saved.splice(k,1);persist();renderView()}}
+  else if(a==='lload'){const ids=String(v).split(',').filter(id=>byId[id]);if(ids.length!==3)return true;L.team=ids;persist();closeSheet();UI.cv='build';go('chars',true)}
+  else if(a==='lwith'){UI.lw=byId[v]?v:'';if(UI.lw){const t=bestTeams('',v,1)[0];if(t)L.team=t.ids.slice();persist();closeSheet();UI.cv='build';UI.lt='';go('chars',true)}else renderView()}
+  else if(a==='llink'){const url=location.origin+location.pathname+'#t='+L.team.join(',');copyText(url).then(ok=>flash(ok?'link':'nolink'))}
+  else return false;
+  return true;
+}
+function flash(m){UI.lmsg=m;renderView();setTimeout(()=>{if(UI.lmsg===m){UI.lmsg='';if(UI.tab==='chars'&&UI.cv==='build')renderView()}},2000)}
+/* a shared link (#t=a,b,c) opens the team */
+function readHash(){const m=location.hash.match(/^#t=([a-z0-9-]{1,40}(?:,[a-z0-9-]{1,40}){0,2})$/);if(!m)return false;UI.labIn=m[1].split(',');UI.tab='chars';UI.cv='build';return true}
+readHash();
+window.addEventListener('hashchange',()=>{if(readHash()){if(UI.sheet)closeSheet();go('chars',true)}});
 
 
 /* ---------- checklists: k is 'd' (daily), 'w' (weekly) or 'm' (monthly) ---------- */
@@ -1060,7 +1311,7 @@ function uSearch(){
 /* ---------- sheets ---------- */
 function sheetHTML(k){
   if(k==='unit')return unitSheet();
-  if(k==='slot')return slotSheet();
+  if(k==='pick')return pickSheet();
   if(k==='search')return [tl('Search'),`<input class="search" id="sq" type="search" data-u="sq" value="${esc(UI.sq)}" placeholder="${tl('Search guides, characters, terms…')}" aria-label="${tl('Search')}" autocomplete="off" enterkeyhint="search"><div class="sr" id="sr"></div>`];
   if(k==='banner'){
     const b=D.today&&D.today.banners.find(x=>x.id===UI.banner);if(!b)return ['',''];
@@ -1093,7 +1344,7 @@ function openSheet(k){
   fillSheet();$('sh').hidden=false;document.body.style.overflow='hidden';
   if(k==='search'){const i=$('sq');if(i){i.focus();i.select()}}else $('sp').focus();
 }
-function fillSheet(){if(!UI.sheet)return;const [ti,b]=sheetHTML(UI.sheet);$('sh-t').textContent=ti;$('sh-b').innerHTML=b;$('sp').scrollTop=0;uSearch()}
+function fillSheet(){if(!UI.sheet)return;const [ti,b]=sheetHTML(UI.sheet);$('sh-t').textContent=ti;$('sh-b').innerHTML=b;$('sp').scrollTop=0;uSearch();uPick()}
 function closeSheet(){UI.sheet=null;UI.ustack=[];$('sh').hidden=true;document.body.style.overflow=''}
 
 /* ---------- screens, events, start-up ---------- */
@@ -1128,6 +1379,7 @@ async function copyCode(c){
   setTimeout(()=>{if(UI.copied===c||UI.copyFail===c){UI.copied='';UI.copyFail='';if(UI.tab==='today')renderView()}},2000);
 }
 function act(a,v,b){
+  if(labAct(a,v,b))return;
   if(a==='sheet')openSheet(v);
   else if(a==='close')closeSheet();
   else if(a==='unit'){if(UI.sheet==='unit'&&UI.unit&&UI.unit!==v)UI.ustack.push(UI.unit);UI.unit=v;if(UI.sheet==='unit')fillSheet();else openSheet('unit')}
@@ -1153,14 +1405,6 @@ function act(a,v,b){
   else if(a==='mk'){UI.mk=v||'';renderView()}
   else if(a==='mat'){const fromList=UI.tab==='guides'&&!UI.sheet;if(fromList)UI.gy=window.scrollY;closeSheet();UI.mats=true;UI.gloss=false;UI.guide=null;UI.mk='';UI.mq=v||'';go('guides',true)}
   else if(a==='term'){closeSheet();UI.gloss=true;UI.mats=false;UI.guide=null;UI.gk='';UI.gq=v||'';go('guides',true)}
-  else if(a==='tbt'){S.tb.type=TYPES.includes(v)?v:'';persist();renderView()}
-  else if(a==='slot'){UI.slot=ROLES.includes(v)?v:'';if(UI.slot)openSheet('slot')}
-  else if(a==='tbuse'){const u=byId[v];if(!u||!u.role)return;S.tb.lock[u.role]=u.id;S.tb.lack=S.tb.lack.filter(x=>x!==u.id);persist();closeSheet();renderView()}
-  else if(a==='tbunlock'){delete S.tb.lock[UI.slot];persist();renderView();fillSheet()}
-  else if(a==='tblack'){const u=byId[v];if(!u)return;const i=S.tb.lack.indexOf(u.id);if(i<0){S.tb.lack.push(u.id);if(S.tb.lock[u.role]===u.id)delete S.tb.lock[u.role]}else S.tb.lack.splice(i,1);persist();renderView();const sp=$('sp'),y=sp.scrollTop;fillSheet();sp.scrollTop=y}
-  else if(a==='tbreset'){S.tb.lock={};S.tb.type='';persist();renderView()}
-  else if(a==='tbclear'){S.tb.lack=[];persist();renderView()}
-  else if(a==='tbfrom'){const u=byId[v];if(!u||!u.role)return;S.tb.lock={[u.role]:u.id};S.tb.lack=S.tb.lack.filter(x=>x!==u.id);persist();closeSheet();UI.cv='build';go('chars')}
   else if(a==='team'){closeSheet();UI.cv='teams';UI.tm=MODES.includes(v)?v:'all';go('chars')}
   else if(a==='jump'){closeSheet();if(UI.tab!=='today')go('today');if(v==='codes'){const el=$('codes');if(el)el.scrollIntoView({behavior:'smooth'})}}
   else if(a==='allnews'){UI.allNews=!UI.allNews;renderView()}
@@ -1187,7 +1431,7 @@ document.addEventListener('input',e=>{
     if(k==='target'||k==='stamp')renderView();else uPlan();
     return;
   }
-  if(d.u){UI[d.u]=String(el.value).slice(0,60);if(d.u==='q')uChars();else if(d.u==='gq')uGloss();else if(d.u==='mq')uMats();else if(d.u==='sq')uSearch();return}
+  if(d.u){UI[d.u]=String(el.value).slice(0,60);if(d.u==='q')uChars();else if(d.u==='gq')uGloss();else if(d.u==='mq')uMats();else if(d.u==='sq')uSearch();else if(d.u==='pq')uPick();return}
   if(d.e){const e2=S.exp,x=Math.max(0,Math.floor(+el.value||0));if(d.e==='need')e2.need=x;else(e2.mode==='char'?e2.b:e2.w)[+d.e.slice(1)]=x;persist();uExp()}
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.sheet)closeSheet()});

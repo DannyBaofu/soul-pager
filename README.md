@@ -3,7 +3,7 @@
 A pocket guide for the mobile game BLEACH: Soul Resonance, in English and Simplified Chinese:
 
 - **Today:** banners with a pull / only-if / skip verdict, events, what is coming (including Chinese-server previews), redeem codes, news, and a daily, weekly and monthly checklist.
-- **Characters:** tier list, character builds (how to play, skill order, stamps, duplicates, partners, cheaper options, upgrade materials, tips), recommended teams and a team builder.
+- **Characters:** tier list, character builds (how to play, skill order, stamps, duplicates, partners, cheaper options, upgrade materials, tips), recommended teams, and Rate teams: pick any three for a score out of 100 with notes and better swaps, the best teams overall or per type, the best teams for each character, saved teams and share links (#t=id,id,id).
 - **Guides:** beginner roadmap, Jade and shop spending, pulls and pity, stamps, a guide for each game mode, team building, combat, an upgrade-materials list and an English ↔ Chinese glossary.
 - **Tools:** pull planner (numbers typed in by hand), level-up calculator and banner calendar. Search covers everything.
 
@@ -13,7 +13,7 @@ Personal fan guide, not affiliated with the game's makers. Character art belongs
 
 ## Install on iPhone
 
-Open the site in Safari, tap Share, then Add to Home Screen. It opens full screen and works offline. Checklist ticks, used codes, planner numbers and team-builder picks stay on the phone.
+Open the site in Safari, tap Share, then Add to Home Screen. It opens full screen and works offline. Checklist ticks, used codes, planner numbers, your team, saved teams and the characters you marked as not owned stay on the phone.
 
 ## Updating (notes for Claude)
 
@@ -33,7 +33,7 @@ Rules for content:
 - Every text is `{"en": "...", "zh": "..."}`. Write in your own words, short, for a phone. Use Chinese-server names for game terms (see the glossary).
 - Every entry has `conf` (`official`, `guide`, `community`, `cn-server`, `rumor`), `sources` or `source` (https links) and, where it fits, `checked` (YYYY-MM-DD). Leave unknown things out instead of guessing.
 - Character ids are the `id`s in `data/chars.json`. A new character needs an entry there and a picture `pics/<id>.<ext>`; add the picture to the `ART` list near the top of the script in `index.html`, and bump `V` in `sw.js`.
-- The team builder uses `tiers`, `partners` and `teams` only: one Assault + one Tactic + one Support, scored by tier, chosen type, guide pairings and shared guide teams. Better partners data makes it better.
+- Rate teams (src/lab.js) is a rule-of-thumb score, not a damage calculation: tier in the chosen mode (45), role spread (15), shared type (15), synergy (25) from `partners`, guide `teams` and `boost` (content-drafts/boosts.json: characters whose kit buffs allies of one type, each with its source). Grades: S 95+, A 85+, B 72+, C 58+. Better partners, teams and boost data make it better.
 - A mode tab (Story, Boss, Unknown Adventure) only appears once its tiers differ from another mode's, so fill `tiers.boss` or `tiers.ua` only from a source that ranks that mode.
 - Set `updated` in each file you change. When pictures or icons change, bump `V` in `sw.js` so phones fetch the new files.
 - The page checks every file as it loads: a field that is missing or wrong is skipped, never shown broken.

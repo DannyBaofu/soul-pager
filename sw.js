@@ -2,7 +2,7 @@
    The page, news.json and the guide content in data/ come from the network first (so updates show up),
    with the saved copy as fallback. Pictures, icons and fonts come from the saved copy first.
    Change V whenever pictures or icons change, so phones fetch the new ones. */
-const V = 'soulpager-2026-12-04-guide2', FONTS = 'soulpager-fonts';
+const V = 'soulpager-2026-12-07-rate', FONTS = 'soulpager-fonts';
 const DATA = ['news.json', 'data/chars.json', 'data/today.json', 'data/guides.json', 'data/glossary.json', 'data/materials.json'];
 const CORE = ['./', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', ...DATA];
 
